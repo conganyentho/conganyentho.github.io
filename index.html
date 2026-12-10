@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tổng hợp PHHS đã tích hợp An sinh trên VNeID – xã Yên Thọ</title>
+<title>Công an xã Yên Thọ – Tổng hợp tích hợp An sinh trên VNeID</title>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#161616);--card:light-dark(#f3f3f1,#232323);--ink:light-dark(#1b1b1b,#efefef);--mute:light-dark(#66625d,#a9a59f);--line:light-dark(#e6e4df,#333);--head:light-dark(#f7f7f5,#1d1d1d);--sum:light-dark(#e6f0fb,#14283d);--sumt:light-dark(#185fa5,#8fc0f0);--ok:light-dark(#2f7a12,#8fd16a);--okb:light-dark(#e3f2da,#1d3413);--mid:light-dark(#8a5a00,#f0b648);--midb:light-dark(#fbf0d6,#3d2f0f);--low:light-dark(#a32d2d,#ff9a9a);--lowb:light-dark(#fbe4e4,#3f1a1a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -29,7 +29,7 @@ h2{font-size:19px;font-weight:700;margin:30px 0 12px}
 .kpi b{display:block;font-size:clamp(22px,3.4vw,30px);font-weight:600;line-height:1.2;margin-top:4px}
 @media(max-width:640px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<h1>Tổng hợp PHHS đã tích hợp An sinh trên VNeID – xã Yên Thọ</h1>
+<h1>Công an xã Yên Thọ tổng hợp kết quả tích hợp An sinh trên VNeID của phụ huynh các lớp, trường trên địa bàn xã Yên Thọ</h1>
 <p class="sub" id="updated"></p>
 <style>
 .note{border:1px solid var(--line);background:var(--sum);border-radius:12px;padding:14px 16px;margin-top:12px}
@@ -143,12 +143,12 @@ let h='';
 ranked.forEach((s,i)=>{const o=by[s];if(!o.rows.length){h+=`<tr><td class="r">–</td><td>${esc(s)}</td><td class="r">0</td><td colspan="3" class="r none">Chưa có lớp nào báo cáo</td></tr>`;return}
 const p=pct(o.x,o.y);
 h+=`<tr class="sch" data-i="${i}"><td class="r">${medal(o.rank)}</td><td><button class="tog" aria-expanded="false" aria-controls="g${i}"><span class="car" aria-hidden="true">▶</span>${esc(s)}</button><div class="bar"><i style="width:${Math.min(p,100)}%;background:var(--${lvl(p)})"></i></div></td><td class="r">${repN(o)}/${o.rows.length}</td><td class="r">${nf(o.x)}</td><td class="r">${nf(o.y)}</td><td class="r">${pill(p)}</td></tr>`;
-o.rows.forEach(r=>{const q=pct(r.x,r.y);h+=`<tr class="cls g${i}" hidden><td class="r" style="padding-left:10px">${r.miss?'–':r.rank}</td><td>Lớp ${esc(r.c)}${r.t?' · '+esc(r.t):''}</td><td></td><td class="r">${esc(r.x)}</td><td class="r">${esc(r.y)}</td><td class="r">${cpill(r)}</td></tr>`})});
+o.rows.forEach(r=>{const q=pct(r.x,r.y);h+=`<tr class="cls g${i}" hidden><td class="r" style="padding-left:10px">${r.miss?'–':r.rank}</td><td>Lớp ${esc(r.c)}${r.t?' · '+esc(r.t):''}</td><td></td><td class="r">${esc(r.x)}</td><td class="r">${r.miss&&!r.y?'–':esc(r.y)}</td><td class="r">${cpill(r)}</td></tr>`})});
 h+=`<tr class="tot"><td></td><td>Tổng toàn xã</td><td class="r">${D.classes.length}</td><td class="r">${nf(X)}</td><td class="r">${nf(Y)}</td><td class="r">${esc(f1(P))}%</td></tr>`;
 const tb=document.querySelector('#sum tbody');tb.innerHTML=h;
 tb.addEventListener('click',e=>{const tr=e.target.closest('tr.sch');if(!tr)return;const i=tr.dataset.i,open=!tr.classList.contains('open');tr.classList.toggle('open',open);tr.querySelector('.tog').setAttribute('aria-expanded',open);tb.querySelectorAll('tr.g'+i).forEach(r=>r.hidden=!open)});
 const flagHtml=fs=>fs.map(f=>`<div class="flag">Tin cần xem lại <span class="time">(${esc(f.at)})</span>: <q>${esc(f.msg)}</q><em>${esc(f.why)}</em></div>`).join('');
-const rowHtml=(r,withSchool)=>`<tr>${withSchool?`<td class="r">${by[r.s].rank??'–'}</td><td>${esc(r.s)}</td>`:''}<td class="r">${r.miss?'–':r.rank}</td><td>${esc(r.c)}</td><td>${esc(r.t)}</td><td class="r">${esc(r.x)}</td><td class="r">${esc(r.y)}</td><td class="r">${cpill(r)}</td><td class="time hide-sm">${esc(r.at)}</td></tr>`;
+const rowHtml=(r,withSchool)=>`<tr>${withSchool?`<td class="r">${by[r.s].rank??'–'}</td><td>${esc(r.s)}</td>`:''}<td class="r">${r.miss?'–':r.rank}</td><td>${esc(r.c)}</td><td>${esc(r.t)}</td><td class="r">${esc(r.x)}</td><td class="r">${r.miss&&!r.y?'–':esc(r.y)}</td><td class="r">${cpill(r)}</td><td class="time hide-sm">${esc(r.at)}</td></tr>`;
 const thead=w=>`<thead><tr>${w?'<th class="r">Hạng trường</th><th>Trường</th>':''}<th class="r">Hạng lớp</th><th>Lớp</th><th>GVCN</th><th class="r">PHHS đã tích hợp</th><th class="r">Sĩ số</th><th class="r">Tỉ lệ</th><th class="hide-sm">Báo cáo lúc</th></tr></thead>`;
 const sumRow=(label,x,y,w)=>`<tr class="s">${w?'<td></td>':''}<td>${esc(label)}</td><td></td>${w?'<td></td>':''}<td></td><td class="r">${nf(x)}</td><td class="r">${nf(y)}</td><td class="r">${esc(f1(pct(x,y)))}%</td><td class="hide-sm"></td></tr>`;
 const renderAll=()=>{let rows='';ranked.forEach(s=>{const o=by[s];if(!o.rows.length)return;rows+=o.rows.map(r=>rowHtml(r,true)).join('')+sumRow('Cộng '+s,o.x,o.y,true)});
