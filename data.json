@@ -1,5 +1,5 @@
 {
- "updated": "16h20 ngày 10/12/2026",
+ "updated": "16h25 ngày 10/12/2026",
  "prev": {
   "x": 1593,
   "updated": "14h30 ngày 10/12/2026"
@@ -128,7 +128,7 @@
   {
    "s": "MN Yên Thọ 1",
    "c": "D2",
-   "t": "Lê Thị Lâm",
+   "t": "Lê Thị Hường",
    "x": 18,
    "y": 18,
    "at": "10:50 10/12"
@@ -548,18 +548,6 @@
    "msg": "Báo cáo lớp D1 cài đặt thêm được 3 phụ huynh nữa ạ",
    "why": "Không ghi tên trường, không có tổng số đã cài và sĩ số; chưa đưa vào bảng.",
    "at": "11:34 10/12"
-  },
-  {
-   "s": "MN Yên Thọ 1",
-   "msg": "Danh sách GVCN ghi 2 lớp B4 (cô Ninh Thị Hưng và cô Phạm Thị Vân)",
-   "why": "Chưa rõ lớp của cô Phạm Thị Vân; tạm chưa thêm vào bảng",
-   "at": "16:20 10/12"
-  },
-  {
-   "s": "MN Yên Thọ 1",
-   "msg": "Tin báo cáo lớp D2 (18/18) ký tên Lê Thị Hường, nhưng danh sách ghi cô Hường chủ nhiệm D1, D2 là cô Lê Thị Lâm",
-   "why": "Cần xác minh số liệu thuộc lớp D1 hay D2",
-   "at": "16:20 10/12"
   }
  ],
  "roster": {
@@ -1089,12 +1077,12 @@
    },
    {
     "c": "D1",
-    "t": "Lê Thị Hường",
+    "t": "Lê Thị Lâm",
     "y": 0
    },
    {
     "c": "D2",
-    "t": "Lê Thị Lâm",
+    "t": "Lê Thị Hường",
     "y": 0
    },
    {
