@@ -23,7 +23,7 @@ h2{font-size:19px;font-weight:700;margin:30px 0 12px}
 .pill{display:inline-block;padding:2px 9px;border-radius:7px;font-size:13px;font-weight:600;white-space:nowrap}
 .p-na{background:var(--card);color:var(--mute)}.p-ok{background:var(--okb);color:var(--ok)}.p-mid{background:var(--midb);color:var(--mid)}.p-low{background:var(--lowb);color:var(--low)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.gc{font-size:12px;opacity:.8;min-width:150px}</style>
+.gc{font-size:12px;opacity:.8;min-width:150px}.du{color:var(--ok);font-weight:600}.dd{color:var(--low);font-weight:600}.dz{color:var(--mute)}</style>
 </head>
 <body>
 <div class="wrap">
@@ -77,9 +77,9 @@ tr.open .car{transform:rotate(90deg)}
 @media(max-width:600px){.tb{font-size:13px}.tb th,.tb td{padding:8px 6px}.tb .hide-sm{display:none}.tb tr.cls td:first-child{padding-left:26px}}
 </style>
 <h2>Tổng hợp theo trường</h2>
-<p class="sub" style="margin:-6px 0 10px">Xếp hạng theo tỉ lệ học sinh có phụ huynh đã cài (HS có PH đã cài / sĩ số); cùng tỉ lệ thì đơn vị cập nhật sớm hơn xếp trên. Bấm vào tên trường để xem thứ hạng các lớp.</p>
+<p class="sub" style="margin:-6px 0 10px">Xếp hạng theo tỉ lệ học sinh có phụ huynh đã cài (HS có PH đã cài / sĩ số); cùng tỉ lệ thì đơn vị cập nhật sớm hơn xếp trên. Cột “So với lần trước” cho biết tỉ lệ HS tăng/giảm bao nhiêu % so với lần cập nhật ghi ở ô thứ tư phía trên. Bấm vào tên trường để xem thứ hạng các lớp.</p>
 <table class="tb" id="sum">
-<thead><tr><th class="r" style="width:52px">Hạng</th><th>Trường / lớp</th><th class="r">Số lớp</th><th class="r">PHHS đã tích hợp</th><th class="r">HS có PH đã cài</th><th class="r">Sĩ số</th><th class="r">Tỉ lệ HS</th></tr></thead>
+<thead><tr><th class="r" style="width:52px">Hạng</th><th>Trường / lớp</th><th class="r">Số lớp</th><th class="r">PHHS đã tích hợp</th><th class="r">HS có PH đã cài</th><th class="r">Sĩ số</th><th class="r">Tỉ lệ HS</th><th class="r">So với lần trước</th></tr></thead>
 <tbody></tbody>
 </table>
 
@@ -109,7 +109,7 @@ tr.open .car{transform:rotate(90deg)}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .chip:focus-visible{outline:2px solid var(--sumt);outline-offset:2px}
 .chip small{opacity:.75;margin-left:4px}
-</style>
+.tb th.r,.dt th.r{text-align:right}</style>
 <div class="chips" id="chips" role="group" aria-label="Chọn trường"></div>
 <div id="detail"></div>
 <div id="other"></div>
@@ -132,10 +132,16 @@ const R=D.roster||{};Object.keys(R).forEach(s=>{if(!by[s]){by[s]={x:0,y:0,rows:[
 const other=[];(D.flags||[]).forEach(f=>by[f.s]?by[f.s].flags.push(f):other.push(f));
 const X=order.reduce((a,s)=>a+by[s].x,0),Y=order.reduce((a,s)=>a+by[s].y,0),H=order.reduce((a,s)=>a+by[s].rows.reduce((b,r)=>b+Math.min(+r.x,+r.y||0),0),0),P=pct(H,Y);
 const repN=o=>o.rows.filter(r=>!r.miss).length;
+const PV=(D.prev&&D.prev.c)||null;
+const hp=(x,y)=>Math.min(+x,+y||0);
+const pv=r=>PV?(PV[r.s+'|'+r.c]||0):0;
+const dl=r=>(r.miss||!PV)?null:pct(hp(r.x,r.y),r.y)-pct(hp(pv(r),r.y),r.y);
+const fd=d=>d==null?'–':(Math.abs(d)<0.05?'0%':(d>0?'+':'')+f1(d)+'%');
+const fdc=d=>`<span class="${d==null||Math.abs(d)<0.05?'dz':d>0?'du':'dd'}">${fd(d)}</span>`;
 const cpill=r=>r.miss?'<span class="pill p-na">Chưa BC</span>':pill(pct(r.x,r.y));
 const tk=a=>{const m=String(a||'').match(/(\d{1,2}):(\d{2})\s+(\d{1,2})\/(\d{1,2})/);return m?((+m[4])*1e6+(+m[3])*1e4+(+m[1])*100+(+m[2])):9e9};
 const cmp=(p1,t1,p2,t2)=>Math.abs(p2-p1)>1e-9?p2-p1:t1-t2;
-order.forEach(s=>{const o=by[s];o.rows.forEach(r=>r.k=tk(r.at));o.rows.sort((a,b)=>cmp(pct(Math.min(+a.x,+a.y),a.y),a.k,pct(Math.min(+b.x,+b.y),b.y),b.k));o.h=o.rows.reduce((t,r)=>t+Math.min(+r.x,+r.y||0),0);o.rows.forEach((r,i)=>r.rank=i+1);o.k=o.rows.length?Math.max(...o.rows.map(r=>r.k)):9e9});
+order.forEach(s=>{const o=by[s];o.rows.forEach(r=>r.k=tk(r.at));o.rows.sort((a,b)=>cmp(pct(Math.min(+a.x,+a.y),a.y),a.k,pct(Math.min(+b.x,+b.y),b.y),b.k));o.h=o.rows.reduce((t,r)=>t+Math.min(+r.x,+r.y||0),0);o.ph=o.rows.reduce((t,r)=>t+(r.miss?0:hp(pv(r),r.y)),0);o.dp=PV&&o.rows.length?pct(o.h,o.y)-pct(o.ph,o.y):null;o.rows.forEach((r,i)=>r.rank=i+1);o.k=o.rows.length?Math.max(...o.rows.map(r=>r.k)):9e9});
 const ranked=[...order].sort((a,b)=>{const A=by[a],B=by[b];if(!A.rows.length||!B.rows.length)return (!A.rows.length)-(!B.rows.length);return cmp(pct(A.h,A.y),A.k,pct(B.h,B.y),B.k)});
 let rk=0;ranked.forEach(s=>{by[s].rank=by[s].rows.length?++rk:null});
 const medal=n=>n?`<b>${n}</b>`:'–';
@@ -143,28 +149,30 @@ document.getElementById('updated').textContent='Cập nhật đến '+D.updated;
 document.getElementById('k1').textContent=nf(X)+' / '+nf(Y);
 document.getElementById('k2').textContent=f1(P)+'%';
 document.getElementById('k3').textContent=D.classes.length+' lớp';
-if(D.prev&&D.prev.x!=null){const d=X-D.prev.x;document.getElementById('k4').textContent=(d>=0?'+':'')+nf(d)+' PHHS';document.getElementById('k4l').textContent='Tăng so lần trước ('+(D.prev.updated||'')+')'}
+const HP=order.reduce((a,s)=>a+by[s].ph,0),DP=PV?pct(H,Y)-pct(HP,Y):null;
+if(PV){document.getElementById('k4').innerHTML=fdc(DP);document.getElementById('k4l').textContent='Tỉ lệ HS so với lúc '+(D.prev.updated||'lần trước')}
+else if(D.prev&&D.prev.x!=null){const d=X-D.prev.x;document.getElementById('k4').textContent=(d>=0?'+':'')+nf(d)+' PHHS';document.getElementById('k4l').textContent='Tăng so lần trước ('+(D.prev.updated||'')+')'}
 else{const m=order.filter(s=>!by[s].rows.length).length;document.getElementById('k4l').textContent='Trường chưa báo cáo';document.getElementById('k4').textContent=m+' trường'}
 let h='';
-ranked.forEach((s,i)=>{const o=by[s];if(!o.rows.length){h+=`<tr><td class="r">–</td><td>${esc(s)}</td><td class="r">0</td><td colspan="4" class="r none">Chưa có lớp nào báo cáo</td></tr>`;return}
+ranked.forEach((s,i)=>{const o=by[s];if(!o.rows.length){h+=`<tr><td class="r">–</td><td>${esc(s)}</td><td class="r">0</td><td colspan="5" class="r none">Chưa có lớp nào báo cáo</td></tr>`;return}
 const p=pct(o.h,o.y);
-h+=`<tr class="sch" data-i="${i}"><td class="r">${medal(o.rank)}</td><td><button class="tog" aria-expanded="false" aria-controls="g${i}"><span class="car" aria-hidden="true">▶</span>${esc(s)}</button><div class="bar"><i style="width:${Math.min(p,100)}%;background:var(--${lvl(p)})"></i></div></td><td class="r">${repN(o)}/${o.rows.length}</td><td class="r">${nf(o.x)}</td><td class="r">${nf(o.h)}</td><td class="r">${nf(o.y)}</td><td class="r">${pill(p)}</td></tr>`;
-o.rows.forEach(r=>{const q=pct(r.x,r.y);h+=`<tr class="cls g${i}" hidden><td class="r" style="padding-left:10px">${r.miss?'–':r.rank}</td><td>Lớp ${esc(r.c)}${r.t?' · '+esc(r.t):''}</td><td></td><td class="r">${esc(r.x)}</td><td class="r">${r.miss&&!r.y?'–':Math.min(+r.x,+r.y)}</td><td class="r">${r.miss&&!r.y?'–':esc(r.y)}</td><td class="r">${cpill(r)}</td></tr>`})});
-h+=`<tr class="tot"><td></td><td>Tổng toàn xã</td><td class="r">${D.classes.length}</td><td class="r">${nf(X)}</td><td class="r">${nf(H)}</td><td class="r">${nf(Y)}</td><td class="r">${esc(f1(P))}%</td></tr>`;
+h+=`<tr class="sch" data-i="${i}"><td class="r">${medal(o.rank)}</td><td><button class="tog" aria-expanded="false" aria-controls="g${i}"><span class="car" aria-hidden="true">▶</span>${esc(s)}</button><div class="bar"><i style="width:${Math.min(p,100)}%;background:var(--${lvl(p)})"></i></div></td><td class="r">${repN(o)}/${o.rows.length}</td><td class="r">${nf(o.x)}</td><td class="r">${nf(o.h)}</td><td class="r">${nf(o.y)}</td><td class="r">${pill(p)}</td><td class="r">${fdc(o.dp)}</td></tr>`;
+o.rows.forEach(r=>{const q=pct(r.x,r.y);h+=`<tr class="cls g${i}" hidden><td class="r" style="padding-left:10px">${r.miss?'–':r.rank}</td><td>Lớp ${esc(r.c)}${r.t?' · '+esc(r.t):''}</td><td></td><td class="r">${esc(r.x)}</td><td class="r">${r.miss&&!r.y?'–':Math.min(+r.x,+r.y)}</td><td class="r">${r.miss&&!r.y?'–':esc(r.y)}</td><td class="r">${cpill(r)}</td><td class="r">${fdc(dl(r))}</td></tr>`})});
+h+=`<tr class="tot"><td></td><td>Tổng toàn xã</td><td class="r">${D.classes.length}</td><td class="r">${nf(X)}</td><td class="r">${nf(H)}</td><td class="r">${nf(Y)}</td><td class="r">${esc(f1(P))}%</td><td class="r">${fdc(DP)}</td></tr>`;
 const tb=document.querySelector('#sum tbody');tb.innerHTML=h;
 tb.addEventListener('click',e=>{const tr=e.target.closest('tr.sch');if(!tr)return;const i=tr.dataset.i,open=!tr.classList.contains('open');tr.classList.toggle('open',open);tr.querySelector('.tog').setAttribute('aria-expanded',open);tb.querySelectorAll('tr.g'+i).forEach(r=>r.hidden=!open)});
 const flagHtml=fs=>fs.map(f=>`<div class="flag">Tin cần xem lại <span class="time">(${esc(f.at)})</span>: <q>${esc(f.msg)}</q><em>${esc(f.why)}</em></div>`).join('');
 const updK=(()=>{const m=String(D.updated||'').match(/(\d{1,2})\/(\d{1,2})\/\d{4}/);return m?(+m[2])*100+(+m[1]):0})();
 const rdate=a=>{const m=String(a||'').match(/(\d{1,2})\/(\d{1,2})\s*$/);return m?{d:+m[1],m:+m[2]}:null};
 const note=r=>{if(r.miss)return '';const a=[];const d=rdate(r.at);if(d&&d.m*100+d.d<updK)a.push('Số liệu theo tin ngày '+d.d+'/'+d.m+(r.e?' (giờ ước tính)':'')+', chưa báo lại');if(r.n)a.push(r.n);return a.join('; ')};
-const rowHtml=(r,withSchool)=>`<tr>${withSchool?`<td class="r">${by[r.s].rank??'–'}</td><td>${esc(r.s)}</td>`:''}<td class="r">${r.miss?'–':r.rank}</td><td>${esc(r.c)}</td><td>${esc(r.t)}</td><td class="r">${esc(r.x)}</td><td class="r">${r.miss&&!r.y?'–':esc(r.y)}</td><td class="r">${cpill(r)}</td><td class="time hide-sm">${esc(r.at)}</td><td class="gc">${esc(note(r))}</td></tr>`;
-const thead=w=>`<thead><tr>${w?'<th class="r">Hạng trường</th><th>Trường</th>':''}<th class="r">Hạng lớp</th><th>Lớp</th><th>GVCN</th><th class="r">PHHS đã tích hợp</th><th class="r">Sĩ số</th><th class="r">Tỉ lệ</th><th class="hide-sm">Báo cáo lúc</th><th>Ghi chú</th></tr></thead>`;
-const sumRow=(label,x,y,w,h)=>`<tr class="s">${w?'<td></td>':''}<td>${esc(label)}</td><td></td>${w?'<td></td>':''}<td></td><td class="r">${nf(x)}</td><td class="r">${nf(y)}</td><td class="r">${esc(f1(pct(h??x,y)))}%</td><td class="hide-sm"></td><td></td></tr>`;
-const renderAll=()=>{let rows='';ranked.forEach(s=>{const o=by[s];if(!o.rows.length)return;rows+=o.rows.map(r=>rowHtml(r,true)).join('')+sumRow('Cộng '+s,o.x,o.y,true,o.h)});
+const rowHtml=(r,withSchool)=>`<tr>${withSchool?`<td class="r">${by[r.s].rank??'–'}</td><td>${esc(r.s)}</td>`:''}<td class="r">${r.miss?'–':r.rank}</td><td>${esc(r.c)}</td><td>${esc(r.t)}</td><td class="r">${esc(r.x)}</td><td class="r">${r.miss&&!r.y?'–':esc(r.y)}</td><td class="r">${cpill(r)}</td><td class="r">${fdc(dl(r))}</td><td class="time hide-sm">${esc(r.at)}</td><td class="gc">${esc(note(r))}</td></tr>`;
+const thead=w=>`<thead><tr>${w?'<th class="r">Hạng trường</th><th>Trường</th>':''}<th class="r">Hạng lớp</th><th>Lớp</th><th>GVCN</th><th class="r">PHHS đã tích hợp</th><th class="r">Sĩ số</th><th class="r">Tỉ lệ</th><th class="r">Tăng/giảm</th><th class="hide-sm">Báo cáo lúc</th><th>Ghi chú</th></tr></thead>`;
+const sumRow=(label,x,y,w,h,dp)=>`<tr class="s">${w?'<td></td>':''}<td>${esc(label)}</td><td></td>${w?'<td></td>':''}<td></td><td class="r">${nf(x)}</td><td class="r">${nf(y)}</td><td class="r">${esc(f1(pct(h??x,y)))}%</td><td class="r">${dp===undefined?'':fdc(dp)}</td><td class="hide-sm"></td><td></td></tr>`;
+const renderAll=()=>{let rows='';ranked.forEach(s=>{const o=by[s];if(!o.rows.length)return;rows+=o.rows.map(r=>rowHtml(r,true)).join('')+sumRow('Cộng '+s,o.x,o.y,true,o.h,o.dp)});
 const allFlags=order.flatMap(s=>by[s].flags).concat(other);
-return `<section class="sec"><h3>Toàn xã – 6 trường<small>${nf(X)} PHHS · ${nf(H)}/${nf(Y)} HS · ${esc(f1(P))}% · ${D.classes.length} lớp</small></h3>${D.classes.length?`<div style="overflow-x:auto"><table class="dt">${thead(true)}<tbody>${rows}<tr class="s"><td></td><td>Tổng toàn xã</td><td></td><td></td><td></td><td class="r">${nf(X)}</td><td class="r">${nf(Y)}</td><td class="r">${esc(f1(P))}%</td><td class="hide-sm"></td></tr></tbody></table></div>`:'<p class="empty">Chưa có tin báo cáo hợp lệ.</p>'}${flagHtml(allFlags)}</section>`};
+return `<section class="sec"><h3>Toàn xã – 6 trường<small>${nf(X)} PHHS · ${nf(H)}/${nf(Y)} HS · ${esc(f1(P))}% · ${D.classes.length} lớp</small></h3>${D.classes.length?`<div style="overflow-x:auto"><table class="dt">${thead(true)}<tbody>${rows}<tr class="s"><td></td><td>Tổng toàn xã</td><td></td><td></td><td></td><td class="r">${nf(X)}</td><td class="r">${nf(Y)}</td><td class="r">${esc(f1(P))}%</td><td class="r">${fdc(DP)}</td><td class="hide-sm"></td><td></td></tr></tbody></table></div>`:'<p class="empty">Chưa có tin báo cáo hợp lệ.</p>'}${flagHtml(allFlags)}</section>`};
 const renderOne=s=>{const o=by[s];const p=pct(o.h,o.y);
-return `<section class="sec"><h3>${esc(s)}<small>${o.rows.length?`${nf(o.x)} PHHS · ${nf(o.h)}/${nf(o.y)} HS · ${esc(f1(p))}% · đã báo cáo ${repN(o)}/${o.rows.length} lớp`:'Chưa có lớp nào báo cáo'}</small></h3>${o.rows.length?`<div style="overflow-x:auto"><table class="dt">${thead(false)}<tbody>${o.rows.map(r=>rowHtml(r,false)).join('')}${sumRow('Cộng',o.x,o.y,false,o.h)}</tbody></table></div>`:'<p class="empty">Chưa có tin báo cáo hợp lệ của trường này.</p>'}${flagHtml(o.flags)}</section>`};
+return `<section class="sec"><h3>${esc(s)}<small>${o.rows.length?`${nf(o.x)} PHHS · ${nf(o.h)}/${nf(o.y)} HS · ${esc(f1(p))}% · đã báo cáo ${repN(o)}/${o.rows.length} lớp`:'Chưa có lớp nào báo cáo'}</small></h3>${o.rows.length?`<div style="overflow-x:auto"><table class="dt">${thead(false)}<tbody>${o.rows.map(r=>rowHtml(r,false)).join('')}${sumRow('Cộng',o.x,o.y,false,o.h,o.dp)}</tbody></table></div>`:'<p class="empty">Chưa có tin báo cáo hợp lệ của trường này.</p>'}${flagHtml(o.flags)}</section>`};
 let cur='';
 const chips=document.getElementById('chips');
 const drawChips=()=>{chips.innerHTML=[`<button class="chip" data-s="" aria-pressed="${cur===''}">Tất cả<small>${esc(f1(P))}%</small></button>`].concat(ranked.map(s=>{const o=by[s];return `<button class="chip" data-s="${esc(s)}" aria-pressed="${cur===s}"> ${o.rank?o.rank+'. ':''}${esc(s)}<small>${o.rows.length?esc(f1(pct(o.h,o.y)))+'%':'chưa BC'}</small></button>`})).join('')};
