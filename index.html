@@ -47,6 +47,14 @@ h2{font-size:19px;font-weight:700;margin:30px 0 12px}
 </style>
 <div class="acts"><button class="cp" id="rl" type="button">↻ Tải số liệu mới nhất</button><button class="cp" id="rp" type="button" disabled>Sao chép báo cáo</button></div>
 <details id="rpv" hidden><summary>Xem nội dung báo cáo</summary><pre id="rpt"></pre></details>
+<style>
+.fnav{position:fixed;right:14px;bottom:18px;display:flex;flex-direction:column;gap:8px;z-index:50}
+.fnav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--sumt);background:var(--bg);color:var(--sumt);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.18);opacity:.9}
+.fnav button:hover{opacity:1}
+.fnav button:focus-visible{outline:2px solid var(--sumt);outline-offset:2px}
+</style>
+<div class="fnav"><button type="button" id="goTop" title="Lên đầu trang" aria-label="Lên đầu trang">▲</button><button type="button" id="goBot" title="Xuống cuối trang" aria-label="Xuống cuối trang">▼</button></div>
+<script>(function(){document.getElementById('goTop').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});document.getElementById('goBot').addEventListener('click',function(){window.scrollTo({top:document.documentElement.scrollHeight,behavior:'smooth'})})})();</script>
 <script>(function(){var b=document.getElementById('rl');if(!/github\.io$/.test(location.hostname)){b.hidden=true;return}b.addEventListener('click',function(){b.disabled=true;b.textContent='Đang tải…';location.replace(location.pathname+'?v='+Date.now()+location.hash)})})();</script>
 <style>
 .note{border:1px solid var(--line);background:var(--sum);border-radius:12px;padding:14px 16px;margin-top:12px}
