@@ -38,6 +38,17 @@ h2{font-size:19px;font-weight:700;margin:30px 0 12px}
 <h1>Công an xã Yên Thọ tổng hợp kết quả tích hợp An sinh trên VNeID của phụ huynh các lớp, trường trên địa bàn xã Yên Thọ</h1>
 <p class="sub" id="updated"></p>
 <style>
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.acts .cp{font-weight:600}
+.acts .cp[disabled]{opacity:.5;cursor:default}
+#rpv{margin-top:10px}
+#rpv pre{white-space:pre-wrap;font:14px/1.5 inherit;font-family:inherit;background:var(--card);border-radius:8px;padding:12px 14px;margin:8px 0 0;max-height:420px;overflow:auto}
+#rpv summary{cursor:pointer;color:var(--sumt);font-size:14px}
+</style>
+<div class="acts"><button class="cp" id="rl" type="button">↻ Tải số liệu mới nhất</button><button class="cp" id="rp" type="button" disabled>Sao chép báo cáo</button></div>
+<details id="rpv" hidden><summary>Xem nội dung báo cáo</summary><pre id="rpt"></pre></details>
+<script>(function(){var b=document.getElementById('rl');if(!/github\.io$/.test(location.hostname)){b.hidden=true;return}b.addEventListener('click',function(){b.disabled=true;b.textContent='Đang tải…';location.replace(location.pathname+'?v='+Date.now()+location.hash)})})();</script>
+<style>
 .note{border:1px solid var(--line);background:var(--sum);border-radius:12px;padding:14px 16px;margin-top:12px}
 .note b{color:var(--sumt)}
 .tpl{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px}
@@ -179,6 +190,30 @@ const drawChips=()=>{chips.innerHTML=[`<button class="chip" data-s="" aria-press
 const show=()=>{drawChips();document.getElementById('detail').innerHTML=cur?renderOne(cur):renderAll()};
 chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const s=b.dataset.s;cur=(s===cur)?'':s;show()});
 show();
+const buildReport=()=>{const L=[];const tot=order.reduce((a,s)=>a+by[s].rows.length,0);
+L.push('BÁO CÁO KẾT QUẢ TÍCH HỢP AN SINH TRÊN VNeID CỦA PHỤ HUYNH HỌC SINH XÃ YÊN THỌ');
+L.push('(Số liệu cập nhật đến '+D.updated+')');L.push('');
+L.push('1. Toàn xã: '+nf(X)+'/'+nf(Y)+' PHHS đã tích hợp, đạt '+f1(P)+'%; đã báo cáo '+D.classes.length+'/'+tot+' lớp.'+(PV&&DP!=null?' So với lúc '+(D.prev.updated||'lần trước')+': '+fd(DP)+'.':''));
+L.push('');L.push('2. Xếp hạng các trường (theo tỉ lệ):');
+ranked.forEach(s=>{const o=by[s];L.push(o.rows.length&&repN(o)?`   ${o.rank}. ${s}: ${nf(o.x)}/${nf(o.y)} PHHS – ${f1(pct(o.h,o.y))}% (đã báo cáo ${repN(o)}/${o.rows.length} lớp)`:`   –. ${s}: chưa có lớp báo cáo`)});
+const all=order.flatMap(s=>by[s].rows).filter(r=>!r.miss);
+const full=all.filter(r=>+r.x>=+r.y&&+r.y>0);
+L.push('');L.push('3. Số lớp đạt từ 100% trở lên: '+full.length+' lớp');
+ranked.forEach(s=>{const n=full.filter(r=>r.s===s).length;if(n)L.push('   - '+s+': '+n+'/'+by[s].rows.length+' lớp')});
+all.sort((a,b)=>cmp(pct(+a.x,a.y),a.k,pct(+b.x,b.y),b.k));
+L.push('');L.push('4. 15 lớp dẫn đầu toàn xã:');
+all.slice(0,15).forEach((r,i)=>L.push(`   ${i+1}. Lớp ${r.c} – ${r.s}${r.t?' (GVCN '+r.t+')':''}: ${r.x}/${r.y} – ${f1(pct(+r.x,r.y))}%`));
+const miss=ranked.map(s=>[s,by[s].rows.filter(r=>r.miss)]).filter(v=>v[1].length);
+const mN=miss.reduce((a,v)=>a+v[1].length,0);
+L.push('');L.push('5. Các lớp chưa báo cáo: '+mN+' lớp');
+miss.forEach(([s,rs])=>{L.push('   - '+s+' ('+rs.length+' lớp): '+rs.map(r=>'Lớp '+r.c+(r.t?' – '+r.t:'')).join('; '))});
+if(mN){L.push('');L.push('Đề nghị các thầy cô GVCN các lớp chưa báo cáo khẩn trương đôn đốc phụ huynh cài đặt, tích hợp An sinh trên VNeID và báo cáo trong nhóm theo mẫu:');L.push('"'+document.getElementById('tpl').textContent+'"')}
+L.push('');L.push('Xem chi tiết: https://conganyentho.github.io');
+return L.join('\n')};
+const rpTxt=buildReport();document.getElementById('rpt').textContent=rpTxt;document.getElementById('rpv').hidden=false;
+const rp=document.getElementById('rp');rp.disabled=false;
+rp.addEventListener('click',async()=>{let ok=false;try{await navigator.clipboard.writeText(rpTxt);ok=true}catch(e){const ta=document.createElement('textarea');ta.value=rpTxt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{ok=document.execCommand('copy')}catch(_){}ta.remove()}
+if(ok){rp.textContent='Đã sao chép – dán vào Zalo'}else{document.getElementById('rpv').open=true;const r=document.createRange();r.selectNodeContents(document.getElementById('rpt'));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);rp.textContent='Đã chọn, nhấn Ctrl+C'}setTimeout(()=>rp.textContent='Sao chép báo cáo',3000)});
 const cp=document.getElementById('cp');
 cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('tpl').textContent);cp.textContent='Đã sao chép'}catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById('tpl'));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);cp.textContent='Đã chọn, nhấn Ctrl+C'}setTimeout(()=>cp.textContent='Sao chép mẫu',2500)});
 }
