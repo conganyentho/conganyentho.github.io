@@ -1,19 +1,19 @@
 {
- "updated": "09h06 ngày 11/12/2026",
+ "updated": "11h10 ngày 11/12/2026",
  "prev": {
-  "x": 3025,
-  "updated": "07h40 ngày 11/12/2026",
+  "x": 3169,
+  "updated": "09h06 ngày 11/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 27,
    "MN Yên Thọ 1|A3": 28,
-   "MN Yên Thọ 1|A4": 26,
+   "MN Yên Thọ 1|A4": 28,
    "MN Yên Thọ 1|A5": 35,
    "MN Yên Thọ 1|A6": 40,
    "MN Yên Thọ 1|B1": 29,
    "MN Yên Thọ 1|B2": 28,
    "MN Yên Thọ 1|B4": 20,
-   "MN Yên Thọ 1|B5": 27,
+   "MN Yên Thọ 1|B5": 30,
    "MN Yên Thọ 1|C1": 24,
    "MN Yên Thọ 1|C2": 23,
    "MN Yên Thọ 1|C3": 27,
@@ -56,7 +56,7 @@
    "TH Yên Thọ 1|1A3": 27,
    "TH Yên Thọ 1|1A4": 35,
    "TH Yên Thọ 1|1A5": 33,
-   "TH Yên Thọ 1|1A6": 20,
+   "TH Yên Thọ 1|1A6": 22,
    "TH Yên Thọ 1|1A7": 19,
    "TH Yên Thọ 1|2A2": 25,
    "TH Yên Thọ 1|2A3": 28,
@@ -71,7 +71,7 @@
    "TH Yên Thọ 1|4A1": 46,
    "TH Yên Thọ 1|4A2": 11,
    "TH Yên Thọ 1|4A3": 27,
-   "TH Yên Thọ 1|4A5": 22,
+   "TH Yên Thọ 1|4A5": 28,
    "TH Yên Thọ 1|4A6": 23,
    "TH Yên Thọ 1|4A7": 24,
    "TH Yên Thọ 1|5A1": 28,
@@ -87,7 +87,7 @@
    "TH Yên Thọ 2|1G": 29,
    "TH Yên Thọ 2|2A": 15,
    "TH Yên Thọ 2|2B": 10,
-   "TH Yên Thọ 2|2E": 22,
+   "TH Yên Thọ 2|2E": 26,
    "TH Yên Thọ 2|2G": 24,
    "TH Yên Thọ 2|3B": 27,
    "TH Yên Thọ 2|3C": 17,
@@ -117,12 +117,12 @@
    "THCS Yên Thọ 2|6D": 18,
    "THCS Yên Thọ 2|6E": 19,
    "THCS Yên Thọ 2|6H": 18,
-   "THCS Yên Thọ 2|7C": 15,
+   "THCS Yên Thọ 2|7C": 19,
    "THCS Yên Thọ 2|7D": 21,
    "THCS Yên Thọ 2|7E": 15,
    "THCS Yên Thọ 2|7G": 20,
    "THCS Yên Thọ 2|8A": 25,
-   "THCS Yên Thọ 2|8B": 13,
+   "THCS Yên Thọ 2|8B": 20,
    "THCS Yên Thọ 2|8C": 19,
    "THCS Yên Thọ 2|8D": 8,
    "THCS Yên Thọ 2|8E": 19,
@@ -130,7 +130,12 @@
    "THCS Yên Thọ 2|9A": 23,
    "THCS Yên Thọ 2|9B": 18,
    "THCS Yên Thọ 2|9C": 19,
-   "THCS Yên Thọ 2|9E": 15
+   "THCS Yên Thọ 2|9E": 15,
+   "TH Yên Thọ 2|5E": 23,
+   "THCS Yên Thọ 2|7A": 23,
+   "TH Yên Thọ 2|5B": 26,
+   "TH Yên Thọ 2|5A": 28,
+   "THCS Yên Thọ 2|6G": 16
   }
  },
  "schools": [
@@ -172,7 +177,7 @@
    "t": "Lê Thị Hiệp",
    "x": 28,
    "y": 28,
-   "at": "07:42 11/12",
+   "at": "10:43 11/12",
    "n": "Tin 11/12 ghi \"lớp 5-6 tuổi A4\", không ghi tên trường; người báo là cô Hiệp (GVCN), sĩ số khớp"
   },
   {
@@ -816,7 +821,7 @@
    "t": "Lê Thị Kim Oanh",
    "x": 29,
    "y": 36,
-   "at": "13:17 10/12"
+   "at": "09:30 11/12"
   },
   {
    "s": "TH Yên Thọ 2",
@@ -891,7 +896,7 @@
    "t": "Lê Thị Hằng",
    "x": 30,
    "y": 30,
-   "at": "14:19 10/12"
+   "at": "09:17 11/12"
   },
   {
    "s": "TH Yên Thọ 2",
@@ -1116,11 +1121,10 @@
    "s": "THCS Yên Thọ 2",
    "c": "7G",
    "t": "Tô Quang Huy",
-   "x": 20,
+   "x": 21,
    "y": 35,
-   "at": "12:00 09/12",
-   "n": "Cộng dồn: 11 (lần 1) + 9 (lần 2)",
-   "e": 1
+   "at": "11:04 11/12",
+   "n": "Báo tổng 21/35 lúc 11:04 ngày 11/12 (trước đó cộng dồn 11 + 9)"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1201,7 +1205,7 @@
    "t": "Bùi Ngọc Dũng",
    "x": 15,
    "y": 38,
-   "at": "07:00 11/12"
+   "at": "09:43 11/12"
   },
   {
    "s": "TH Yên Thọ 2",
@@ -1243,6 +1247,46 @@
    "x": 16,
    "y": 33,
    "at": "08:58 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "4D",
+   "t": "Bùi Quang Hưng",
+   "x": 12,
+   "y": 32,
+   "at": "09:15 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "3A3",
+   "t": "",
+   "x": 21,
+   "y": 29,
+   "at": "09:17 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "2A1",
+   "t": "",
+   "x": 22,
+   "y": 33,
+   "at": "09:24 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "2D",
+   "t": "Lê Thị Thanh",
+   "x": 28,
+   "y": 35,
+   "at": "09:31 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "5C",
+   "t": "Nguyễn Thị Hương",
+   "x": 15,
+   "y": 31,
+   "at": "11:05 11/12"
   }
  ],
  "flags": [
@@ -1254,7 +1298,7 @@
   },
   {
    "s": "",
-   "msg": "Tin cũ (8–9/12) chưa có tổng số: TH Yên Thọ 1 lớp 4A4, 2A1, 3A4; THCS Yên Thọ 1 lớp 7B",
+   "msg": "Tin cũ (8–9/12) chưa có tổng số: TH Yên Thọ 1 lớp 4A4, 3A4; THCS Yên Thọ 1 lớp 7B",
    "why": "Tin không ghi rõ tổng số/sĩ số; các lớp này để 0 đến khi GVCN báo lại theo mẫu",
    "at": "09/12"
   },
