@@ -1,8 +1,8 @@
 {
- "updated": "21h05 ngày 10/12/2026",
+ "updated": "07h25 ngày 11/12/2026",
  "prev": {
-  "x": 1747,
-  "updated": "17h05 ngày 10/12/2026",
+  "x": 2930,
+  "updated": "21h05 ngày 10/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 27,
@@ -11,66 +11,119 @@
    "MN Yên Thọ 1|A5": 35,
    "MN Yên Thọ 1|A6": 40,
    "MN Yên Thọ 1|B1": 29,
+   "MN Yên Thọ 1|B2": 27,
    "MN Yên Thọ 1|B4": 20,
+   "MN Yên Thọ 1|B5": 27,
    "MN Yên Thọ 1|C1": 24,
    "MN Yên Thọ 1|C2": 23,
    "MN Yên Thọ 1|C3": 27,
    "MN Yên Thọ 1|C4": 31,
    "MN Yên Thọ 1|C5": 23,
    "MN Yên Thọ 1|C6": 19,
+   "MN Yên Thọ 1|D1": 23,
    "MN Yên Thọ 1|D2": 18,
    "MN Yên Thọ 1|D3": 23,
    "MN Yên Thọ 1|D4": 18,
-   "MN Yên Thọ 2|A1": 25,
+   "MN Yên Thọ 1|D6": 14,
+   "MN Yên Thọ 2|A1": 28,
    "MN Yên Thọ 2|A2": 26,
    "MN Yên Thọ 2|A3": 26,
    "MN Yên Thọ 2|A4": 28,
    "MN Yên Thọ 2|A5": 19,
    "MN Yên Thọ 2|A6": 19,
    "MN Yên Thọ 2|A7": 40,
+   "MN Yên Thọ 2|B1": 23,
+   "MN Yên Thọ 2|B2": 19,
    "MN Yên Thọ 2|B3": 27,
    "MN Yên Thọ 2|B4": 25,
    "MN Yên Thọ 2|B5": 28,
-   "MN Yên Thọ 2|B6": 24,
-   "MN Yên Thọ 2|C1": 33,
-   "MN Yên Thọ 2|C2": 31,
-   "MN Yên Thọ 2|C3": 31,
+   "MN Yên Thọ 2|B6": 26,
+   "MN Yên Thọ 2|B7": 37,
+   "MN Yên Thọ 2|C1": 35,
+   "MN Yên Thọ 2|C2": 36,
+   "MN Yên Thọ 2|C3": 41,
    "MN Yên Thọ 2|C4": 36,
    "MN Yên Thọ 2|C5": 18,
-   "MN Yên Thọ 2|D1": 20,
-   "MN Yên Thọ 2|D2": 23,
+   "MN Yên Thọ 2|C6": 36,
+   "MN Yên Thọ 2|D1": 23,
+   "MN Yên Thọ 2|D2": 28,
    "MN Yên Thọ 2|D3": 20,
    "MN Yên Thọ 2|D4": 14,
-   "MN Yên Thọ 2|D5": 20,
+   "MN Yên Thọ 2|D5": 23,
+   "TH Yên Thọ 1|1A1": 14,
+   "TH Yên Thọ 1|1A2": 21,
    "TH Yên Thọ 1|1A3": 27,
    "TH Yên Thọ 1|1A4": 35,
+   "TH Yên Thọ 1|1A5": 33,
+   "TH Yên Thọ 1|1A6": 20,
    "TH Yên Thọ 1|1A7": 19,
+   "TH Yên Thọ 1|2A2": 25,
+   "TH Yên Thọ 1|2A3": 28,
+   "TH Yên Thọ 1|2A4": 21,
+   "TH Yên Thọ 1|2A5": 17,
    "TH Yên Thọ 1|2A6": 25,
    "TH Yên Thọ 1|2A7": 22,
+   "TH Yên Thọ 1|2A8": 25,
    "TH Yên Thọ 1|3A1": 35,
    "TH Yên Thọ 1|3A2": 26,
    "TH Yên Thọ 1|3A5": 29,
-   "TH Yên Thọ 1|4A": 38,
+   "TH Yên Thọ 1|4A1": 38,
+   "TH Yên Thọ 1|4A2": 11,
+   "TH Yên Thọ 1|4A3": 27,
+   "TH Yên Thọ 1|4A5": 22,
+   "TH Yên Thọ 1|4A6": 23,
+   "TH Yên Thọ 1|4A7": 24,
    "TH Yên Thọ 1|5A1": 24,
    "TH Yên Thọ 1|5A2": 25,
-   "TH Yên Thọ 2|1C": 30,
+   "TH Yên Thọ 1|5A3": 29,
+   "TH Yên Thọ 1|5A5": 18,
+   "TH Yên Thọ 1|5A6": 18,
+   "TH Yên Thọ 2|1B": 15,
+   "TH Yên Thọ 2|1C": 33,
+   "TH Yên Thọ 2|1D": 15,
+   "TH Yên Thọ 2|1E": 29,
    "TH Yên Thọ 2|1G": 29,
+   "TH Yên Thọ 2|2A": 15,
    "TH Yên Thọ 2|2E": 22,
+   "TH Yên Thọ 2|2G": 24,
+   "TH Yên Thọ 2|3B": 27,
    "TH Yên Thọ 2|3C": 17,
+   "TH Yên Thọ 2|3D": 20,
+   "TH Yên Thọ 2|3E": 6,
    "TH Yên Thọ 2|3G": 30,
+   "TH Yên Thọ 2|4A": 18,
+   "TH Yên Thọ 2|4C": 14,
+   "TH Yên Thọ 2|4G": 29,
+   "TH Yên Thọ 2|5D": 20,
    "TH Yên Thọ 2|5G": 34,
    "THCS Yên Thọ 1|6A": 23,
+   "THCS Yên Thọ 1|6C": 34,
+   "THCS Yên Thọ 1|6E": 26,
+   "THCS Yên Thọ 1|7A": 32,
+   "THCS Yên Thọ 1|7C": 22,
    "THCS Yên Thọ 1|8A": 20,
+   "THCS Yên Thọ 1|8B": 16,
    "THCS Yên Thọ 1|8C": 20,
+   "THCS Yên Thọ 1|8E": 15,
+   "THCS Yên Thọ 1|9C": 23,
+   "THCS Yên Thọ 1|9D": 20,
    "THCS Yên Thọ 1|9E": 39,
    "THCS Yên Thọ 2|6A": 19,
+   "THCS Yên Thọ 2|6B": 29,
    "THCS Yên Thọ 2|6C": 14,
-   "THCS Yên Thọ 2|6D": 13,
-   "THCS Yên Thọ 2|7C": 14,
+   "THCS Yên Thọ 2|6D": 18,
+   "THCS Yên Thọ 2|6E": 19,
+   "THCS Yên Thọ 2|6H": 15,
+   "THCS Yên Thọ 2|7C": 15,
+   "THCS Yên Thọ 2|7D": 19,
+   "THCS Yên Thọ 2|7E": 15,
+   "THCS Yên Thọ 2|7G": 20,
    "THCS Yên Thọ 2|8A": 25,
    "THCS Yên Thọ 2|8B": 13,
    "THCS Yên Thọ 2|8C": 19,
+   "THCS Yên Thọ 2|8D": 8,
    "THCS Yên Thọ 2|8E": 18,
+   "THCS Yên Thọ 2|8G": 14,
    "THCS Yên Thọ 2|9A": 23,
    "THCS Yên Thọ 2|9B": 18,
    "THCS Yên Thọ 2|9C": 19,
@@ -146,9 +199,9 @@
    "s": "MN Yên Thọ 1",
    "c": "B2",
    "t": "Viên Thị Vân",
-   "x": 27,
+   "x": 28,
    "y": 28,
-   "at": "21:02 10/12"
+   "at": "21:37 10/12"
   },
   {
    "s": "MN Yên Thọ 1",
@@ -249,6 +302,14 @@
   },
   {
    "s": "MN Yên Thọ 1",
+   "c": "D5",
+   "t": "Đỗ Minh Ngọc",
+   "x": 14,
+   "y": 14,
+   "at": "21:09 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
    "c": "D6",
    "t": "Bùi Thị Nguyệt",
    "x": 14,
@@ -259,10 +320,10 @@
    "s": "MN Yên Thọ 2",
    "c": "A1",
    "t": "Hoàng Thị Hiên",
-   "x": 28,
+   "x": 29,
    "y": 25,
-   "at": "11:41 10/12",
-   "n": "Cả bố và mẹ cùng cài (cài thêm 3)"
+   "at": "07:05 11/12",
+   "n": "Cả bố và mẹ cùng cài; 11/12 thêm 1 PH, 7 PH đang chờ xác thực"
   },
   {
    "s": "MN Yên Thọ 2",
@@ -480,10 +541,11 @@
   {
    "s": "TH Yên Thọ 1",
    "c": "1A2",
-   "t": "",
-   "x": 21,
+   "t": "Ngô Thị Sáu",
+   "x": 18,
    "y": 25,
-   "at": "22:23 09/12"
+   "at": "07:09 11/12",
+   "n": "Báo 18/25 sáng 11/12 (tin ngày 9/12 ghi 21/25)"
   },
   {
    "s": "TH Yên Thọ 1",
@@ -612,11 +674,12 @@
   },
   {
    "s": "TH Yên Thọ 1",
-   "c": "4A",
-   "t": "cô Lan",
-   "x": 38,
+   "c": "4A1",
+   "t": "Mạc Thị Lan",
+   "x": 46,
    "y": 38,
-   "at": "10:00 10/12"
+   "at": "06:48 11/12",
+   "n": "38/38 báo ngày 8/12, thêm 8 PH (cả bố và mẹ) báo 11/12"
   },
   {
    "s": "TH Yên Thọ 1",
@@ -664,9 +727,9 @@
    "s": "TH Yên Thọ 1",
    "c": "5A1",
    "t": "",
-   "x": 24,
+   "x": 28,
    "y": 35,
-   "at": "13:17 10/12"
+   "at": "05:31 11/12"
   },
   {
    "s": "TH Yên Thọ 1",
@@ -689,10 +752,9 @@
    "s": "TH Yên Thọ 1",
    "c": "5A5",
    "t": "Đỗ Thị Nga",
-   "x": 18,
+   "x": 25,
    "y": 37,
-   "at": "12:00 09/12",
-   "e": 1
+   "at": "21:07 10/12"
   },
   {
    "s": "TH Yên Thọ 1",
@@ -701,6 +763,14 @@
    "x": 18,
    "y": 30,
    "at": "22:24 09/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "1A",
+   "t": "Đoàn Thị Lan",
+   "x": 26,
+   "y": 32,
+   "at": "21:53 10/12"
   },
   {
    "s": "TH Yên Thọ 2",
@@ -751,6 +821,14 @@
    "x": 15,
    "y": 31,
    "at": "20:04 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "2B",
+   "t": "Lê Thị Thu Hiền",
+   "x": 10,
+   "y": 33,
+   "at": "05:59 11/12"
   },
   {
    "s": "TH Yên Thọ 2",
@@ -875,18 +953,17 @@
    "s": "THCS Yên Thọ 1",
    "c": "6E",
    "t": "Hồ Thị Mai",
-   "x": 26,
+   "x": 31,
    "y": 40,
-   "at": "21:26 09/12"
+   "at": "21:38 10/12"
   },
   {
    "s": "THCS Yên Thọ 1",
    "c": "7A",
    "t": "Lê Thị Khuyên",
-   "x": 32,
+   "x": 38,
    "y": 45,
-   "at": "21:00 09/12",
-   "e": 1
+   "at": "21:17 10/12"
   },
   {
    "s": "THCS Yên Thọ 1",
@@ -953,9 +1030,9 @@
    "s": "THCS Yên Thọ 1",
    "c": "9E",
    "t": "Trịnh Thế Khương",
-   "x": 39,
+   "x": 42,
    "y": 46,
-   "at": "15:42 10/12"
+   "at": "22:57 10/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1001,9 +1078,10 @@
    "s": "THCS Yên Thọ 2",
    "c": "6H",
    "t": "Lê Ngọc Trí",
-   "x": 15,
+   "x": 18,
    "y": 33,
-   "at": "19:59 10/12"
+   "at": "06:26 11/12",
+   "n": "Cộng dồn: 15 (10/12) + 3 (báo 11/12)"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1017,10 +1095,10 @@
    "s": "THCS Yên Thọ 2",
    "c": "7D",
    "t": "Lương Khắc Việt",
-   "x": 19,
+   "x": 21,
    "y": 36,
-   "at": "12:00 09/12",
-   "e": 1
+   "at": "05:52 11/12",
+   "n": "Cộng dồn: 19 (9/12) + 2 PH cài TKAS (báo 11/12)"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1076,9 +1154,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "8E",
    "t": "Lê Trọng Văn",
-   "x": 18,
+   "x": 19,
    "y": 34,
-   "at": "13:17 10/12"
+   "at": "06:28 11/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1117,9 +1195,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "9E",
    "t": "Bùi Ngọc Dũng",
-   "x": 11,
-   "y": 40,
-   "at": "13:17 10/12"
+   "x": 15,
+   "y": 38,
+   "at": "07:00 11/12"
   }
  ],
  "flags": [
@@ -1131,7 +1209,7 @@
   },
   {
    "s": "",
-   "msg": "Tin cũ (8–9/12) chưa có tổng số: TH Yên Thọ 1 lớp 4A4, 2A1, 3A4; TH Yên Thọ 2 lớp 1A; THCS Yên Thọ 1 lớp 7B; THCS Yên Thọ 2 lớp 7A",
+   "msg": "Tin cũ (8–9/12) chưa có tổng số: TH Yên Thọ 1 lớp 4A4, 2A1, 3A4; THCS Yên Thọ 1 lớp 7B; THCS Yên Thọ 2 lớp 7A",
    "why": "Tin không ghi rõ tổng số/sĩ số; các lớp này để 0 đến khi GVCN báo lại theo mẫu",
    "at": "09/12"
   }
