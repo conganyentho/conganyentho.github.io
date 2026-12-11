@@ -1,2030 +1,2016 @@
 {
+ "updated": "17h10 ngày 11/12/2026",
+ "prev": {
+  "x": 3291,
   "updated": "14h15 ngày 11/12/2026",
-  "prev": {
-    "x": 3268,
-    "updated": "11h10 ngày 11/12/2026",
-    "c": {
-      "MN Yên Thọ 1|A1": 28,
-      "MN Yên Thọ 1|A2": 27,
-      "MN Yên Thọ 1|A3": 28,
-      "MN Yên Thọ 1|A4": 28,
-      "MN Yên Thọ 1|A5": 35,
-      "MN Yên Thọ 1|A6": 40,
-      "MN Yên Thọ 1|B1": 29,
-      "MN Yên Thọ 1|B2": 28,
-      "MN Yên Thọ 1|B4": 20,
-      "MN Yên Thọ 1|B5": 30,
-      "MN Yên Thọ 1|C1": 24,
-      "MN Yên Thọ 1|C2": 23,
-      "MN Yên Thọ 1|C3": 27,
-      "MN Yên Thọ 1|C4": 31,
-      "MN Yên Thọ 1|C5": 23,
-      "MN Yên Thọ 1|C6": 19,
-      "MN Yên Thọ 1|D1": 23,
-      "MN Yên Thọ 1|D2": 18,
-      "MN Yên Thọ 1|D3": 23,
-      "MN Yên Thọ 1|D4": 18,
-      "MN Yên Thọ 1|D5": 14,
-      "MN Yên Thọ 1|D6": 14,
-      "MN Yên Thọ 2|A1": 29,
-      "MN Yên Thọ 2|A2": 26,
-      "MN Yên Thọ 2|A3": 26,
-      "MN Yên Thọ 2|A4": 28,
-      "MN Yên Thọ 2|A5": 19,
-      "MN Yên Thọ 2|A6": 22,
-      "MN Yên Thọ 2|A7": 40,
-      "MN Yên Thọ 2|B1": 23,
-      "MN Yên Thọ 2|B2": 19,
-      "MN Yên Thọ 2|B3": 27,
-      "MN Yên Thọ 2|B4": 25,
-      "MN Yên Thọ 2|B5": 28,
-      "MN Yên Thọ 2|B6": 26,
-      "MN Yên Thọ 2|B7": 37,
-      "MN Yên Thọ 2|C1": 35,
-      "MN Yên Thọ 2|C2": 36,
-      "MN Yên Thọ 2|C3": 41,
-      "MN Yên Thọ 2|C4": 36,
-      "MN Yên Thọ 2|C5": 18,
-      "MN Yên Thọ 2|C6": 36,
-      "MN Yên Thọ 2|D1": 23,
-      "MN Yên Thọ 2|D2": 28,
-      "MN Yên Thọ 2|D3": 20,
-      "MN Yên Thọ 2|D4": 14,
-      "MN Yên Thọ 2|D5": 23,
-      "TH Yên Thọ 1|1A1": 14,
-      "TH Yên Thọ 1|1A2": 18,
-      "TH Yên Thọ 1|1A3": 27,
-      "TH Yên Thọ 1|1A4": 35,
-      "TH Yên Thọ 1|1A5": 33,
-      "TH Yên Thọ 1|1A6": 22,
-      "TH Yên Thọ 1|1A7": 19,
-      "TH Yên Thọ 1|2A2": 25,
-      "TH Yên Thọ 1|2A3": 28,
-      "TH Yên Thọ 1|2A4": 21,
-      "TH Yên Thọ 1|2A5": 17,
-      "TH Yên Thọ 1|2A6": 25,
-      "TH Yên Thọ 1|2A7": 22,
-      "TH Yên Thọ 1|2A8": 25,
-      "TH Yên Thọ 1|3A1": 35,
-      "TH Yên Thọ 1|3A2": 26,
-      "TH Yên Thọ 1|3A5": 29,
-      "TH Yên Thọ 1|4A1": 46,
-      "TH Yên Thọ 1|4A2": 11,
-      "TH Yên Thọ 1|4A3": 27,
-      "TH Yên Thọ 1|4A5": 28,
-      "TH Yên Thọ 1|4A6": 23,
-      "TH Yên Thọ 1|4A7": 24,
-      "TH Yên Thọ 1|5A1": 28,
-      "TH Yên Thọ 1|5A2": 25,
-      "TH Yên Thọ 1|5A3": 29,
-      "TH Yên Thọ 1|5A5": 25,
-      "TH Yên Thọ 1|5A6": 18,
-      "TH Yên Thọ 2|1A": 26,
-      "TH Yên Thọ 2|1B": 15,
-      "TH Yên Thọ 2|1C": 33,
-      "TH Yên Thọ 2|1D": 15,
-      "TH Yên Thọ 2|1E": 29,
-      "TH Yên Thọ 2|1G": 29,
-      "TH Yên Thọ 2|2A": 15,
-      "TH Yên Thọ 2|2B": 10,
-      "TH Yên Thọ 2|2E": 26,
-      "TH Yên Thọ 2|2G": 24,
-      "TH Yên Thọ 2|3B": 27,
-      "TH Yên Thọ 2|3C": 17,
-      "TH Yên Thọ 2|3D": 20,
-      "TH Yên Thọ 2|3E": 6,
-      "TH Yên Thọ 2|3G": 30,
-      "TH Yên Thọ 2|4A": 18,
-      "TH Yên Thọ 2|4C": 14,
-      "TH Yên Thọ 2|4G": 29,
-      "TH Yên Thọ 2|5D": 20,
-      "TH Yên Thọ 2|5G": 34,
-      "THCS Yên Thọ 1|6A": 23,
-      "THCS Yên Thọ 1|6C": 34,
-      "THCS Yên Thọ 1|6E": 31,
-      "THCS Yên Thọ 1|7A": 38,
-      "THCS Yên Thọ 1|7C": 22,
-      "THCS Yên Thọ 1|8A": 20,
-      "THCS Yên Thọ 1|8B": 16,
-      "THCS Yên Thọ 1|8C": 20,
-      "THCS Yên Thọ 1|8E": 15,
-      "THCS Yên Thọ 1|9C": 23,
-      "THCS Yên Thọ 1|9D": 20,
-      "THCS Yên Thọ 1|9E": 42,
-      "THCS Yên Thọ 2|6A": 19,
-      "THCS Yên Thọ 2|6B": 29,
-      "THCS Yên Thọ 2|6C": 14,
-      "THCS Yên Thọ 2|6D": 18,
-      "THCS Yên Thọ 2|6E": 19,
-      "THCS Yên Thọ 2|6H": 18,
-      "THCS Yên Thọ 2|7C": 19,
-      "THCS Yên Thọ 2|7D": 21,
-      "THCS Yên Thọ 2|7E": 15,
-      "THCS Yên Thọ 2|7G": 21,
-      "THCS Yên Thọ 2|8A": 25,
-      "THCS Yên Thọ 2|8B": 20,
-      "THCS Yên Thọ 2|8C": 19,
-      "THCS Yên Thọ 2|8D": 8,
-      "THCS Yên Thọ 2|8E": 19,
-      "THCS Yên Thọ 2|8G": 14,
-      "THCS Yên Thọ 2|9A": 23,
-      "THCS Yên Thọ 2|9B": 18,
-      "THCS Yên Thọ 2|9C": 19,
-      "THCS Yên Thọ 2|9E": 15,
-      "TH Yên Thọ 2|5E": 23,
-      "THCS Yên Thọ 2|7A": 23,
-      "TH Yên Thọ 2|5B": 26,
-      "TH Yên Thọ 2|5A": 28,
-      "THCS Yên Thọ 2|6G": 16,
-      "TH Yên Thọ 2|4D": 12,
-      "TH Yên Thọ 1|3A3": 21,
-      "TH Yên Thọ 1|2A1": 22,
-      "TH Yên Thọ 2|2D": 28,
-      "TH Yên Thọ 2|5C": 15
-    }
-  },
-  "schools": [
-    "MN Yên Thọ 1",
-    "MN Yên Thọ 2",
-    "TH Yên Thọ 1",
-    "TH Yên Thọ 2",
-    "THCS Yên Thọ 1",
-    "THCS Yên Thọ 2"
-  ],
-  "classes": [
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "A1",
-      "t": "Trần Thị Quỳnh",
-      "x": 28,
-      "y": 28,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "A2",
-      "t": "Phùng Thị Thảo",
-      "x": 27,
-      "y": 27,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "A3",
-      "t": "Hoàng Thị Thủy",
-      "x": 28,
-      "y": 28,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "A4",
-      "t": "Lê Thị Hiệp",
-      "x": 28,
-      "y": 28,
-      "at": "10:43 11/12",
-      "n": "Tin 11/12 ghi \"lớp 5-6 tuổi A4\", không ghi tên trường; người báo là cô Hiệp (GVCN), sĩ số khớp"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "A5",
-      "t": "Lê Thị Hương",
-      "x": 35,
-      "y": 35,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "A6",
-      "t": "Võ Thị Trang",
-      "x": 40,
-      "y": 40,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "B1",
-      "t": "Lê Thị Phượng",
-      "x": 29,
-      "y": 29,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "B2",
-      "t": "Viên Thị Vân",
-      "x": 28,
-      "y": 28,
-      "at": "21:37 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "B4",
-      "t": "Ninh Thị Hưng",
-      "x": 20,
-      "y": 20,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "B5",
-      "t": "Phạm Thị Vân",
-      "x": 30,
-      "y": 30,
-      "at": "07:51 11/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "C1",
-      "t": "Đỗ Thị Trinh",
-      "x": 24,
-      "y": 24,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "C2",
-      "t": "Lương Thị Phương",
-      "x": 23,
-      "y": 23,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "C3",
-      "t": "Nguyễn Thị Hương",
-      "x": 27,
-      "y": 27,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "C4",
-      "t": "Nguyễn Thị Thúy",
-      "x": 31,
-      "y": 31,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "C5",
-      "t": "Lê Thị Phúc",
-      "x": 23,
-      "y": 23,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "C6",
-      "t": "Lê Thị Lan",
-      "x": 19,
-      "y": 19,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "D1",
-      "t": "Lê Thị Lâm",
-      "x": 23,
-      "y": 23,
-      "at": "20:54 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "D2",
-      "t": "Lê Thị Hường",
-      "x": 18,
-      "y": 18,
-      "at": "10:50 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "D3",
-      "t": "Lâm Thị Thúy",
-      "x": 23,
-      "y": 23,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "D4",
-      "t": "Tạ Thị Tiên",
-      "x": 18,
-      "y": 19,
-      "at": "15:32 10/12",
-      "n": "1 PH ở nước ngoài chưa kích hoạt được"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "D5",
-      "t": "Đỗ Minh Ngọc",
-      "x": 14,
-      "y": 14,
-      "at": "21:09 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "c": "D6",
-      "t": "Bùi Thị Nguyệt",
-      "x": 14,
-      "y": 14,
-      "at": "20:17 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "A1",
-      "t": "Hoàng Thị Hiên",
-      "x": 29,
-      "y": 25,
-      "at": "07:05 11/12",
-      "n": "Cả bố và mẹ cùng cài; 11/12 thêm 1 PH, 7 PH đang chờ xác thực"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "A2",
-      "t": "Nguyễn Thị Hồng Tươi",
-      "x": 26,
-      "y": 26,
-      "at": "11:39 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "A3",
-      "t": "Đặng Thị Hiền",
-      "x": 26,
-      "y": 26,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "A4",
-      "t": "Ngô Thị Dung",
-      "x": 28,
-      "y": 28,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "A5",
-      "t": "Mai Thị Cúc",
-      "x": 19,
-      "y": 19,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "A6",
-      "t": "Nguyễn Thị Hạnh",
-      "x": 22,
-      "y": 19,
-      "at": "07:05 11/12",
-      "n": "Cả bố và mẹ cùng cài (GVCN báo qua tin nhắn riêng ngày 11/12)"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "A7",
-      "t": "Đỗ Thị Huyền",
-      "x": 40,
-      "y": 40,
-      "at": "15:40 10/12",
-      "n": "2 bạn sinh đôi; 1 hồ sơ bị lỗi (trường báo lớp đạt 100%)"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "B1",
-      "t": "Mã Như Ngọc",
-      "x": 23,
-      "y": 20,
-      "at": "19:28 10/12",
-      "n": "Cả bố và mẹ cùng cài (cài thêm 3)"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "B2",
-      "t": "Vũ Thị Hương",
-      "x": 19,
-      "y": 19,
-      "at": "19:28 10/12",
-      "n": "17 HS có hồ sơ, 2 đang chờ phê duyệt (trường báo lớp đạt 100%)"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "B3",
-      "t": "Lê Thị Hương",
-      "x": 27,
-      "y": 27,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "B4",
-      "t": "Đỗ Thị Tươi",
-      "x": 25,
-      "y": 25,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "B5",
-      "t": "Lê Thị Sen",
-      "x": 28,
-      "y": 28,
-      "at": "15:08 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "B6",
-      "t": "Bùi Thị Sáu",
-      "x": 26,
-      "y": 25,
-      "at": "18:06 10/12",
-      "n": "Thêm 1 PH (cả bố và mẹ cùng cài)"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "B7",
-      "t": "Cao Thị Huệ",
-      "x": 37,
-      "y": 37,
-      "at": "19:29 10/12",
-      "n": "2 bạn sinh đôi; 1 HS đang chờ duyệt (trường báo lớp đạt 100%)"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "C1",
-      "t": "Nguyễn Thị Lan",
-      "x": 35,
-      "y": 33,
-      "at": "11:41 10/12",
-      "n": "Cả bố và mẹ cùng cài (cài thêm 2)"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "C2",
-      "t": "Lê Thị Ngọc",
-      "x": 36,
-      "y": 31,
-      "at": "10:00 10/12",
-      "n": "Cả bố và mẹ cùng cài (cài thêm 5)"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "C3",
-      "t": "Lê Thị Hòa",
-      "x": 41,
-      "y": 31,
-      "at": "10:00 10/12",
-      "n": "10 HS có cả bố và mẹ cài TKAS"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "C4",
-      "t": "Nguyễn Thị Tố Loan",
-      "x": 36,
-      "y": 36,
-      "at": "12:03 10/12",
-      "n": "2 cặp trẻ sinh đôi"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "C5",
-      "t": "Hà Thị Phương",
-      "x": 18,
-      "y": 18,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "C6",
-      "t": "Trần Thị Trang",
-      "x": 36,
-      "y": 36,
-      "at": "19:28 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "D1",
-      "t": "Lê Thị Thu",
-      "x": 23,
-      "y": 20,
-      "at": "10:00 10/12",
-      "n": "Cả bố và mẹ cùng cài (cài thêm 3)"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "D2",
-      "t": "Đào Thị Thanh",
-      "x": 28,
-      "y": 23,
-      "at": "19:33 10/12",
-      "n": "Báo thêm 5 PH lúc 19:33 (cả bố và mẹ cùng cài)"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "D3",
-      "t": "Trần Thị Thanh",
-      "x": 20,
-      "y": 20,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "D4",
-      "t": "Hà Thị Dương",
-      "x": 14,
-      "y": 14,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "c": "D5",
-      "t": "Nguyễn Thị Hoà",
-      "x": 23,
-      "y": 20,
-      "at": "10:00 10/12",
-      "n": "Cả bố và mẹ cùng cài (cài thêm 3)"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "1A1",
-      "t": "Lê Thị Thuỷ",
-      "x": 14,
-      "y": 27,
-      "at": "12:00 08/12",
-      "e": 1
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "1A2",
-      "t": "Ngô Thị Sáu",
-      "x": 18,
-      "y": 25,
-      "at": "07:09 11/12",
-      "n": "Báo 18/25 sáng 11/12 (tin ngày 9/12 ghi 21/25)"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "1A3",
-      "t": "Phạm Thị Hà",
-      "x": 27,
-      "y": 27,
-      "at": "15:53 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "1A4",
-      "t": "cô Quách Hà",
-      "x": 35,
-      "y": 35,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "1A5",
-      "t": "",
-      "x": 33,
-      "y": 36,
-      "at": "20:00 09/12",
-      "e": 1
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "1A6",
-      "t": "Nguyễn Thị Yến",
-      "x": 22,
-      "y": 23,
-      "at": "07:31 11/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "1A7",
-      "t": "Trương Thị Hải",
-      "x": 19,
-      "y": 19,
-      "at": "11:47 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "2A2",
-      "t": "Lê Thị Nhung",
-      "x": 25,
-      "y": 32,
-      "at": "20:11 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "2A3",
-      "t": "",
-      "x": 28,
-      "y": 30,
-      "at": "21:00 09/12",
-      "n": "Cộng dồn: 20 (báo 8/12) + 8 (báo lần 2)",
-      "e": 1
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "2A4",
-      "t": "",
-      "x": 21,
-      "y": 28,
-      "at": "22:18 09/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "2A5",
-      "t": "",
-      "x": 17,
-      "y": 27,
-      "at": "21:00 09/12",
-      "e": 1
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "2A6",
-      "t": "cô Hà",
-      "x": 25,
-      "y": 25,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "2A7",
-      "t": "cô Bình",
-      "x": 22,
-      "y": 22,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "2A8",
-      "t": "",
-      "x": 25,
-      "y": 26,
-      "at": "12:00 09/12",
-      "e": 1
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "3A1",
-      "t": "cô Mai Hương",
-      "x": 35,
-      "y": 35,
-      "at": "10:00 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "3A2",
-      "t": "Võ Thị Tân",
-      "x": 26,
-      "y": 35,
-      "at": "15:07 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "3A5",
-      "t": "Trương Thị Hiền",
-      "x": 29,
-      "y": 32,
-      "at": "10:52 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "4A1",
-      "t": "Mạc Thị Lan",
-      "x": 46,
-      "y": 38,
-      "at": "06:48 11/12",
-      "n": "38/38 báo ngày 8/12, thêm 8 PH (cả bố và mẹ) báo 11/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "4A2",
-      "t": "Nguyễn Thị Nguyệt",
-      "x": 11,
-      "y": 34,
-      "at": "19:59 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "4A3",
-      "t": "",
-      "x": 27,
-      "y": 33,
-      "at": "20:00 09/12",
-      "e": 1
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "4A5",
-      "t": "Lê Thị Nguyệt",
-      "x": 28,
-      "y": 38,
-      "at": "07:34 11/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "4A6",
-      "t": "Lưu Doãn Bảy",
-      "x": 23,
-      "y": 23,
-      "at": "18:52 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "4A7",
-      "t": "Đào Thị Na",
-      "x": 24,
-      "y": 24,
-      "at": "20:12 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "5A1",
-      "t": "",
-      "x": 28,
-      "y": 35,
-      "at": "05:31 11/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "5A2",
-      "t": "",
-      "x": 25,
-      "y": 30,
-      "at": "09:59 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "5A3",
-      "t": "",
-      "x": 29,
-      "y": 31,
-      "at": "20:00 09/12",
-      "e": 1
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "5A5",
-      "t": "Đỗ Thị Nga",
-      "x": 25,
-      "y": 37,
-      "at": "21:07 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "5A6",
-      "t": "",
-      "x": 18,
-      "y": 30,
-      "at": "22:24 09/12"
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "1A",
-      "t": "Đoàn Thị Lan",
-      "x": 26,
-      "y": 32,
-      "at": "21:53 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "1B",
-      "t": "Hà Thị Ngân",
-      "x": 15,
-      "y": 31,
-      "at": "20:21 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "1C",
-      "t": "Nguyễn Thị Liên",
-      "x": 33,
-      "y": 33,
-      "at": "19:59 10/12",
-      "n": "3 HS có cả bố và mẹ cài"
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "1D",
-      "t": "Nguyễn Thị Hoa",
-      "x": 15,
-      "y": 36,
-      "at": "18:00 09/12",
-      "e": 1
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "1E",
-      "t": "Nguyễn Thị Liên",
-      "x": 29,
-      "y": 35,
-      "at": "20:21 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "1G",
-      "t": "Lê Thị Kim Oanh",
-      "x": 29,
-      "y": 36,
-      "at": "09:30 11/12"
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "2A",
-      "t": "Nguyễn Thị Hải",
-      "x": 15,
-      "y": 31,
-      "at": "20:04 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "2B",
-      "t": "Lê Thị Thu Hiền",
-      "x": 19,
-      "y": 33,
-      "at": "12:01 11/12"
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "2E",
-      "t": "Lê Văn Việt",
-      "x": 26,
-      "y": 34,
-      "at": "07:55 11/12"
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "2G",
-      "t": "Lê Thị Lịch",
-      "x": 24,
-      "y": 34,
-      "at": "12:00 09/12",
-      "e": 1
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "3B",
-      "t": "Lê Thị Quê",
-      "x": 27,
-      "y": 29,
-      "at": "20:20 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "3C",
-      "t": "Nguyễn Thị Huyền",
-      "x": 17,
-      "y": 25,
-      "at": "15:38 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "3D",
-      "t": "Trịnh Thị Mỹ Lộc",
-      "x": 20,
-      "y": 30,
-      "at": "19:00 09/12",
-      "e": 1
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "3E",
-      "t": "Lê Thị Nguyệt",
-      "x": 6,
-      "y": 33,
-      "at": "12:00 08/12",
-      "e": 1
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "3G",
-      "t": "Lê Thị Hằng",
-      "x": 30,
-      "y": 30,
-      "at": "09:17 11/12"
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "4A",
-      "t": "Nguyễn Thị Hường",
-      "x": 18,
-      "y": 31,
-      "at": "12:00 08/12",
-      "e": 1
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "4C",
-      "t": "Tống Thị Thu",
-      "x": 14,
-      "y": 31,
-      "at": "12:00 08/12",
-      "e": 1
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "4G",
-      "t": "Đặng Quốc Minh",
-      "x": 29,
-      "y": 33,
-      "at": "20:15 10/12"
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "5D",
-      "t": "Lê Thị Thao",
-      "x": 20,
-      "y": 38,
-      "at": "19:00 09/12",
-      "e": 1
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "5G",
-      "t": "Hoàng Thị Đoàn",
-      "x": 34,
-      "y": 37,
-      "at": "14:54 10/12"
-    },
-    {
-      "s": "THCS Yên Thọ 1",
-      "c": "6A",
-      "t": "Phạm Huyền Trang",
-      "x": 23,
-      "y": 38,
-      "at": "10:01 10/12"
-    },
-    {
-      "s": "THCS Yên Thọ 1",
-      "c": "6C",
-      "t": "Nguyễn Thị Quỳnh",
-      "x": 34,
-      "y": 43,
-      "at": "20:00 09/12",
-      "e": 1
-    },
-    {
-      "s": "THCS Yên Thọ 1",
-      "c": "6E",
-      "t": "Hồ Thị Mai",
-      "x": 31,
-      "y": 40,
-      "at": "21:38 10/12"
-    },
-    {
-      "s": "THCS Yên Thọ 1",
-      "c": "7A",
-      "t": "Lê Thị Khuyên",
-      "x": 38,
-      "y": 45,
-      "at": "21:17 10/12"
-    },
-    {
-      "s": "THCS Yên Thọ 1",
-      "c": "7C",
-      "t": "Trần Ngọc Thông",
-      "x": 22,
-      "y": 41,
-      "at": "12:00 09/12",
-      "e": 1
-    },
-    {
-      "s": "THCS Yên Thọ 1",
-      "c": "8A",
-      "t": "Trương Thị Hậu",
-      "x": 20,
-      "y": 35,
-      "at": "13:17 10/12"
-    },
-    {
-      "s": "THCS Yên Thọ 1",
-      "c": "8B",
-      "t": "Phạm Thị Song",
-      "x": 16,
-      "y": 33,
-      "at": "12:00 09/12",
-      "e": 1
-    },
-    {
-      "s": "THCS Yên Thọ 1",
-      "c": "8C",
-      "t": "Cao Thị Ngọc Anh",
-      "x": 20,
-      "y": 34,
-      "at": "15:28 10/12"
-    },
-    {
-      "s": "THCS Yên Thọ 1",
-      "c": "8E",
-      "t": "Lê Thị Ngọc",
-      "x": 15,
-      "y": 42,
-      "at": "18:00 09/12",
-      "e": 1
-    },
-    {
-      "s": "THCS Yên Thọ 1",
-      "c": "9C",
-      "t": "Nguyễn Thị Lâm",
-      "x": 23,
-      "y": 44,
-      "at": "19:00 09/12",
-      "e": 1
-    },
-    {
-      "s": "THCS Yên Thọ 1",
-      "c": "9D",
-      "t": "Vũ Quốc Tùng",
-      "x": 20,
-      "y": 45,
-      "at": "12:00 09/12",
-      "e": 1
-    },
-    {
-      "s": "THCS Yên Thọ 1",
-      "c": "9E",
-      "t": "Trịnh Thế Khương",
-      "x": 42,
-      "y": 46,
-      "at": "22:57 10/12"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "6A",
-      "t": "Bùi Văn Hải",
-      "x": 19,
-      "y": 36,
-      "at": "13:17 10/12"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "6B",
-      "t": "Vi Thị Hậu",
-      "x": 29,
-      "y": 35,
-      "at": "20:19 10/12"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "6C",
-      "t": "Lê Văn Tứ",
-      "x": 14,
-      "y": 34,
-      "at": "10:46 10/12"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "6D",
-      "t": "Lê Hà Thu",
-      "x": 18,
-      "y": 34,
-      "at": "20:01 10/12"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "6E",
-      "t": "Quách Thị Hương",
-      "x": 19,
-      "y": 34,
-      "at": "19:23 10/12"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "6H",
-      "t": "Lê Ngọc Trí",
-      "x": 18,
-      "y": 33,
-      "at": "06:26 11/12",
-      "n": "Cộng dồn: 15 (10/12) + 3 (báo 11/12)"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "7C",
-      "t": "Đỗ Thị Phượng",
-      "x": 19,
-      "y": 32,
-      "at": "08:04 11/12"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "7D",
-      "t": "Lương Khắc Việt",
-      "x": 21,
-      "y": 36,
-      "at": "05:52 11/12",
-      "n": "Cộng dồn: 19 (9/12) + 2 PH cài TKAS (báo 11/12)"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "7E",
-      "t": "Lê Thị Hà",
-      "x": 16,
-      "y": 35,
-      "at": "12:25 11/12"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "7G",
-      "t": "Tô Quang Huy",
-      "x": 21,
-      "y": 35,
-      "at": "11:04 11/12",
-      "n": "Báo tổng 21/35 lúc 11:04 ngày 11/12 (trước đó cộng dồn 11 + 9)"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "8A",
-      "t": "Trịnh Thị Phương",
-      "x": 25,
-      "y": 37,
-      "at": "13:17 10/12"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "8B",
-      "t": "Phẩm Thị Hồng",
-      "x": 20,
-      "y": 36,
-      "at": "07:34 11/12"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "8C",
-      "t": "Lê Thị Huệ",
-      "x": 22,
-      "y": 34,
-      "at": "12:36 11/12"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "8D",
-      "t": "Nguyễn Thị Hoa",
-      "x": 8,
-      "y": 38,
-      "at": "20:03 10/12"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "8E",
-      "t": "Lê Trọng Văn",
-      "x": 19,
-      "y": 34,
-      "at": "06:28 11/12"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "8G",
-      "t": "Lê Thị Thắm",
-      "x": 14,
-      "y": 31,
-      "at": "12:00 08/12",
-      "e": 1
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "9A",
-      "t": "Bùi Thị Hương",
-      "x": 33,
-      "y": 38,
-      "at": "12:32 11/12"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "9B",
-      "t": "Lê Thị Chính",
-      "x": 18,
-      "y": 33,
-      "at": "13:17 10/12"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "9C",
-      "t": "Lê Thế Khoa",
-      "x": 19,
-      "y": 33,
-      "at": "13:17 10/12"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "9E",
-      "t": "Bùi Ngọc Dũng",
-      "x": 15,
-      "y": 38,
-      "at": "09:43 11/12"
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "5E",
-      "t": "Đặng Quốc Hùng",
-      "x": 23,
-      "y": 35,
-      "at": "08:02 11/12"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "7A",
-      "t": "Lê Ngọc Hùng",
-      "x": 23,
-      "y": 35,
-      "at": "08:16 11/12",
-      "n": "Tin ghi \"THCS Xuân Phúc\"; khớp GVCN Lê Ngọc Hùng và sĩ số lớp 7A THCS Yên Thọ 2"
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "5B",
-      "t": "Lê Thị Mạnh",
-      "x": 26,
-      "y": 30,
-      "at": "08:22 11/12"
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "5A",
-      "t": "Nguyễn Thị Dung",
-      "x": 28,
-      "y": 30,
-      "at": "08:43 11/12"
-    },
-    {
-      "s": "THCS Yên Thọ 2",
-      "c": "6G",
-      "t": "Hoàng Ngọc Cảnh",
-      "x": 16,
-      "y": 33,
-      "at": "08:58 11/12"
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "4D",
-      "t": "Bùi Quang Hưng",
-      "x": 12,
-      "y": 32,
-      "at": "09:15 11/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "3A3",
-      "t": "",
-      "x": 21,
-      "y": 29,
-      "at": "09:17 11/12"
-    },
-    {
-      "s": "TH Yên Thọ 1",
-      "c": "2A1",
-      "t": "",
-      "x": 22,
-      "y": 33,
-      "at": "09:24 11/12"
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "2D",
-      "t": "Lê Thị Thanh",
-      "x": 28,
-      "y": 35,
-      "at": "09:31 11/12"
-    },
-    {
-      "s": "TH Yên Thọ 2",
-      "c": "5C",
-      "t": "Nguyễn Thị Hương",
-      "x": 15,
-      "y": 31,
-      "at": "11:05 11/12"
-    }
-  ],
-  "flags": [
-    {
-      "s": "",
-      "msg": "Báo cáo lớp D1 cài đặt thêm được 3 phụ huynh nữa ạ",
-      "why": "Không ghi tên trường, không có tổng số đã cài và sĩ số; chưa đưa vào bảng.",
-      "at": "11:34 10/12"
-    },
-    {
-      "s": "",
-      "msg": "Tin cũ (8–9/12) chưa có tổng số: TH Yên Thọ 1 lớp 4A4, 3A4; THCS Yên Thọ 1 lớp 7B",
-      "why": "Tin không ghi rõ tổng số/sĩ số; các lớp này để 0 đến khi GVCN báo lại theo mẫu",
-      "at": "09/12"
-    },
-    {
-      "s": "MN Yên Thọ 2",
-      "msg": "Lớp 3-4 Tuổi C2 Trường Mầm Non Yên Thọ 2 cài thêm 15 phụ huynh đã cài TKAS. GVCN: Lê Thị Ngọc.",
-      "why": "Chỉ báo \"cài thêm 15\", không có tổng số; trang đang ghi 36/31, cộng thêm 15 sẽ thành 51/31 – cần GVCN báo lại tổng số đã cài/sĩ số. Chưa đưa vào bảng.",
-      "at": "08:36 11/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "msg": "Báo cáo Lớp Lớn A2 Trường MN Yên Thọ 1 đã tích hợp thêm được 24 phụ huynh nữa",
-      "why": "Chỉ báo \"thêm\", không có tổng số đã cài/sĩ số; trang đang ghi 27/27. Cần GVCN báo lại tổng số theo mẫu. Chưa đưa vào bảng.",
-      "at": "13:13 11/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "msg": "Báo cáo lớp Lớn A6 trường mầm non Yên Thọ 1 đã kích hoạt thêm 6 phụ huynh nữa",
-      "why": "Chỉ báo \"thêm\", không có tổng số đã cài/sĩ số; trang đang ghi 40/40. Cần GVCN báo lại tổng số theo mẫu. Chưa đưa vào bảng.",
-      "at": "13:33 11/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "msg": "Báo cáo lớp nhà trẻ D3 trường mầm non Yên Thọ 1 kích hoạt thêm 4 tài khoản ASXH",
-      "why": "Chỉ báo \"thêm\", không có tổng số đã cài/sĩ số; trang đang ghi 23/23. Cần GVCN báo lại tổng số theo mẫu. Chưa đưa vào bảng.",
-      "at": "13:52 11/12"
-    },
-    {
-      "s": "MN Yên Thọ 1",
-      "msg": "Báo cáo lớp Nhỡ B1 Trường MN Yên Thọ 1 kích hoạt thêm được 5 công dân nữa",
-      "why": "Chỉ báo \"thêm\", không có tổng số đã cài/sĩ số; trang đang ghi 29/29. Cần GVCN báo lại tổng số theo mẫu. Chưa đưa vào bảng.",
-      "at": "14:12 11/12"
-    }
-  ],
-  "roster": {
-    "THCS Yên Thọ 2": [
-      {
-        "c": "6A",
-        "t": "Bùi Văn Hải",
-        "y": 36
-      },
-      {
-        "c": "6B",
-        "t": "Vi Thị Hậu",
-        "y": 35
-      },
-      {
-        "c": "6C",
-        "t": "Lê Văn Tứ",
-        "y": 34
-      },
-      {
-        "c": "6D",
-        "t": "Lê Hà Thu",
-        "y": 34
-      },
-      {
-        "c": "6E",
-        "t": "Quách Thị Hương",
-        "y": 34
-      },
-      {
-        "c": "6G",
-        "t": "Hoàng Ngọc Cảnh",
-        "y": 33
-      },
-      {
-        "c": "6H",
-        "t": "Lê Ngọc Trí",
-        "y": 33
-      },
-      {
-        "c": "7A",
-        "t": "Lê Ngọc Hùng",
-        "y": 35
-      },
-      {
-        "c": "7B",
-        "t": "Nguyễn Văn Hùng",
-        "y": 31
-      },
-      {
-        "c": "7C",
-        "t": "Đỗ Thị Phượng",
-        "y": 32
-      },
-      {
-        "c": "7D",
-        "t": "Lương Khắc Việt",
-        "y": 36
-      },
-      {
-        "c": "7E",
-        "t": "Lê Thị Hà",
-        "y": 35
-      },
-      {
-        "c": "7G",
-        "t": "Tô Quang Huy",
-        "y": 35
-      },
-      {
-        "c": "8A",
-        "t": "Trịnh Thị Phương",
-        "y": 37
-      },
-      {
-        "c": "8B",
-        "t": "Phẩm Thị Hồng",
-        "y": 36
-      },
-      {
-        "c": "8C",
-        "t": "Lê Thị Huệ",
-        "y": 34
-      },
-      {
-        "c": "8D",
-        "t": "Nguyễn Thị Hoa",
-        "y": 38
-      },
-      {
-        "c": "8E",
-        "t": "Lê Trọng Văn",
-        "y": 34
-      },
-      {
-        "c": "8G",
-        "t": "Lê Thị Thắm",
-        "y": 31
-      },
-      {
-        "c": "9A",
-        "t": "Bùi Thị Hương",
-        "y": 38
-      },
-      {
-        "c": "9B",
-        "t": "Lê Thị Chính",
-        "y": 33
-      },
-      {
-        "c": "9C",
-        "t": "Lê Thế Khoa",
-        "y": 33
-      },
-      {
-        "c": "9D",
-        "t": "Bùi Ngọc Tám",
-        "y": 37
-      },
-      {
-        "c": "9E",
-        "t": "Bùi Ngọc Dũng",
-        "y": 40
-      },
-      {
-        "c": "9G",
-        "t": "Lê Văn Đại",
-        "y": 39
-      }
-    ],
-    "TH Yên Thọ 1": [
-      {
-        "c": "1A1",
-        "t": "",
-        "y": 27
-      },
-      {
-        "c": "1A2",
-        "t": "",
-        "y": 25
-      },
-      {
-        "c": "1A3",
-        "t": "",
-        "y": 27
-      },
-      {
-        "c": "2A1",
-        "t": "",
-        "y": 33
-      },
-      {
-        "c": "2A2",
-        "t": "",
-        "y": 32
-      },
-      {
-        "c": "2A3",
-        "t": "",
-        "y": 30
-      },
-      {
-        "c": "3A1",
-        "t": "",
-        "y": 36
-      },
-      {
-        "c": "3A2",
-        "t": "",
-        "y": 36
-      },
-      {
-        "c": "3A3",
-        "t": "",
-        "y": 30
-      },
-      {
-        "c": "4A1",
-        "t": "",
-        "y": 39
-      },
-      {
-        "c": "4A2",
-        "t": "",
-        "y": 34
-      },
-      {
-        "c": "4A3",
-        "t": "",
-        "y": 34
-      },
-      {
-        "c": "5A1",
-        "t": "",
-        "y": 36
-      },
-      {
-        "c": "5A2",
-        "t": "",
-        "y": 31
-      }
-    ],
-    "TH Yên Thọ 2": [
-      {
-        "c": "1A",
-        "t": "Đoàn Thị Lan",
-        "y": 32
-      },
-      {
-        "c": "1B",
-        "t": "Hà Thị Ngân",
-        "y": 31
-      },
-      {
-        "c": "1C",
-        "t": "Nguyễn Thị Liên",
-        "y": 33
-      },
-      {
-        "c": "1D",
-        "t": "Nguyễn Thị Hoa",
-        "y": 37
-      },
-      {
-        "c": "1E",
-        "t": "Nguyễn Thị Liên",
-        "y": 35
-      },
-      {
-        "c": "1G",
-        "t": "Lê Thị Kim Oanh",
-        "y": 37
-      },
-      {
-        "c": "2A",
-        "t": "Nguyễn Thị Hải",
-        "y": 31
-      },
-      {
-        "c": "2B",
-        "t": "Lê Thị Thu Hiền",
-        "y": 33
-      },
-      {
-        "c": "2C",
-        "t": "Lê Thị Thủy",
-        "y": 29
-      },
-      {
-        "c": "2D",
-        "t": "Lê Thị Thanh",
-        "y": 35
-      },
-      {
-        "c": "2E",
-        "t": "Lê Văn Việt",
-        "y": 34
-      },
-      {
-        "c": "2G",
-        "t": "Lê Thị Lịch",
-        "y": 34
-      },
-      {
-        "c": "3A",
-        "t": "Lê Thị Thanh",
-        "y": 28
-      },
-      {
-        "c": "3B",
-        "t": "Lê Thị Quê",
-        "y": 29
-      },
-      {
-        "c": "3C",
-        "t": "Nguyễn Thị Huyền",
-        "y": 25
-      },
-      {
-        "c": "3D",
-        "t": "Trịnh Thị Mỹ Lộc",
-        "y": 30
-      },
-      {
-        "c": "3E",
-        "t": "Lê Thị Nguyệt",
-        "y": 33
-      },
-      {
-        "c": "3G",
-        "t": "Lê Thị Hằng",
-        "y": 30
-      },
-      {
-        "c": "4A",
-        "t": "Nguyễn Thị Hường",
-        "y": 30
-      },
-      {
-        "c": "4B",
-        "t": "Cao Thị Lan",
-        "y": 32
-      },
-      {
-        "c": "4C",
-        "t": "Tống Thị Thu",
-        "y": 31
-      },
-      {
-        "c": "4D",
-        "t": "Bùi Quang Hưng",
-        "y": 32
-      },
-      {
-        "c": "4E",
-        "t": "Lê Thị Hường",
-        "y": 34
-      },
-      {
-        "c": "4G",
-        "t": "Đặng Quốc Minh",
-        "y": 33
-      },
-      {
-        "c": "5A",
-        "t": "Nguyễn Thị Dung",
-        "y": 30
-      },
-      {
-        "c": "5B",
-        "t": "Lê Thị Mạnh",
-        "y": 30
-      },
-      {
-        "c": "5C",
-        "t": "Nguyễn Thị Hương",
-        "y": 31
-      },
-      {
-        "c": "5D",
-        "t": "Lê Thị Thao",
-        "y": 38
-      },
-      {
-        "c": "5E",
-        "t": "Đặng Quốc Hùng",
-        "y": 36
-      },
-      {
-        "c": "5G",
-        "t": "Hoàng Thị Đoàn",
-        "y": 37
-      }
-    ],
-    "THCS Yên Thọ 1": [
-      {
-        "c": "6A",
-        "t": "Phạm Huyền Trang",
-        "y": 38
-      },
-      {
-        "c": "6B",
-        "t": "Trương Thị Diệu Châu",
-        "y": 0
-      },
-      {
-        "c": "6C",
-        "t": "Nguyễn Thị Quỳnh",
-        "y": 0
-      },
-      {
-        "c": "6D",
-        "t": "Trương Công Giáo",
-        "y": 0
-      },
-      {
-        "c": "6E",
-        "t": "Hồ Thị Mai",
-        "y": 0
-      },
-      {
-        "c": "7A",
-        "t": "Lê Thị Khuyên",
-        "y": 0
-      },
-      {
-        "c": "7B",
-        "t": "Lường Nam Dương",
-        "y": 0
-      },
-      {
-        "c": "7C",
-        "t": "Trần Ngọc Thông",
-        "y": 0
-      },
-      {
-        "c": "7D",
-        "t": "Lê Đình Tài",
-        "y": 0
-      },
-      {
-        "c": "8A",
-        "t": "Trương Thị Hậu",
-        "y": 35
-      },
-      {
-        "c": "8B",
-        "t": "Phạm Thị Song",
-        "y": 0
-      },
-      {
-        "c": "8C",
-        "t": "Cao Thị Ngọc Anh",
-        "y": 34
-      },
-      {
-        "c": "8D",
-        "t": "Lê Thị Thúy Hiền",
-        "y": 0
-      },
-      {
-        "c": "8E",
-        "t": "Lê Thị Ngọc",
-        "y": 0
-      },
-      {
-        "c": "9A",
-        "t": "Hà Xuân Phấn",
-        "y": 0
-      },
-      {
-        "c": "9B",
-        "t": "Trịnh Thị Cảnh",
-        "y": 0
-      },
-      {
-        "c": "9C",
-        "t": "Nguyễn Thị Lâm",
-        "y": 0
-      },
-      {
-        "c": "9D",
-        "t": "Vũ Quốc Tùng",
-        "y": 0
-      },
-      {
-        "c": "9E",
-        "t": "Trịnh Thế Khương",
-        "y": 46
-      }
-    ],
-    "MN Yên Thọ 1": [
-      {
-        "c": "A1",
-        "t": "Trần Thị Quỳnh",
-        "y": 0
-      },
-      {
-        "c": "A2",
-        "t": "Phùng Thị Thảo",
-        "y": 0
-      },
-      {
-        "c": "A3",
-        "t": "Hoàng Thị Thủy",
-        "y": 0
-      },
-      {
-        "c": "A4",
-        "t": "Lê Thị Hiệp",
-        "y": 0
-      },
-      {
-        "c": "A5",
-        "t": "Lê Thị Hương",
-        "y": 0
-      },
-      {
-        "c": "A6",
-        "t": "Võ Thị Trang",
-        "y": 0
-      },
-      {
-        "c": "B1",
-        "t": "Lê Thị Phượng",
-        "y": 0
-      },
-      {
-        "c": "B2",
-        "t": "Viên Thị Vân",
-        "y": 0
-      },
-      {
-        "c": "B4",
-        "t": "Ninh Thị Hưng",
-        "y": 0
-      },
-      {
-        "c": "C1",
-        "t": "Đỗ Thị Trinh",
-        "y": 0
-      },
-      {
-        "c": "C2",
-        "t": "Lương Thị Phương",
-        "y": 0
-      },
-      {
-        "c": "C3",
-        "t": "Nguyễn Thị Hương",
-        "y": 0
-      },
-      {
-        "c": "C4",
-        "t": "Nguyễn Thị Thúy",
-        "y": 0
-      },
-      {
-        "c": "C5",
-        "t": "Lê Thị Phúc",
-        "y": 0
-      },
-      {
-        "c": "C6",
-        "t": "Lê Thị Lan",
-        "y": 0
-      },
-      {
-        "c": "D1",
-        "t": "Lê Thị Lâm",
-        "y": 0
-      },
-      {
-        "c": "D2",
-        "t": "Lê Thị Hường",
-        "y": 0
-      },
-      {
-        "c": "D3",
-        "t": "Lâm Thị Thúy",
-        "y": 0
-      },
-      {
-        "c": "D4",
-        "t": "Tạ Thị Tiên",
-        "y": 0
-      },
-      {
-        "c": "D5",
-        "t": "Đỗ Minh Ngọc",
-        "y": 0
-      },
-      {
-        "c": "D6",
-        "t": "Bùi Thị Nguyệt",
-        "y": 0
-      },
-      {
-        "c": "B5",
-        "t": "Phạm Thị Vân",
-        "y": 30
-      }
-    ],
-    "MN Yên Thọ 2": [
-      {
-        "c": "A1",
-        "t": "Hoàng Thị Hiên",
-        "y": 25
-      },
-      {
-        "c": "A2",
-        "t": "Nguyễn Thị Hồng Tươi",
-        "y": 26
-      },
-      {
-        "c": "A3",
-        "t": "Đặng Thị Hiền",
-        "y": 26
-      },
-      {
-        "c": "A4",
-        "t": "Ngô Thị Dung",
-        "y": 28
-      },
-      {
-        "c": "A5",
-        "t": "Mai Thị Cúc",
-        "y": 19
-      },
-      {
-        "c": "A6",
-        "t": "Nguyễn Thị Hạnh",
-        "y": 19
-      },
-      {
-        "c": "A7",
-        "t": "Đỗ Thị Huyền",
-        "y": 40
-      },
-      {
-        "c": "B1",
-        "t": "Mã Như Ngọc",
-        "y": 20
-      },
-      {
-        "c": "B2",
-        "t": "Vũ Thị Hương",
-        "y": 19
-      },
-      {
-        "c": "B3",
-        "t": "Lê Thị Hương",
-        "y": 27
-      },
-      {
-        "c": "B5",
-        "t": "Lê Thị Sen",
-        "y": 28
-      },
-      {
-        "c": "B4",
-        "t": "Đỗ Thị Tươi",
-        "y": 25
-      },
-      {
-        "c": "B6",
-        "t": "Bùi Thị Sáu",
-        "y": 25
-      },
-      {
-        "c": "B7",
-        "t": "Cao Thị Huệ",
-        "y": 37
-      },
-      {
-        "c": "C1",
-        "t": "Nguyễn Thị Lan",
-        "y": 33
-      },
-      {
-        "c": "C2",
-        "t": "Lê Thị Ngọc",
-        "y": 31
-      },
-      {
-        "c": "C3",
-        "t": "Lê Thị Hòa",
-        "y": 31
-      },
-      {
-        "c": "C4",
-        "t": "Nguyễn Thị Tố Loan",
-        "y": 36
-      },
-      {
-        "c": "C5",
-        "t": "Hà Thị Phương",
-        "y": 18
-      },
-      {
-        "c": "C6",
-        "t": "Trần Thị Trang",
-        "y": 36
-      },
-      {
-        "c": "D1",
-        "t": "Lê Thị Thu",
-        "y": 20
-      },
-      {
-        "c": "D2",
-        "t": "Đào Thị Thanh",
-        "y": 23
-      },
-      {
-        "c": "D3",
-        "t": "Trần Thị Thanh",
-        "y": 20
-      },
-      {
-        "c": "D4",
-        "t": "Hà Thị Dương",
-        "y": 14
-      },
-      {
-        "c": "D5",
-        "t": "Nguyễn Thị Hoà",
-        "y": 20
-      }
-    ]
+  "c": {
+   "MN Yên Thọ 1|A1": 28,
+   "MN Yên Thọ 1|A2": 27,
+   "MN Yên Thọ 1|A3": 28,
+   "MN Yên Thọ 1|A4": 28,
+   "MN Yên Thọ 1|A5": 35,
+   "MN Yên Thọ 1|A6": 40,
+   "MN Yên Thọ 1|B1": 29,
+   "MN Yên Thọ 1|B2": 28,
+   "MN Yên Thọ 1|B4": 20,
+   "MN Yên Thọ 1|B5": 30,
+   "MN Yên Thọ 1|C1": 24,
+   "MN Yên Thọ 1|C2": 23,
+   "MN Yên Thọ 1|C3": 27,
+   "MN Yên Thọ 1|C4": 31,
+   "MN Yên Thọ 1|C5": 23,
+   "MN Yên Thọ 1|C6": 19,
+   "MN Yên Thọ 1|D1": 23,
+   "MN Yên Thọ 1|D2": 18,
+   "MN Yên Thọ 1|D3": 23,
+   "MN Yên Thọ 1|D4": 18,
+   "MN Yên Thọ 1|D5": 14,
+   "MN Yên Thọ 1|D6": 14,
+   "MN Yên Thọ 2|A1": 29,
+   "MN Yên Thọ 2|A2": 26,
+   "MN Yên Thọ 2|A3": 26,
+   "MN Yên Thọ 2|A4": 28,
+   "MN Yên Thọ 2|A5": 19,
+   "MN Yên Thọ 2|A6": 22,
+   "MN Yên Thọ 2|A7": 40,
+   "MN Yên Thọ 2|B1": 23,
+   "MN Yên Thọ 2|B2": 19,
+   "MN Yên Thọ 2|B3": 27,
+   "MN Yên Thọ 2|B4": 25,
+   "MN Yên Thọ 2|B5": 28,
+   "MN Yên Thọ 2|B6": 26,
+   "MN Yên Thọ 2|B7": 37,
+   "MN Yên Thọ 2|C1": 35,
+   "MN Yên Thọ 2|C2": 36,
+   "MN Yên Thọ 2|C3": 41,
+   "MN Yên Thọ 2|C4": 36,
+   "MN Yên Thọ 2|C5": 18,
+   "MN Yên Thọ 2|C6": 36,
+   "MN Yên Thọ 2|D1": 23,
+   "MN Yên Thọ 2|D2": 28,
+   "MN Yên Thọ 2|D3": 20,
+   "MN Yên Thọ 2|D4": 14,
+   "MN Yên Thọ 2|D5": 23,
+   "TH Yên Thọ 1|1A1": 14,
+   "TH Yên Thọ 1|1A2": 18,
+   "TH Yên Thọ 1|1A3": 27,
+   "TH Yên Thọ 1|1A4": 35,
+   "TH Yên Thọ 1|1A5": 33,
+   "TH Yên Thọ 1|1A6": 22,
+   "TH Yên Thọ 1|1A7": 19,
+   "TH Yên Thọ 1|2A2": 25,
+   "TH Yên Thọ 1|2A3": 28,
+   "TH Yên Thọ 1|2A4": 21,
+   "TH Yên Thọ 1|2A5": 17,
+   "TH Yên Thọ 1|2A6": 25,
+   "TH Yên Thọ 1|2A7": 22,
+   "TH Yên Thọ 1|2A8": 25,
+   "TH Yên Thọ 1|3A1": 35,
+   "TH Yên Thọ 1|3A2": 26,
+   "TH Yên Thọ 1|3A5": 29,
+   "TH Yên Thọ 1|4A1": 46,
+   "TH Yên Thọ 1|4A2": 11,
+   "TH Yên Thọ 1|4A3": 27,
+   "TH Yên Thọ 1|4A5": 28,
+   "TH Yên Thọ 1|4A6": 23,
+   "TH Yên Thọ 1|4A7": 24,
+   "TH Yên Thọ 1|5A1": 28,
+   "TH Yên Thọ 1|5A2": 25,
+   "TH Yên Thọ 1|5A3": 29,
+   "TH Yên Thọ 1|5A5": 25,
+   "TH Yên Thọ 1|5A6": 18,
+   "TH Yên Thọ 2|1A": 26,
+   "TH Yên Thọ 2|1B": 15,
+   "TH Yên Thọ 2|1C": 33,
+   "TH Yên Thọ 2|1D": 15,
+   "TH Yên Thọ 2|1E": 29,
+   "TH Yên Thọ 2|1G": 29,
+   "TH Yên Thọ 2|2A": 15,
+   "TH Yên Thọ 2|2B": 19,
+   "TH Yên Thọ 2|2E": 26,
+   "TH Yên Thọ 2|2G": 24,
+   "TH Yên Thọ 2|3B": 27,
+   "TH Yên Thọ 2|3C": 17,
+   "TH Yên Thọ 2|3D": 20,
+   "TH Yên Thọ 2|3E": 6,
+   "TH Yên Thọ 2|3G": 30,
+   "TH Yên Thọ 2|4A": 18,
+   "TH Yên Thọ 2|4C": 14,
+   "TH Yên Thọ 2|4G": 29,
+   "TH Yên Thọ 2|5D": 20,
+   "TH Yên Thọ 2|5G": 34,
+   "THCS Yên Thọ 1|6A": 23,
+   "THCS Yên Thọ 1|6C": 34,
+   "THCS Yên Thọ 1|6E": 31,
+   "THCS Yên Thọ 1|7A": 38,
+   "THCS Yên Thọ 1|7C": 22,
+   "THCS Yên Thọ 1|8A": 20,
+   "THCS Yên Thọ 1|8B": 16,
+   "THCS Yên Thọ 1|8C": 20,
+   "THCS Yên Thọ 1|8E": 15,
+   "THCS Yên Thọ 1|9C": 23,
+   "THCS Yên Thọ 1|9D": 20,
+   "THCS Yên Thọ 1|9E": 42,
+   "THCS Yên Thọ 2|6A": 19,
+   "THCS Yên Thọ 2|6B": 29,
+   "THCS Yên Thọ 2|6C": 14,
+   "THCS Yên Thọ 2|6D": 18,
+   "THCS Yên Thọ 2|6E": 19,
+   "THCS Yên Thọ 2|6H": 18,
+   "THCS Yên Thọ 2|7C": 19,
+   "THCS Yên Thọ 2|7D": 21,
+   "THCS Yên Thọ 2|7E": 16,
+   "THCS Yên Thọ 2|7G": 21,
+   "THCS Yên Thọ 2|8A": 25,
+   "THCS Yên Thọ 2|8B": 20,
+   "THCS Yên Thọ 2|8C": 22,
+   "THCS Yên Thọ 2|8D": 8,
+   "THCS Yên Thọ 2|8E": 19,
+   "THCS Yên Thọ 2|8G": 14,
+   "THCS Yên Thọ 2|9A": 33,
+   "THCS Yên Thọ 2|9B": 18,
+   "THCS Yên Thọ 2|9C": 19,
+   "THCS Yên Thọ 2|9E": 15,
+   "TH Yên Thọ 2|5E": 23,
+   "THCS Yên Thọ 2|7A": 23,
+   "TH Yên Thọ 2|5B": 26,
+   "TH Yên Thọ 2|5A": 28,
+   "THCS Yên Thọ 2|6G": 16,
+   "TH Yên Thọ 2|4D": 12,
+   "TH Yên Thọ 1|3A3": 21,
+   "TH Yên Thọ 1|2A1": 22,
+   "TH Yên Thọ 2|2D": 28,
+   "TH Yên Thọ 2|5C": 15
   }
+ },
+ "schools": [
+  "MN Yên Thọ 1",
+  "MN Yên Thọ 2",
+  "TH Yên Thọ 1",
+  "TH Yên Thọ 2",
+  "THCS Yên Thọ 1",
+  "THCS Yên Thọ 2"
+ ],
+ "classes": [
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "A1",
+   "t": "Trần Thị Quỳnh",
+   "x": 28,
+   "y": 28,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "A2",
+   "t": "Phùng Thị Thảo",
+   "x": 27,
+   "y": 27,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "A3",
+   "t": "Hoàng Thị Thủy",
+   "x": 28,
+   "y": 28,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "A4",
+   "t": "Lê Thị Hiệp",
+   "x": 28,
+   "y": 28,
+   "at": "10:43 11/12",
+   "n": "Tin 11/12 ghi \"lớp 5-6 tuổi A4\", không ghi tên trường; người báo là cô Hiệp (GVCN), sĩ số khớp"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "A5",
+   "t": "Lê Thị Hương",
+   "x": 35,
+   "y": 35,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "A6",
+   "t": "Võ Thị Trang",
+   "x": 46,
+   "y": 40,
+   "at": "13:33 11/12",
+   "n": "Cộng thêm 6 PHHS theo tin GVCN báo \"kích hoạt thêm\" ngày 11/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "B1",
+   "t": "Lê Thị Phượng",
+   "x": 35,
+   "y": 29,
+   "at": "14:12 11/12",
+   "n": "Cộng thêm 6 PHHS theo tin GVCN báo \"kích hoạt thêm\" ngày 11/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "B2",
+   "t": "Viên Thị Vân",
+   "x": 34,
+   "y": 28,
+   "at": "17:08 11/12",
+   "n": "Cộng thêm 6 PHHS theo tin GVCN báo \"kích hoạt thêm\" ngày 11/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "B4",
+   "t": "Ninh Thị Hưng",
+   "x": 20,
+   "y": 20,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "B5",
+   "t": "Phạm Thị Vân",
+   "x": 30,
+   "y": 30,
+   "at": "07:51 11/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "C1",
+   "t": "Đỗ Thị Trinh",
+   "x": 24,
+   "y": 24,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "C2",
+   "t": "Lương Thị Phương",
+   "x": 23,
+   "y": 23,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "C3",
+   "t": "Nguyễn Thị Hương",
+   "x": 27,
+   "y": 27,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "C4",
+   "t": "Nguyễn Thị Thúy",
+   "x": 31,
+   "y": 31,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "C5",
+   "t": "Lê Thị Phúc",
+   "x": 23,
+   "y": 23,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "C6",
+   "t": "Lê Thị Lan",
+   "x": 19,
+   "y": 19,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "D1",
+   "t": "Lê Thị Lâm",
+   "x": 23,
+   "y": 23,
+   "at": "20:54 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "D2",
+   "t": "Lê Thị Hường",
+   "x": 18,
+   "y": 18,
+   "at": "10:50 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "D3",
+   "t": "Lâm Thị Thúy",
+   "x": 27,
+   "y": 23,
+   "at": "13:52 11/12",
+   "n": "Cộng thêm 4 PHHS theo tin GVCN báo \"kích hoạt thêm\" ngày 11/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "D4",
+   "t": "Tạ Thị Tiên",
+   "x": 18,
+   "y": 19,
+   "at": "15:32 10/12",
+   "n": "1 PH ở nước ngoài chưa kích hoạt được"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "D5",
+   "t": "Đỗ Minh Ngọc",
+   "x": 14,
+   "y": 14,
+   "at": "21:09 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "D6",
+   "t": "Bùi Thị Nguyệt",
+   "x": 14,
+   "y": 14,
+   "at": "20:17 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "A1",
+   "t": "Hoàng Thị Hiên",
+   "x": 29,
+   "y": 25,
+   "at": "07:05 11/12",
+   "n": "Cả bố và mẹ cùng cài; 11/12 thêm 1 PH, 7 PH đang chờ xác thực"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "A2",
+   "t": "Nguyễn Thị Hồng Tươi",
+   "x": 26,
+   "y": 26,
+   "at": "11:39 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "A3",
+   "t": "Đặng Thị Hiền",
+   "x": 26,
+   "y": 26,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "A4",
+   "t": "Ngô Thị Dung",
+   "x": 28,
+   "y": 28,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "A5",
+   "t": "Mai Thị Cúc",
+   "x": 19,
+   "y": 19,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "A6",
+   "t": "Nguyễn Thị Hạnh",
+   "x": 22,
+   "y": 19,
+   "at": "07:05 11/12",
+   "n": "Cả bố và mẹ cùng cài (GVCN báo qua tin nhắn riêng ngày 11/12)"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "A7",
+   "t": "Đỗ Thị Huyền",
+   "x": 40,
+   "y": 40,
+   "at": "15:40 10/12",
+   "n": "2 bạn sinh đôi; 1 hồ sơ bị lỗi (trường báo lớp đạt 100%)"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "B1",
+   "t": "Mã Như Ngọc",
+   "x": 23,
+   "y": 20,
+   "at": "19:28 10/12",
+   "n": "Cả bố và mẹ cùng cài (cài thêm 3)"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "B2",
+   "t": "Vũ Thị Hương",
+   "x": 19,
+   "y": 19,
+   "at": "19:28 10/12",
+   "n": "17 HS có hồ sơ, 2 đang chờ phê duyệt (trường báo lớp đạt 100%)"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "B3",
+   "t": "Lê Thị Hương",
+   "x": 27,
+   "y": 27,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "B4",
+   "t": "Đỗ Thị Tươi",
+   "x": 25,
+   "y": 25,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "B5",
+   "t": "Lê Thị Sen",
+   "x": 28,
+   "y": 28,
+   "at": "15:08 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "B6",
+   "t": "Bùi Thị Sáu",
+   "x": 26,
+   "y": 25,
+   "at": "18:06 10/12",
+   "n": "Thêm 1 PH (cả bố và mẹ cùng cài)"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "B7",
+   "t": "Cao Thị Huệ",
+   "x": 37,
+   "y": 37,
+   "at": "19:29 10/12",
+   "n": "2 bạn sinh đôi; 1 HS đang chờ duyệt (trường báo lớp đạt 100%)"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "C1",
+   "t": "Nguyễn Thị Lan",
+   "x": 35,
+   "y": 33,
+   "at": "11:41 10/12",
+   "n": "Cả bố và mẹ cùng cài (cài thêm 2)"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "C2",
+   "t": "Lê Thị Ngọc",
+   "x": 36,
+   "y": 31,
+   "at": "10:00 10/12",
+   "n": "Cả bố và mẹ cùng cài (cài thêm 5)"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "C3",
+   "t": "Lê Thị Hòa",
+   "x": 41,
+   "y": 31,
+   "at": "10:00 10/12",
+   "n": "10 HS có cả bố và mẹ cài TKAS"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "C4",
+   "t": "Nguyễn Thị Tố Loan",
+   "x": 36,
+   "y": 36,
+   "at": "12:03 10/12",
+   "n": "2 cặp trẻ sinh đôi"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "C5",
+   "t": "Hà Thị Phương",
+   "x": 18,
+   "y": 18,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "C6",
+   "t": "Trần Thị Trang",
+   "x": 36,
+   "y": 36,
+   "at": "19:28 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "D1",
+   "t": "Lê Thị Thu",
+   "x": 23,
+   "y": 20,
+   "at": "10:00 10/12",
+   "n": "Cả bố và mẹ cùng cài (cài thêm 3)"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "D2",
+   "t": "Đào Thị Thanh",
+   "x": 28,
+   "y": 23,
+   "at": "19:33 10/12",
+   "n": "Báo thêm 5 PH lúc 19:33 (cả bố và mẹ cùng cài)"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "D3",
+   "t": "Trần Thị Thanh",
+   "x": 20,
+   "y": 20,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "D4",
+   "t": "Hà Thị Dương",
+   "x": 14,
+   "y": 14,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "D5",
+   "t": "Nguyễn Thị Hoà",
+   "x": 23,
+   "y": 20,
+   "at": "10:00 10/12",
+   "n": "Cả bố và mẹ cùng cài (cài thêm 3)"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "1A1",
+   "t": "Lê Thị Thuỷ",
+   "x": 14,
+   "y": 27,
+   "at": "12:00 08/12",
+   "e": 1
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "1A2",
+   "t": "Ngô Thị Sáu",
+   "x": 18,
+   "y": 25,
+   "at": "07:09 11/12",
+   "n": "Báo 18/25 sáng 11/12 (tin ngày 9/12 ghi 21/25)"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "1A3",
+   "t": "Phạm Thị Hà",
+   "x": 27,
+   "y": 27,
+   "at": "15:53 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "1A4",
+   "t": "cô Quách Hà",
+   "x": 35,
+   "y": 35,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "1A5",
+   "t": "",
+   "x": 33,
+   "y": 36,
+   "at": "20:00 09/12",
+   "e": 1
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "1A6",
+   "t": "Nguyễn Thị Yến",
+   "x": 22,
+   "y": 23,
+   "at": "07:31 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "1A7",
+   "t": "Trương Thị Hải",
+   "x": 19,
+   "y": 19,
+   "at": "11:47 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "2A2",
+   "t": "Lê Thị Nhung",
+   "x": 25,
+   "y": 32,
+   "at": "20:11 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "2A3",
+   "t": "",
+   "x": 28,
+   "y": 30,
+   "at": "21:00 09/12",
+   "n": "Cộng dồn: 20 (báo 8/12) + 8 (báo lần 2)",
+   "e": 1
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "2A4",
+   "t": "",
+   "x": 21,
+   "y": 28,
+   "at": "22:18 09/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "2A5",
+   "t": "",
+   "x": 17,
+   "y": 27,
+   "at": "21:00 09/12",
+   "e": 1
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "2A6",
+   "t": "cô Hà",
+   "x": 25,
+   "y": 25,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "2A7",
+   "t": "cô Bình",
+   "x": 22,
+   "y": 22,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "2A8",
+   "t": "",
+   "x": 25,
+   "y": 26,
+   "at": "12:00 09/12",
+   "e": 1
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "3A1",
+   "t": "cô Mai Hương",
+   "x": 35,
+   "y": 35,
+   "at": "10:00 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "3A2",
+   "t": "Võ Thị Tân",
+   "x": 26,
+   "y": 35,
+   "at": "15:07 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "3A5",
+   "t": "Trương Thị Hiền",
+   "x": 29,
+   "y": 32,
+   "at": "10:52 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "4A1",
+   "t": "Mạc Thị Lan",
+   "x": 46,
+   "y": 38,
+   "at": "06:48 11/12",
+   "n": "38/38 báo ngày 8/12, thêm 8 PH (cả bố và mẹ) báo 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "4A2",
+   "t": "Nguyễn Thị Nguyệt",
+   "x": 11,
+   "y": 34,
+   "at": "19:59 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "4A3",
+   "t": "",
+   "x": 27,
+   "y": 33,
+   "at": "20:00 09/12",
+   "e": 1
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "4A5",
+   "t": "Lê Thị Nguyệt",
+   "x": 28,
+   "y": 38,
+   "at": "07:34 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "4A6",
+   "t": "Lưu Doãn Bảy",
+   "x": 23,
+   "y": 23,
+   "at": "18:52 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "4A7",
+   "t": "Đào Thị Na",
+   "x": 24,
+   "y": 24,
+   "at": "20:12 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "5A1",
+   "t": "",
+   "x": 28,
+   "y": 35,
+   "at": "05:31 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "5A2",
+   "t": "",
+   "x": 25,
+   "y": 30,
+   "at": "09:59 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "5A3",
+   "t": "",
+   "x": 29,
+   "y": 31,
+   "at": "20:00 09/12",
+   "e": 1
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "5A5",
+   "t": "Đỗ Thị Nga",
+   "x": 25,
+   "y": 37,
+   "at": "21:07 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "5A6",
+   "t": "",
+   "x": 18,
+   "y": 30,
+   "at": "22:24 09/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "1A",
+   "t": "Đoàn Thị Lan",
+   "x": 26,
+   "y": 32,
+   "at": "21:53 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "1B",
+   "t": "Hà Thị Ngân",
+   "x": 15,
+   "y": 31,
+   "at": "20:21 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "1C",
+   "t": "Nguyễn Thị Liên",
+   "x": 33,
+   "y": 33,
+   "at": "19:59 10/12",
+   "n": "3 HS có cả bố và mẹ cài"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "1D",
+   "t": "Nguyễn Thị Hoa",
+   "x": 15,
+   "y": 36,
+   "at": "18:00 09/12",
+   "e": 1
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "1E",
+   "t": "Nguyễn Thị Liên",
+   "x": 29,
+   "y": 35,
+   "at": "20:21 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "1G",
+   "t": "Lê Thị Kim Oanh",
+   "x": 29,
+   "y": 36,
+   "at": "09:30 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "2A",
+   "t": "Nguyễn Thị Hải",
+   "x": 15,
+   "y": 31,
+   "at": "20:04 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "2B",
+   "t": "Lê Thị Thu Hiền",
+   "x": 19,
+   "y": 33,
+   "at": "12:01 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "2E",
+   "t": "Lê Văn Việt",
+   "x": 26,
+   "y": 34,
+   "at": "07:55 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "2G",
+   "t": "Lê Thị Lịch",
+   "x": 24,
+   "y": 34,
+   "at": "12:00 09/12",
+   "e": 1
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "3B",
+   "t": "Lê Thị Quê",
+   "x": 27,
+   "y": 29,
+   "at": "20:20 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "3C",
+   "t": "Nguyễn Thị Huyền",
+   "x": 17,
+   "y": 25,
+   "at": "15:38 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "3D",
+   "t": "Trịnh Thị Mỹ Lộc",
+   "x": 20,
+   "y": 30,
+   "at": "19:00 09/12",
+   "e": 1
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "3E",
+   "t": "Lê Thị Nguyệt",
+   "x": 6,
+   "y": 33,
+   "at": "12:00 08/12",
+   "e": 1
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "3G",
+   "t": "Lê Thị Hằng",
+   "x": 30,
+   "y": 30,
+   "at": "09:17 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "4A",
+   "t": "Nguyễn Thị Hường",
+   "x": 18,
+   "y": 31,
+   "at": "12:00 08/12",
+   "e": 1
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "4C",
+   "t": "Tống Thị Thu",
+   "x": 14,
+   "y": 31,
+   "at": "12:00 08/12",
+   "e": 1
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "4G",
+   "t": "Đặng Quốc Minh",
+   "x": 29,
+   "y": 33,
+   "at": "20:15 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "5D",
+   "t": "Lê Thị Thao",
+   "x": 20,
+   "y": 38,
+   "at": "19:00 09/12",
+   "e": 1
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "5G",
+   "t": "Hoàng Thị Đoàn",
+   "x": 34,
+   "y": 37,
+   "at": "14:54 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 1",
+   "c": "6A",
+   "t": "Phạm Huyền Trang",
+   "x": 23,
+   "y": 38,
+   "at": "10:01 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 1",
+   "c": "6C",
+   "t": "Nguyễn Thị Quỳnh",
+   "x": 34,
+   "y": 43,
+   "at": "20:00 09/12",
+   "e": 1
+  },
+  {
+   "s": "THCS Yên Thọ 1",
+   "c": "6E",
+   "t": "Hồ Thị Mai",
+   "x": 31,
+   "y": 40,
+   "at": "21:38 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 1",
+   "c": "7A",
+   "t": "Lê Thị Khuyên",
+   "x": 38,
+   "y": 45,
+   "at": "21:17 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 1",
+   "c": "7C",
+   "t": "Trần Ngọc Thông",
+   "x": 22,
+   "y": 41,
+   "at": "12:00 09/12",
+   "e": 1
+  },
+  {
+   "s": "THCS Yên Thọ 1",
+   "c": "8A",
+   "t": "Trương Thị Hậu",
+   "x": 20,
+   "y": 35,
+   "at": "13:17 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 1",
+   "c": "8B",
+   "t": "Phạm Thị Song",
+   "x": 16,
+   "y": 33,
+   "at": "12:00 09/12",
+   "e": 1
+  },
+  {
+   "s": "THCS Yên Thọ 1",
+   "c": "8C",
+   "t": "Cao Thị Ngọc Anh",
+   "x": 20,
+   "y": 34,
+   "at": "15:28 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 1",
+   "c": "8E",
+   "t": "Lê Thị Ngọc",
+   "x": 15,
+   "y": 42,
+   "at": "18:00 09/12",
+   "e": 1
+  },
+  {
+   "s": "THCS Yên Thọ 1",
+   "c": "9C",
+   "t": "Nguyễn Thị Lâm",
+   "x": 23,
+   "y": 44,
+   "at": "19:00 09/12",
+   "e": 1
+  },
+  {
+   "s": "THCS Yên Thọ 1",
+   "c": "9D",
+   "t": "Vũ Quốc Tùng",
+   "x": 20,
+   "y": 45,
+   "at": "12:00 09/12",
+   "e": 1
+  },
+  {
+   "s": "THCS Yên Thọ 1",
+   "c": "9E",
+   "t": "Trịnh Thế Khương",
+   "x": 42,
+   "y": 46,
+   "at": "22:57 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "6A",
+   "t": "Bùi Văn Hải",
+   "x": 19,
+   "y": 36,
+   "at": "13:17 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "6B",
+   "t": "Vi Thị Hậu",
+   "x": 29,
+   "y": 35,
+   "at": "20:19 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "6C",
+   "t": "Lê Văn Tứ",
+   "x": 14,
+   "y": 34,
+   "at": "10:46 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "6D",
+   "t": "Lê Hà Thu",
+   "x": 18,
+   "y": 34,
+   "at": "20:01 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "6E",
+   "t": "Quách Thị Hương",
+   "x": 19,
+   "y": 34,
+   "at": "19:23 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "6H",
+   "t": "Lê Ngọc Trí",
+   "x": 18,
+   "y": 33,
+   "at": "06:26 11/12",
+   "n": "Cộng dồn: 15 (10/12) + 3 (báo 11/12)"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "7C",
+   "t": "Đỗ Thị Phượng",
+   "x": 19,
+   "y": 32,
+   "at": "08:04 11/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "7D",
+   "t": "Lương Khắc Việt",
+   "x": 21,
+   "y": 36,
+   "at": "05:52 11/12",
+   "n": "Cộng dồn: 19 (9/12) + 2 PH cài TKAS (báo 11/12)"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "7E",
+   "t": "Lê Thị Hà",
+   "x": 16,
+   "y": 35,
+   "at": "12:25 11/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "7G",
+   "t": "Tô Quang Huy",
+   "x": 21,
+   "y": 35,
+   "at": "11:04 11/12",
+   "n": "Báo tổng 21/35 lúc 11:04 ngày 11/12 (trước đó cộng dồn 11 + 9)"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "8A",
+   "t": "Trịnh Thị Phương",
+   "x": 25,
+   "y": 37,
+   "at": "13:17 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "8B",
+   "t": "Phẩm Thị Hồng",
+   "x": 20,
+   "y": 36,
+   "at": "07:34 11/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "8C",
+   "t": "Lê Thị Huệ",
+   "x": 22,
+   "y": 34,
+   "at": "12:36 11/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "8D",
+   "t": "Nguyễn Thị Hoa",
+   "x": 8,
+   "y": 38,
+   "at": "20:03 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "8E",
+   "t": "Lê Trọng Văn",
+   "x": 19,
+   "y": 34,
+   "at": "06:28 11/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "8G",
+   "t": "Lê Thị Thắm",
+   "x": 14,
+   "y": 31,
+   "at": "12:00 08/12",
+   "e": 1
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "9A",
+   "t": "Bùi Thị Hương",
+   "x": 33,
+   "y": 38,
+   "at": "12:32 11/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "9B",
+   "t": "Lê Thị Chính",
+   "x": 18,
+   "y": 33,
+   "at": "13:17 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "9C",
+   "t": "Lê Thế Khoa",
+   "x": 19,
+   "y": 33,
+   "at": "13:17 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "9E",
+   "t": "Bùi Ngọc Dũng",
+   "x": 15,
+   "y": 38,
+   "at": "09:43 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "5E",
+   "t": "Đặng Quốc Hùng",
+   "x": 23,
+   "y": 35,
+   "at": "08:02 11/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "7A",
+   "t": "Lê Ngọc Hùng",
+   "x": 23,
+   "y": 35,
+   "at": "08:16 11/12",
+   "n": "Tin ghi \"THCS Xuân Phúc\"; khớp GVCN Lê Ngọc Hùng và sĩ số lớp 7A THCS Yên Thọ 2"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "5B",
+   "t": "Lê Thị Mạnh",
+   "x": 26,
+   "y": 30,
+   "at": "08:22 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "5A",
+   "t": "Nguyễn Thị Dung",
+   "x": 28,
+   "y": 30,
+   "at": "08:43 11/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "6G",
+   "t": "Hoàng Ngọc Cảnh",
+   "x": 16,
+   "y": 33,
+   "at": "08:58 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "4D",
+   "t": "Bùi Quang Hưng",
+   "x": 12,
+   "y": 32,
+   "at": "09:15 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "3A3",
+   "t": "",
+   "x": 21,
+   "y": 29,
+   "at": "09:17 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "2A1",
+   "t": "",
+   "x": 22,
+   "y": 33,
+   "at": "09:24 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "2D",
+   "t": "Lê Thị Thanh",
+   "x": 28,
+   "y": 35,
+   "at": "09:31 11/12"
+  },
+  {
+   "s": "TH Yên Thọ 2",
+   "c": "5C",
+   "t": "Nguyễn Thị Hương",
+   "x": 15,
+   "y": 31,
+   "at": "11:05 11/12"
+  }
+ ],
+ "flags": [
+  {
+   "s": "",
+   "msg": "Báo cáo lớp D1 cài đặt thêm được 3 phụ huynh nữa ạ",
+   "why": "Không ghi tên trường, không có tổng số đã cài và sĩ số; chưa đưa vào bảng.",
+   "at": "11:34 10/12"
+  },
+  {
+   "s": "",
+   "msg": "Tin cũ (8–9/12) chưa có tổng số: TH Yên Thọ 1 lớp 4A4, 3A4; THCS Yên Thọ 1 lớp 7B",
+   "why": "Tin không ghi rõ tổng số/sĩ số; các lớp này để 0 đến khi GVCN báo lại theo mẫu",
+   "at": "09/12"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "msg": "Lớp 3-4 Tuổi C2 Trường Mầm Non Yên Thọ 2 cài thêm 15 phụ huynh đã cài TKAS. GVCN: Lê Thị Ngọc.",
+   "why": "Chỉ báo \"cài thêm 15\", không có tổng số; trang đang ghi 36/31, cộng thêm 15 sẽ thành 51/31 – cần GVCN báo lại tổng số đã cài/sĩ số. Chưa đưa vào bảng.",
+   "at": "08:36 11/12"
+  },
+  {
+   "s": "MN Yên Thọ 1",
+   "msg": "Báo cáo Lớp Lớn A2 Trường MN Yên Thọ 1 đã tích hợp thêm được 24 phụ huynh nữa",
+   "why": "Chỉ báo \"thêm\", không có tổng số đã cài/sĩ số; trang đang ghi 27/27. Cần GVCN báo lại tổng số theo mẫu. Chưa đưa vào bảng.",
+   "at": "13:13 11/12"
+  }
+ ],
+ "roster": {
+  "THCS Yên Thọ 2": [
+   {
+    "c": "6A",
+    "t": "Bùi Văn Hải",
+    "y": 36
+   },
+   {
+    "c": "6B",
+    "t": "Vi Thị Hậu",
+    "y": 35
+   },
+   {
+    "c": "6C",
+    "t": "Lê Văn Tứ",
+    "y": 34
+   },
+   {
+    "c": "6D",
+    "t": "Lê Hà Thu",
+    "y": 34
+   },
+   {
+    "c": "6E",
+    "t": "Quách Thị Hương",
+    "y": 34
+   },
+   {
+    "c": "6G",
+    "t": "Hoàng Ngọc Cảnh",
+    "y": 33
+   },
+   {
+    "c": "6H",
+    "t": "Lê Ngọc Trí",
+    "y": 33
+   },
+   {
+    "c": "7A",
+    "t": "Lê Ngọc Hùng",
+    "y": 35
+   },
+   {
+    "c": "7B",
+    "t": "Nguyễn Văn Hùng",
+    "y": 31
+   },
+   {
+    "c": "7C",
+    "t": "Đỗ Thị Phượng",
+    "y": 32
+   },
+   {
+    "c": "7D",
+    "t": "Lương Khắc Việt",
+    "y": 36
+   },
+   {
+    "c": "7E",
+    "t": "Lê Thị Hà",
+    "y": 35
+   },
+   {
+    "c": "7G",
+    "t": "Tô Quang Huy",
+    "y": 35
+   },
+   {
+    "c": "8A",
+    "t": "Trịnh Thị Phương",
+    "y": 37
+   },
+   {
+    "c": "8B",
+    "t": "Phẩm Thị Hồng",
+    "y": 36
+   },
+   {
+    "c": "8C",
+    "t": "Lê Thị Huệ",
+    "y": 34
+   },
+   {
+    "c": "8D",
+    "t": "Nguyễn Thị Hoa",
+    "y": 38
+   },
+   {
+    "c": "8E",
+    "t": "Lê Trọng Văn",
+    "y": 34
+   },
+   {
+    "c": "8G",
+    "t": "Lê Thị Thắm",
+    "y": 31
+   },
+   {
+    "c": "9A",
+    "t": "Bùi Thị Hương",
+    "y": 38
+   },
+   {
+    "c": "9B",
+    "t": "Lê Thị Chính",
+    "y": 33
+   },
+   {
+    "c": "9C",
+    "t": "Lê Thế Khoa",
+    "y": 33
+   },
+   {
+    "c": "9D",
+    "t": "Bùi Ngọc Tám",
+    "y": 37
+   },
+   {
+    "c": "9E",
+    "t": "Bùi Ngọc Dũng",
+    "y": 40
+   },
+   {
+    "c": "9G",
+    "t": "Lê Văn Đại",
+    "y": 39
+   }
+  ],
+  "TH Yên Thọ 1": [
+   {
+    "c": "1A1",
+    "t": "",
+    "y": 27
+   },
+   {
+    "c": "1A2",
+    "t": "",
+    "y": 25
+   },
+   {
+    "c": "1A3",
+    "t": "",
+    "y": 27
+   },
+   {
+    "c": "2A1",
+    "t": "",
+    "y": 33
+   },
+   {
+    "c": "2A2",
+    "t": "",
+    "y": 32
+   },
+   {
+    "c": "2A3",
+    "t": "",
+    "y": 30
+   },
+   {
+    "c": "3A1",
+    "t": "",
+    "y": 36
+   },
+   {
+    "c": "3A2",
+    "t": "",
+    "y": 36
+   },
+   {
+    "c": "3A3",
+    "t": "",
+    "y": 30
+   },
+   {
+    "c": "4A1",
+    "t": "",
+    "y": 39
+   },
+   {
+    "c": "4A2",
+    "t": "",
+    "y": 34
+   },
+   {
+    "c": "4A3",
+    "t": "",
+    "y": 34
+   },
+   {
+    "c": "5A1",
+    "t": "",
+    "y": 36
+   },
+   {
+    "c": "5A2",
+    "t": "",
+    "y": 31
+   }
+  ],
+  "TH Yên Thọ 2": [
+   {
+    "c": "1A",
+    "t": "Đoàn Thị Lan",
+    "y": 32
+   },
+   {
+    "c": "1B",
+    "t": "Hà Thị Ngân",
+    "y": 31
+   },
+   {
+    "c": "1C",
+    "t": "Nguyễn Thị Liên",
+    "y": 33
+   },
+   {
+    "c": "1D",
+    "t": "Nguyễn Thị Hoa",
+    "y": 37
+   },
+   {
+    "c": "1E",
+    "t": "Nguyễn Thị Liên",
+    "y": 35
+   },
+   {
+    "c": "1G",
+    "t": "Lê Thị Kim Oanh",
+    "y": 37
+   },
+   {
+    "c": "2A",
+    "t": "Nguyễn Thị Hải",
+    "y": 31
+   },
+   {
+    "c": "2B",
+    "t": "Lê Thị Thu Hiền",
+    "y": 33
+   },
+   {
+    "c": "2C",
+    "t": "Lê Thị Thủy",
+    "y": 29
+   },
+   {
+    "c": "2D",
+    "t": "Lê Thị Thanh",
+    "y": 35
+   },
+   {
+    "c": "2E",
+    "t": "Lê Văn Việt",
+    "y": 34
+   },
+   {
+    "c": "2G",
+    "t": "Lê Thị Lịch",
+    "y": 34
+   },
+   {
+    "c": "3A",
+    "t": "Lê Thị Thanh",
+    "y": 28
+   },
+   {
+    "c": "3B",
+    "t": "Lê Thị Quê",
+    "y": 29
+   },
+   {
+    "c": "3C",
+    "t": "Nguyễn Thị Huyền",
+    "y": 25
+   },
+   {
+    "c": "3D",
+    "t": "Trịnh Thị Mỹ Lộc",
+    "y": 30
+   },
+   {
+    "c": "3E",
+    "t": "Lê Thị Nguyệt",
+    "y": 33
+   },
+   {
+    "c": "3G",
+    "t": "Lê Thị Hằng",
+    "y": 30
+   },
+   {
+    "c": "4A",
+    "t": "Nguyễn Thị Hường",
+    "y": 30
+   },
+   {
+    "c": "4B",
+    "t": "Cao Thị Lan",
+    "y": 32
+   },
+   {
+    "c": "4C",
+    "t": "Tống Thị Thu",
+    "y": 31
+   },
+   {
+    "c": "4D",
+    "t": "Bùi Quang Hưng",
+    "y": 32
+   },
+   {
+    "c": "4E",
+    "t": "Lê Thị Hường",
+    "y": 34
+   },
+   {
+    "c": "4G",
+    "t": "Đặng Quốc Minh",
+    "y": 33
+   },
+   {
+    "c": "5A",
+    "t": "Nguyễn Thị Dung",
+    "y": 30
+   },
+   {
+    "c": "5B",
+    "t": "Lê Thị Mạnh",
+    "y": 30
+   },
+   {
+    "c": "5C",
+    "t": "Nguyễn Thị Hương",
+    "y": 31
+   },
+   {
+    "c": "5D",
+    "t": "Lê Thị Thao",
+    "y": 38
+   },
+   {
+    "c": "5E",
+    "t": "Đặng Quốc Hùng",
+    "y": 36
+   },
+   {
+    "c": "5G",
+    "t": "Hoàng Thị Đoàn",
+    "y": 37
+   }
+  ],
+  "THCS Yên Thọ 1": [
+   {
+    "c": "6A",
+    "t": "Phạm Huyền Trang",
+    "y": 38
+   },
+   {
+    "c": "6B",
+    "t": "Trương Thị Diệu Châu",
+    "y": 0
+   },
+   {
+    "c": "6C",
+    "t": "Nguyễn Thị Quỳnh",
+    "y": 0
+   },
+   {
+    "c": "6D",
+    "t": "Trương Công Giáo",
+    "y": 0
+   },
+   {
+    "c": "6E",
+    "t": "Hồ Thị Mai",
+    "y": 0
+   },
+   {
+    "c": "7A",
+    "t": "Lê Thị Khuyên",
+    "y": 0
+   },
+   {
+    "c": "7B",
+    "t": "Lường Nam Dương",
+    "y": 0
+   },
+   {
+    "c": "7C",
+    "t": "Trần Ngọc Thông",
+    "y": 0
+   },
+   {
+    "c": "7D",
+    "t": "Lê Đình Tài",
+    "y": 0
+   },
+   {
+    "c": "8A",
+    "t": "Trương Thị Hậu",
+    "y": 35
+   },
+   {
+    "c": "8B",
+    "t": "Phạm Thị Song",
+    "y": 0
+   },
+   {
+    "c": "8C",
+    "t": "Cao Thị Ngọc Anh",
+    "y": 34
+   },
+   {
+    "c": "8D",
+    "t": "Lê Thị Thúy Hiền",
+    "y": 0
+   },
+   {
+    "c": "8E",
+    "t": "Lê Thị Ngọc",
+    "y": 0
+   },
+   {
+    "c": "9A",
+    "t": "Hà Xuân Phấn",
+    "y": 0
+   },
+   {
+    "c": "9B",
+    "t": "Trịnh Thị Cảnh",
+    "y": 0
+   },
+   {
+    "c": "9C",
+    "t": "Nguyễn Thị Lâm",
+    "y": 0
+   },
+   {
+    "c": "9D",
+    "t": "Vũ Quốc Tùng",
+    "y": 0
+   },
+   {
+    "c": "9E",
+    "t": "Trịnh Thế Khương",
+    "y": 46
+   }
+  ],
+  "MN Yên Thọ 1": [
+   {
+    "c": "A1",
+    "t": "Trần Thị Quỳnh",
+    "y": 0
+   },
+   {
+    "c": "A2",
+    "t": "Phùng Thị Thảo",
+    "y": 0
+   },
+   {
+    "c": "A3",
+    "t": "Hoàng Thị Thủy",
+    "y": 0
+   },
+   {
+    "c": "A4",
+    "t": "Lê Thị Hiệp",
+    "y": 0
+   },
+   {
+    "c": "A5",
+    "t": "Lê Thị Hương",
+    "y": 0
+   },
+   {
+    "c": "A6",
+    "t": "Võ Thị Trang",
+    "y": 0
+   },
+   {
+    "c": "B1",
+    "t": "Lê Thị Phượng",
+    "y": 0
+   },
+   {
+    "c": "B2",
+    "t": "Viên Thị Vân",
+    "y": 0
+   },
+   {
+    "c": "B4",
+    "t": "Ninh Thị Hưng",
+    "y": 0
+   },
+   {
+    "c": "C1",
+    "t": "Đỗ Thị Trinh",
+    "y": 0
+   },
+   {
+    "c": "C2",
+    "t": "Lương Thị Phương",
+    "y": 0
+   },
+   {
+    "c": "C3",
+    "t": "Nguyễn Thị Hương",
+    "y": 0
+   },
+   {
+    "c": "C4",
+    "t": "Nguyễn Thị Thúy",
+    "y": 0
+   },
+   {
+    "c": "C5",
+    "t": "Lê Thị Phúc",
+    "y": 0
+   },
+   {
+    "c": "C6",
+    "t": "Lê Thị Lan",
+    "y": 0
+   },
+   {
+    "c": "D1",
+    "t": "Lê Thị Lâm",
+    "y": 0
+   },
+   {
+    "c": "D2",
+    "t": "Lê Thị Hường",
+    "y": 0
+   },
+   {
+    "c": "D3",
+    "t": "Lâm Thị Thúy",
+    "y": 0
+   },
+   {
+    "c": "D4",
+    "t": "Tạ Thị Tiên",
+    "y": 0
+   },
+   {
+    "c": "D5",
+    "t": "Đỗ Minh Ngọc",
+    "y": 0
+   },
+   {
+    "c": "D6",
+    "t": "Bùi Thị Nguyệt",
+    "y": 0
+   },
+   {
+    "c": "B5",
+    "t": "Phạm Thị Vân",
+    "y": 30
+   }
+  ],
+  "MN Yên Thọ 2": [
+   {
+    "c": "A1",
+    "t": "Hoàng Thị Hiên",
+    "y": 25
+   },
+   {
+    "c": "A2",
+    "t": "Nguyễn Thị Hồng Tươi",
+    "y": 26
+   },
+   {
+    "c": "A3",
+    "t": "Đặng Thị Hiền",
+    "y": 26
+   },
+   {
+    "c": "A4",
+    "t": "Ngô Thị Dung",
+    "y": 28
+   },
+   {
+    "c": "A5",
+    "t": "Mai Thị Cúc",
+    "y": 19
+   },
+   {
+    "c": "A6",
+    "t": "Nguyễn Thị Hạnh",
+    "y": 19
+   },
+   {
+    "c": "A7",
+    "t": "Đỗ Thị Huyền",
+    "y": 40
+   },
+   {
+    "c": "B1",
+    "t": "Mã Như Ngọc",
+    "y": 20
+   },
+   {
+    "c": "B2",
+    "t": "Vũ Thị Hương",
+    "y": 19
+   },
+   {
+    "c": "B3",
+    "t": "Lê Thị Hương",
+    "y": 27
+   },
+   {
+    "c": "B5",
+    "t": "Lê Thị Sen",
+    "y": 28
+   },
+   {
+    "c": "B4",
+    "t": "Đỗ Thị Tươi",
+    "y": 25
+   },
+   {
+    "c": "B6",
+    "t": "Bùi Thị Sáu",
+    "y": 25
+   },
+   {
+    "c": "B7",
+    "t": "Cao Thị Huệ",
+    "y": 37
+   },
+   {
+    "c": "C1",
+    "t": "Nguyễn Thị Lan",
+    "y": 33
+   },
+   {
+    "c": "C2",
+    "t": "Lê Thị Ngọc",
+    "y": 31
+   },
+   {
+    "c": "C3",
+    "t": "Lê Thị Hòa",
+    "y": 31
+   },
+   {
+    "c": "C4",
+    "t": "Nguyễn Thị Tố Loan",
+    "y": 36
+   },
+   {
+    "c": "C5",
+    "t": "Hà Thị Phương",
+    "y": 18
+   },
+   {
+    "c": "C6",
+    "t": "Trần Thị Trang",
+    "y": 36
+   },
+   {
+    "c": "D1",
+    "t": "Lê Thị Thu",
+    "y": 20
+   },
+   {
+    "c": "D2",
+    "t": "Đào Thị Thanh",
+    "y": 23
+   },
+   {
+    "c": "D3",
+    "t": "Trần Thị Thanh",
+    "y": 20
+   },
+   {
+    "c": "D4",
+    "t": "Hà Thị Dương",
+    "y": 14
+   },
+   {
+    "c": "D5",
+    "t": "Nguyễn Thị Hoà",
+    "y": 20
+   }
+  ]
+ }
 }
