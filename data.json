@@ -1,8 +1,8 @@
 {
- "updated": "09h10 ngày 12/12/2026",
+ "updated": "11h09 ngày 12/12/2026",
  "prev": {
-  "x": 3458,
-  "updated": "09h05 ngày 12/12/2026",
+  "x": 3461,
+  "updated": "09h10 ngày 12/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 27,
@@ -84,7 +84,7 @@
    "TH Yên Thọ 2|1C": 33,
    "TH Yên Thọ 2|1D": 15,
    "TH Yên Thọ 2|1E": 29,
-   "TH Yên Thọ 2|1G": 29,
+   "TH Yên Thọ 2|1G": 32,
    "TH Yên Thọ 2|2A": 15,
    "TH Yên Thọ 2|2B": 19,
    "TH Yên Thọ 2|2E": 26,
@@ -183,10 +183,10 @@
    "s": "MN Yên Thọ 1",
    "c": "A4",
    "t": "Lê Thị Hiệp",
-   "x": 28,
+   "x": 30,
    "y": 28,
-   "at": "10:43 11/12",
-   "n": "Tin 11/12 ghi \"lớp 5-6 tuổi A4\", không ghi tên trường; người báo là cô Hiệp (GVCN), sĩ số khớp"
+   "at": "10:06 12/12",
+   "n": "Tin 12/12 báo thêm 2, tổng 30/28 (cả bố và mẹ cùng cài)"
   },
   {
    "s": "MN Yên Thọ 1",
@@ -307,10 +307,10 @@
    "s": "MN Yên Thọ 1",
    "c": "D3",
    "t": "Lâm Thị Thúy",
-   "x": 27,
+   "x": 29,
    "y": 23,
-   "at": "13:52 11/12",
-   "n": "Cộng thêm 4 PHHS theo tin GVCN báo \"kích hoạt thêm\" ngày 11/12"
+   "at": "10:55 12/12",
+   "n": "Tổng 29/23 theo tin GVCN ngày 12/12"
   },
   {
    "s": "MN Yên Thọ 1",
@@ -713,11 +713,10 @@
   {
    "s": "TH Yên Thọ 1",
    "c": "4A3",
-   "t": "",
-   "x": 27,
+   "t": "Lê Thị Nhiên",
+   "x": 33,
    "y": 33,
-   "at": "20:00 09/12",
-   "e": 1
+   "at": "09:55 12/12"
   },
   {
    "s": "TH Yên Thọ 1",
@@ -894,10 +893,9 @@
    "s": "TH Yên Thọ 2",
    "c": "3E",
    "t": "Lê Thị Nguyệt",
-   "x": 6,
+   "x": 22,
    "y": 33,
-   "at": "12:00 08/12",
-   "e": 1
+   "at": "09:14 12/12"
   },
   {
    "s": "TH Yên Thọ 2",
