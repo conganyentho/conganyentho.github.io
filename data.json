@@ -1,8 +1,8 @@
 {
- "updated": "21h05 ngày 11/12/2026",
+ "updated": "09h05 ngày 12/12/2026",
  "prev": {
-  "x": 3313,
-  "updated": "17h10 ngày 11/12/2026",
+  "x": 3407,
+  "updated": "21h05 ngày 11/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 27,
@@ -60,16 +60,16 @@
    "TH Yên Thọ 1|1A7": 19,
    "TH Yên Thọ 1|2A2": 25,
    "TH Yên Thọ 1|2A3": 28,
-   "TH Yên Thọ 1|2A4": 21,
+   "TH Yên Thọ 1|2A4": 25,
    "TH Yên Thọ 1|2A5": 17,
    "TH Yên Thọ 1|2A6": 25,
    "TH Yên Thọ 1|2A7": 22,
    "TH Yên Thọ 1|2A8": 25,
    "TH Yên Thọ 1|3A1": 35,
    "TH Yên Thọ 1|3A2": 26,
-   "TH Yên Thọ 1|3A5": 29,
+   "TH Yên Thọ 1|3A5": 30,
    "TH Yên Thọ 1|4A1": 46,
-   "TH Yên Thọ 1|4A2": 11,
+   "TH Yên Thọ 1|4A2": 16,
    "TH Yên Thọ 1|4A3": 27,
    "TH Yên Thọ 1|4A5": 28,
    "TH Yên Thọ 1|4A6": 23,
@@ -78,7 +78,7 @@
    "TH Yên Thọ 1|5A2": 25,
    "TH Yên Thọ 1|5A3": 29,
    "TH Yên Thọ 1|5A5": 25,
-   "TH Yên Thọ 1|5A6": 18,
+   "TH Yên Thọ 1|5A6": 20,
    "TH Yên Thọ 2|1A": 26,
    "TH Yên Thọ 2|1B": 15,
    "TH Yên Thọ 2|1C": 33,
@@ -88,16 +88,16 @@
    "TH Yên Thọ 2|2A": 15,
    "TH Yên Thọ 2|2B": 19,
    "TH Yên Thọ 2|2E": 26,
-   "TH Yên Thọ 2|2G": 24,
+   "TH Yên Thọ 2|2G": 28,
    "TH Yên Thọ 2|3B": 27,
    "TH Yên Thọ 2|3C": 17,
-   "TH Yên Thọ 2|3D": 20,
+   "TH Yên Thọ 2|3D": 25,
    "TH Yên Thọ 2|3E": 6,
    "TH Yên Thọ 2|3G": 30,
    "TH Yên Thọ 2|4A": 18,
    "TH Yên Thọ 2|4C": 14,
-   "TH Yên Thọ 2|4G": 29,
-   "TH Yên Thọ 2|5D": 20,
+   "TH Yên Thọ 2|4G": 31,
+   "TH Yên Thọ 2|5D": 26,
    "TH Yên Thọ 2|5G": 34,
    "THCS Yên Thọ 1|6A": 23,
    "THCS Yên Thọ 1|6C": 34,
@@ -108,14 +108,14 @@
    "THCS Yên Thọ 1|8B": 16,
    "THCS Yên Thọ 1|8C": 20,
    "THCS Yên Thọ 1|8E": 15,
-   "THCS Yên Thọ 1|9C": 23,
+   "THCS Yên Thọ 1|9C": 34,
    "THCS Yên Thọ 1|9D": 20,
    "THCS Yên Thọ 1|9E": 42,
    "THCS Yên Thọ 2|6A": 19,
    "THCS Yên Thọ 2|6B": 29,
    "THCS Yên Thọ 2|6C": 14,
-   "THCS Yên Thọ 2|6D": 18,
-   "THCS Yên Thọ 2|6E": 19,
+   "THCS Yên Thọ 2|6D": 20,
+   "THCS Yên Thọ 2|6E": 23,
    "THCS Yên Thọ 2|6H": 18,
    "THCS Yên Thọ 2|7C": 19,
    "THCS Yên Thọ 2|7D": 21,
@@ -124,7 +124,7 @@
    "THCS Yên Thọ 2|8A": 25,
    "THCS Yên Thọ 2|8B": 20,
    "THCS Yên Thọ 2|8C": 22,
-   "THCS Yên Thọ 2|8D": 8,
+   "THCS Yên Thọ 2|8D": 16,
    "THCS Yên Thọ 2|8E": 19,
    "THCS Yên Thọ 2|8G": 14,
    "THCS Yên Thọ 2|9A": 33,
@@ -140,7 +140,9 @@
    "TH Yên Thọ 1|3A3": 21,
    "TH Yên Thọ 1|2A1": 22,
    "TH Yên Thọ 2|2D": 28,
-   "TH Yên Thọ 2|5C": 15
+   "TH Yên Thọ 2|5C": 15,
+   "TH Yên Thọ 1|3A4": 24,
+   "TH Yên Thọ 2|2C": 16
   }
  },
  "schools": [
@@ -208,7 +210,7 @@
    "t": "Lê Thị Phượng",
    "x": 35,
    "y": 29,
-   "at": "14:12 11/12",
+   "at": "14:16 11/12",
    "n": "Cộng thêm 6 PHHS theo tin GVCN báo \"kích hoạt thêm\" ngày 11/12"
   },
   {
@@ -217,7 +219,7 @@
    "t": "Viên Thị Vân",
    "x": 34,
    "y": 28,
-   "at": "17:08 11/12",
+   "at": "14:52 11/12",
    "n": "Cộng thêm 6 PHHS theo tin GVCN báo \"kích hoạt thêm\" ngày 11/12"
   },
   {
@@ -313,10 +315,9 @@
    "s": "MN Yên Thọ 1",
    "c": "D4",
    "t": "Tạ Thị Tiên",
-   "x": 18,
+   "x": 19,
    "y": 19,
-   "at": "15:32 10/12",
-   "n": "1 PH ở nước ngoài chưa kích hoạt được"
+   "at": "21:11 11/12"
   },
   {
    "s": "MN Yên Thọ 1",
@@ -551,11 +552,10 @@
   {
    "s": "TH Yên Thọ 1",
    "c": "1A1",
-   "t": "Lê Thị Thuỷ",
-   "x": 14,
+   "t": "Lê Thị Thủy",
+   "x": 26,
    "y": 27,
-   "at": "12:00 08/12",
-   "e": 1
+   "at": "21:35 11/12"
   },
   {
    "s": "TH Yên Thọ 1",
@@ -631,7 +631,7 @@
    "t": "Lê Thị Oanh",
    "x": 25,
    "y": 28,
-   "at": "20:37 11/12"
+   "at": "20:28 11/12"
   },
   {
    "s": "TH Yên Thọ 1",
@@ -689,7 +689,7 @@
    "t": "Trương Thị Hiền",
    "x": 30,
    "y": 32,
-   "at": "20:30 11/12"
+   "at": "18:38 11/12"
   },
   {
    "s": "TH Yên Thọ 1",
@@ -706,7 +706,7 @@
    "t": "Nguyễn Thị Nguyệt",
    "x": 16,
    "y": 34,
-   "at": "20:30 11/12",
+   "at": "18:44 11/12",
    "n": "Cộng thêm 5 PH theo tin GVCN báo \"cài đặt thêm\" ngày 11/12"
   },
   {
@@ -781,7 +781,7 @@
    "t": "Lê Văn Lương",
    "x": 20,
    "y": 30,
-   "at": "20:30 11/12"
+   "at": "18:20 11/12"
   },
   {
    "s": "TH Yên Thọ 2",
@@ -863,7 +863,7 @@
    "t": "Lê Thị Lịch",
    "x": 28,
    "y": 34,
-   "at": "20:37 11/12"
+   "at": "19:36 11/12"
   },
   {
    "s": "TH Yên Thọ 2",
@@ -887,7 +887,7 @@
    "t": "Trịnh Thị Mỹ Lộc",
    "x": 25,
    "y": 30,
-   "at": "20:30 11/12"
+   "at": "18:40 11/12"
   },
   {
    "s": "TH Yên Thọ 2",
@@ -930,7 +930,7 @@
    "t": "Đặng Quốc Minh",
    "x": 31,
    "y": 33,
-   "at": "20:30 11/12"
+   "at": "18:57 11/12"
   },
   {
    "s": "TH Yên Thọ 2",
@@ -938,7 +938,7 @@
    "t": "Lê Thị Thao",
    "x": 26,
    "y": 38,
-   "at": "20:37 11/12"
+   "at": "20:00 11/12"
   },
   {
    "s": "TH Yên Thọ 2",
@@ -977,9 +977,9 @@
    "s": "THCS Yên Thọ 1",
    "c": "7A",
    "t": "Lê Thị Khuyên",
-   "x": 38,
+   "x": 40,
    "y": 45,
-   "at": "21:17 10/12"
+   "at": "21:30 11/12"
   },
   {
    "s": "THCS Yên Thọ 1",
@@ -1030,7 +1030,7 @@
    "t": "Nguyễn Thị Lâm",
    "x": 34,
    "y": 44,
-   "at": "20:37 11/12"
+   "at": "20:05 11/12"
   },
   {
    "s": "THCS Yên Thọ 1",
@@ -1079,7 +1079,7 @@
    "t": "Lê Hà Thu",
    "x": 20,
    "y": 34,
-   "at": "20:30 11/12"
+   "at": "18:41 11/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1087,15 +1087,15 @@
    "t": "Quách Thị Hương",
    "x": 23,
    "y": 34,
-   "at": "20:37 11/12"
+   "at": "20:36 11/12"
   },
   {
    "s": "THCS Yên Thọ 2",
    "c": "6H",
    "t": "Lê Ngọc Trí",
-   "x": 18,
+   "x": 20,
    "y": 33,
-   "at": "06:26 11/12",
+   "at": "08:05 12/12",
    "n": "Cộng dồn: 15 (10/12) + 3 (báo 11/12)"
   },
   {
@@ -1162,15 +1162,15 @@
    "t": "Nguyễn Thị Hoa",
    "x": 16,
    "y": 38,
-   "at": "20:37 11/12"
+   "at": "20:27 11/12"
   },
   {
    "s": "THCS Yên Thọ 2",
    "c": "8E",
    "t": "Lê Trọng Văn",
-   "x": 19,
+   "x": 22,
    "y": 34,
-   "at": "06:28 11/12"
+   "at": "08:13 12/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1250,9 +1250,10 @@
    "s": "THCS Yên Thọ 2",
    "c": "6G",
    "t": "Hoàng Ngọc Cảnh",
-   "x": 16,
+   "x": 18,
    "y": 33,
-   "at": "08:58 11/12"
+   "at": "08:54 12/12",
+   "n": "Tin 12/12 ghi thêm \"App Thanh Hóa thêm 1, tổng 36/33\" là ứng dụng khác, không tính vào TKAS"
   },
   {
    "s": "TH Yên Thọ 2",
@@ -1300,7 +1301,7 @@
    "t": "Lê Thị Quế",
    "x": 24,
    "y": 36,
-   "at": "20:30 11/12"
+   "at": "18:10 11/12"
   },
   {
    "s": "TH Yên Thọ 2",
@@ -1308,7 +1309,16 @@
    "t": "Lê Thị Thủy",
    "x": 16,
    "y": 30,
-   "at": "20:30 11/12"
+   "at": "18:44 11/12"
+  },
+  {
+   "s": "THCS Yên Thọ 1",
+   "c": "7B",
+   "t": "Lường Nam Dương",
+   "x": 29,
+   "y": 45,
+   "at": "21:33 11/12",
+   "n": "Tin ghi \"12 + 17 = 29/45\""
   }
  ],
  "flags": [
@@ -1320,7 +1330,7 @@
   },
   {
    "s": "",
-   "msg": "Tin cũ (8–9/12) chưa có tổng số: TH Yên Thọ 1 lớp 4A4; THCS Yên Thọ 1 lớp 7B",
+   "msg": "Tin cũ (8–9/12) chưa có tổng số: TH Yên Thọ 1 lớp 4A4",
    "why": "Tin không ghi rõ tổng số/sĩ số; các lớp này để 0 đến khi GVCN báo lại theo mẫu",
    "at": "09/12"
   },
