@@ -1,13 +1,13 @@
 {
- "updated": "11h09 ngày 12/12/2026",
+ "updated": "13h10 ngày 12/12/2026",
  "prev": {
-  "x": 3461,
-  "updated": "09h10 ngày 12/12/2026",
+  "x": 3487,
+  "updated": "11h09 ngày 12/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 27,
    "MN Yên Thọ 1|A3": 28,
-   "MN Yên Thọ 1|A4": 28,
+   "MN Yên Thọ 1|A4": 30,
    "MN Yên Thọ 1|A5": 35,
    "MN Yên Thọ 1|A6": 46,
    "MN Yên Thọ 1|B1": 35,
@@ -22,7 +22,7 @@
    "MN Yên Thọ 1|C6": 19,
    "MN Yên Thọ 1|D1": 23,
    "MN Yên Thọ 1|D2": 18,
-   "MN Yên Thọ 1|D3": 27,
+   "MN Yên Thọ 1|D3": 29,
    "MN Yên Thọ 1|D4": 19,
    "MN Yên Thọ 1|D5": 14,
    "MN Yên Thọ 1|D6": 14,
@@ -70,7 +70,7 @@
    "TH Yên Thọ 1|3A5": 30,
    "TH Yên Thọ 1|4A1": 46,
    "TH Yên Thọ 1|4A2": 16,
-   "TH Yên Thọ 1|4A3": 27,
+   "TH Yên Thọ 1|4A3": 33,
    "TH Yên Thọ 1|4A5": 28,
    "TH Yên Thọ 1|4A6": 23,
    "TH Yên Thọ 1|4A7": 24,
@@ -92,7 +92,7 @@
    "TH Yên Thọ 2|3B": 27,
    "TH Yên Thọ 2|3C": 17,
    "TH Yên Thọ 2|3D": 25,
-   "TH Yên Thọ 2|3E": 6,
+   "TH Yên Thọ 2|3E": 22,
    "TH Yên Thọ 2|3G": 30,
    "TH Yên Thọ 2|4A": 18,
    "TH Yên Thọ 2|4C": 14,
@@ -468,10 +468,10 @@
    "s": "MN Yên Thọ 2",
    "c": "C2",
    "t": "Lê Thị Ngọc",
-   "x": 36,
+   "x": 52,
    "y": 31,
-   "at": "10:00 10/12",
-   "n": "Cả bố và mẹ cùng cài (cài thêm 5)"
+   "at": "11:16 12/12",
+   "n": "Tin 12/12 báo thêm 2, tổng 52/31 (cả bố và mẹ cùng cài)"
   },
   {
    "s": "MN Yên Thọ 2",
@@ -1200,9 +1200,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "9C",
    "t": "Lê Thế Khoa",
-   "x": 19,
+   "x": 22,
    "y": 33,
-   "at": "13:17 10/12"
+   "at": "11:14 12/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1290,9 +1290,9 @@
    "s": "TH Yên Thọ 2",
    "c": "5C",
    "t": "Nguyễn Thị Hương",
-   "x": 15,
+   "x": 22,
    "y": 31,
-   "at": "11:05 11/12"
+   "at": "11:35 12/12"
   },
   {
    "s": "TH Yên Thọ 1",
@@ -1332,12 +1332,6 @@
    "msg": "Tin cũ (8–9/12) chưa có tổng số: TH Yên Thọ 1 lớp 4A4",
    "why": "Tin không ghi rõ tổng số/sĩ số; các lớp này để 0 đến khi GVCN báo lại theo mẫu",
    "at": "09/12"
-  },
-  {
-   "s": "MN Yên Thọ 2",
-   "msg": "Lớp 3-4 Tuổi C2 Trường Mầm Non Yên Thọ 2 cài thêm 15 phụ huynh đã cài TKAS. GVCN: Lê Thị Ngọc.",
-   "why": "Chỉ báo \"cài thêm 15\", không có tổng số; trang đang ghi 36/31, cộng thêm 15 sẽ thành 51/31 – cần GVCN báo lại tổng số đã cài/sĩ số. Chưa đưa vào bảng.",
-   "at": "08:36 11/12"
   },
   {
    "s": "MN Yên Thọ 1",
