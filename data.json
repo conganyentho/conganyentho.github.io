@@ -1,8 +1,8 @@
 {
- "updated": "09h05 ngày 12/12/2026",
+ "updated": "09h10 ngày 12/12/2026",
  "prev": {
-  "x": 3407,
-  "updated": "21h05 ngày 11/12/2026",
+  "x": 3458,
+  "updated": "09h05 ngày 12/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 27,
@@ -23,7 +23,7 @@
    "MN Yên Thọ 1|D1": 23,
    "MN Yên Thọ 1|D2": 18,
    "MN Yên Thọ 1|D3": 27,
-   "MN Yên Thọ 1|D4": 18,
+   "MN Yên Thọ 1|D4": 19,
    "MN Yên Thọ 1|D5": 14,
    "MN Yên Thọ 1|D6": 14,
    "MN Yên Thọ 2|A1": 29,
@@ -51,7 +51,7 @@
    "MN Yên Thọ 2|D3": 20,
    "MN Yên Thọ 2|D4": 14,
    "MN Yên Thọ 2|D5": 23,
-   "TH Yên Thọ 1|1A1": 14,
+   "TH Yên Thọ 1|1A1": 26,
    "TH Yên Thọ 1|1A2": 18,
    "TH Yên Thọ 1|1A3": 27,
    "TH Yên Thọ 1|1A4": 35,
@@ -102,7 +102,7 @@
    "THCS Yên Thọ 1|6A": 23,
    "THCS Yên Thọ 1|6C": 34,
    "THCS Yên Thọ 1|6E": 31,
-   "THCS Yên Thọ 1|7A": 38,
+   "THCS Yên Thọ 1|7A": 40,
    "THCS Yên Thọ 1|7C": 22,
    "THCS Yên Thọ 1|8A": 20,
    "THCS Yên Thọ 1|8B": 16,
@@ -116,7 +116,7 @@
    "THCS Yên Thọ 2|6C": 14,
    "THCS Yên Thọ 2|6D": 20,
    "THCS Yên Thọ 2|6E": 23,
-   "THCS Yên Thọ 2|6H": 18,
+   "THCS Yên Thọ 2|6H": 20,
    "THCS Yên Thọ 2|7C": 19,
    "THCS Yên Thọ 2|7D": 21,
    "THCS Yên Thọ 2|7E": 16,
@@ -125,7 +125,7 @@
    "THCS Yên Thọ 2|8B": 20,
    "THCS Yên Thọ 2|8C": 22,
    "THCS Yên Thọ 2|8D": 16,
-   "THCS Yên Thọ 2|8E": 19,
+   "THCS Yên Thọ 2|8E": 22,
    "THCS Yên Thọ 2|8G": 14,
    "THCS Yên Thọ 2|9A": 33,
    "THCS Yên Thọ 2|9B": 18,
@@ -135,14 +135,15 @@
    "THCS Yên Thọ 2|7A": 23,
    "TH Yên Thọ 2|5B": 26,
    "TH Yên Thọ 2|5A": 28,
-   "THCS Yên Thọ 2|6G": 16,
+   "THCS Yên Thọ 2|6G": 18,
    "TH Yên Thọ 2|4D": 12,
    "TH Yên Thọ 1|3A3": 21,
    "TH Yên Thọ 1|2A1": 22,
    "TH Yên Thọ 2|2D": 28,
    "TH Yên Thọ 2|5C": 15,
    "TH Yên Thọ 1|3A4": 24,
-   "TH Yên Thọ 2|2C": 16
+   "TH Yên Thọ 2|2C": 16,
+   "THCS Yên Thọ 1|7B": 29
   }
  },
  "schools": [
@@ -829,9 +830,9 @@
    "s": "TH Yên Thọ 2",
    "c": "1G",
    "t": "Lê Thị Kim Oanh",
-   "x": 29,
+   "x": 32,
    "y": 36,
-   "at": "09:30 11/12"
+   "at": "09:04 12/12"
   },
   {
    "s": "TH Yên Thọ 2",
