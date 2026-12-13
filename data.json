@@ -1,8 +1,8 @@
 {
- "updated": "17h10 ngày 13/12/2026",
+ "updated": "18h30 ngày 13/12/2026",
  "prev": {
-  "x": 3724,
-  "updated": "14h50 ngày 13/12/2026",
+  "x": 3763,
+  "updated": "17h10 ngày 13/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 57,
@@ -29,7 +29,7 @@
    "MN Yên Thọ 2|A1": 36,
    "MN Yên Thọ 2|A2": 26,
    "MN Yên Thọ 2|A3": 26,
-   "MN Yên Thọ 2|A4": 28,
+   "MN Yên Thọ 2|A4": 32,
    "MN Yên Thọ 2|A5": 19,
    "MN Yên Thọ 2|A6": 27,
    "MN Yên Thọ 2|A7": 40,
@@ -66,10 +66,10 @@
    "TH Yên Thọ 1|2A7": 22,
    "TH Yên Thọ 1|2A8": 25,
    "TH Yên Thọ 1|3A1": 40,
-   "TH Yên Thọ 1|3A2": 26,
+   "TH Yên Thọ 1|3A2": 35,
    "TH Yên Thọ 1|3A5": 30,
    "TH Yên Thọ 1|4A1": 46,
-   "TH Yên Thọ 1|4A2": 16,
+   "TH Yên Thọ 1|4A2": 21,
    "TH Yên Thọ 1|4A3": 33,
    "TH Yên Thọ 1|4A5": 28,
    "TH Yên Thọ 1|4A6": 23,
@@ -124,13 +124,13 @@
    "THCS Yên Thọ 2|8A": 25,
    "THCS Yên Thọ 2|8B": 25,
    "THCS Yên Thọ 2|8C": 22,
-   "THCS Yên Thọ 2|8D": 16,
+   "THCS Yên Thọ 2|8D": 21,
    "THCS Yên Thọ 2|8E": 24,
    "THCS Yên Thọ 2|8G": 25,
    "THCS Yên Thọ 2|9A": 33,
    "THCS Yên Thọ 2|9B": 27,
    "THCS Yên Thọ 2|9C": 22,
-   "THCS Yên Thọ 2|9E": 15,
+   "THCS Yên Thọ 2|9E": 17,
    "TH Yên Thọ 2|5E": 23,
    "THCS Yên Thọ 2|7A": 26,
    "TH Yên Thọ 2|5B": 26,
@@ -146,7 +146,8 @@
    "THCS Yên Thọ 1|7B": 29,
    "THCS Yên Thọ 1|6D": 15,
    "THCS Yên Thọ 2|7B": 17,
-   "TH Yên Thọ 2|4E": 18
+   "TH Yên Thọ 2|4E": 18,
+   "THCS Yên Thọ 2|9G": 14
   }
  },
  "schools": [
@@ -972,10 +973,9 @@
    "s": "THCS Yên Thọ 1",
    "c": "6C",
    "t": "Nguyễn Thị Quỳnh",
-   "x": 34,
+   "x": 35,
    "y": 43,
-   "at": "20:00 09/12",
-   "e": 1
+   "at": "17:16 13/12"
   },
   {
    "s": "THCS Yên Thọ 1",
@@ -1023,9 +1023,9 @@
    "s": "THCS Yên Thọ 1",
    "c": "8C",
    "t": "Cao Thị Ngọc Anh",
-   "x": 20,
+   "x": 22,
    "y": 34,
-   "at": "15:28 10/12"
+   "at": "17:16 13/12"
   },
   {
    "s": "THCS Yên Thọ 1",
@@ -1083,10 +1083,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "6C",
    "t": "Lê Văn Tứ",
-   "x": 17,
+   "x": 20,
    "y": 34,
-   "at": "15:00 12/12",
-   "e": 1
+   "at": "18:06 13/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1289,12 +1288,10 @@
   {
    "s": "TH Yên Thọ 1",
    "c": "3A3",
-   "t": "",
-   "x": 23,
+   "t": "Lê Thị Yên",
+   "x": 25,
    "y": 29,
-   "at": "17:00 12/12",
-   "e": 1,
-   "n": "Cộng thêm 2 PH theo tin 12/12 (\"thêm 2, nâng tổng số...\")"
+   "at": "18:26 13/12"
   },
   {
    "s": "TH Yên Thọ 1",
@@ -1358,10 +1355,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "7B",
    "t": "Nguyễn Văn Hùng",
-   "x": 17,
+   "x": 19,
    "y": 31,
-   "at": "15:00 12/12",
-   "e": 1
+   "at": "18:16 13/12"
   },
   {
    "s": "TH Yên Thọ 2",
@@ -1379,6 +1375,14 @@
    "x": 14,
    "y": 39,
    "at": "15:20 13/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "9D",
+   "t": "Bùi Ngọc Tám",
+   "x": 19,
+   "y": 36,
+   "at": "18:04 13/12"
   }
  ],
  "flags": [
