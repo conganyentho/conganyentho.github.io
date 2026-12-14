@@ -1,8 +1,8 @@
 {
- "updated": "09h10 ngày 14/12/2026",
+ "updated": "11h09 ngày 14/12/2026",
  "prev": {
-  "x": 3881,
-  "updated": "07h42 ngày 14/12/2026",
+  "x": 3946,
+  "updated": "09h10 ngày 14/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 57,
@@ -114,7 +114,7 @@
    "THCS Yên Thọ 1|6B": 27,
    "THCS Yên Thọ 1|6C": 35,
    "THCS Yên Thọ 1|6D": 15,
-   "THCS Yên Thọ 1|6E": 31,
+   "THCS Yên Thọ 1|6E": 39,
    "THCS Yên Thọ 1|7A": 40,
    "THCS Yên Thọ 1|7B": 29,
    "THCS Yên Thọ 1|7C": 22,
@@ -124,7 +124,7 @@
    "THCS Yên Thọ 1|8E": 15,
    "THCS Yên Thọ 1|9B": 14,
    "THCS Yên Thọ 1|9C": 34,
-   "THCS Yên Thọ 1|9D": 20,
+   "THCS Yên Thọ 1|9D": 24,
    "THCS Yên Thọ 1|9E": 44,
    "THCS Yên Thọ 2|6A": 19,
    "THCS Yên Thọ 2|6B": 31,
@@ -143,14 +143,16 @@
    "THCS Yên Thọ 2|8B": 27,
    "THCS Yên Thọ 2|8C": 22,
    "THCS Yên Thọ 2|8D": 21,
-   "THCS Yên Thọ 2|8E": 24,
+   "THCS Yên Thọ 2|8E": 26,
    "THCS Yên Thọ 2|8G": 25,
    "THCS Yên Thọ 2|9A": 34,
    "THCS Yên Thọ 2|9B": 28,
    "THCS Yên Thọ 2|9C": 22,
    "THCS Yên Thọ 2|9D": 22,
    "THCS Yên Thọ 2|9E": 17,
-   "THCS Yên Thọ 2|9G": 14
+   "THCS Yên Thọ 2|9G": 14,
+   "THCS Yên Thọ 1|8D": 23,
+   "TH Yên Thọ 2|4B": 28
   }
  },
  "schools": [
@@ -174,10 +176,10 @@
    "s": "MN Yên Thọ 1",
    "c": "A2",
    "t": "Phùng Thị Thảo",
-   "x": 57,
+   "x": 64,
    "y": 27,
-   "at": "12:35 13/12",
-   "n": "Cả bố và mẹ cùng cài; tổng 57/27 khớp các tin báo thêm 24 (11/12) và 6 (12/12)"
+   "at": "10:57 14/12",
+   "n": "Cả bố và mẹ cùng cài; 14/12 báo thêm 7, tổng 64/27"
   },
   {
    "s": "MN Yên Thọ 1",
@@ -572,10 +574,10 @@
    "s": "TH Yên Thọ 1",
    "c": "1A2",
    "t": "Ngô Thị Sáu",
-   "x": 18,
+   "x": 21,
    "y": 25,
-   "at": "07:09 11/12",
-   "n": "Báo 18/25 sáng 11/12 (tin ngày 9/12 ghi 21/25)"
+   "at": "10:55 14/12",
+   "n": "Báo thêm 3 PH ngày 14/12, tổng 21/25"
   },
   {
    "s": "TH Yên Thọ 1",
@@ -1131,9 +1133,9 @@
    "s": "THCS Yên Thọ 1",
    "c": "8B",
    "t": "Phạm Thị Song",
-   "x": 16,
+   "x": 21,
    "y": 33,
-   "at": "12:00 09/12",
+   "at": "10:06 14/12",
    "e": 1
   },
   {
@@ -1233,9 +1235,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "6G",
    "t": "Hoàng Ngọc Cảnh",
-   "x": 18,
+   "x": 20,
    "y": 33,
-   "at": "08:54 12/12",
+   "at": "10:00 14/12",
    "n": "Tin 12/12 ghi thêm \"App Thanh Hóa thêm 1, tổng 36/33\" là ứng dụng khác, không tính vào TKAS"
   },
   {
@@ -1254,7 +1256,7 @@
    "t": "Lê Ngọc Hùng",
    "x": 26,
    "y": 35,
-   "at": "21:00 12/12",
+   "at": "09:11 14/12",
    "n": "Tin ghi \"THCS Xuân Phúc\"; khớp GVCN Lê Ngọc Hùng và sĩ số lớp 7A THCS Yên Thọ 2",
    "e": 1
   },
@@ -1280,7 +1282,7 @@
    "t": "Lương Khắc Việt",
    "x": 21,
    "y": 36,
-   "at": "05:52 11/12",
+   "at": "09:35 14/12",
    "n": "Cộng dồn: 19 (9/12) + 2 PH cài TKAS (báo 11/12)"
   },
   {
@@ -1320,9 +1322,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "8C",
    "t": "Lê Thị Huệ",
-   "x": 22,
+   "x": 26,
    "y": 34,
-   "at": "12:36 11/12"
+   "at": "10:34 14/12"
   },
   {
    "s": "THCS Yên Thọ 2",
