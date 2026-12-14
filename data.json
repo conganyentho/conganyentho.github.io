@@ -1,11 +1,11 @@
 {
- "updated": "11h12 ngày 14/12/2026",
+ "updated": "14h06 ngày 14/12/2026",
  "prev": {
-  "x": 3946,
-  "updated": "09h10 ngày 14/12/2026",
+  "x": 4042,
+  "updated": "11h12 ngày 14/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
-   "MN Yên Thọ 1|A2": 57,
+   "MN Yên Thọ 1|A2": 64,
    "MN Yên Thọ 1|A3": 28,
    "MN Yên Thọ 1|A4": 30,
    "MN Yên Thọ 1|A5": 35,
@@ -52,7 +52,7 @@
    "MN Yên Thọ 2|D4": 14,
    "MN Yên Thọ 2|D5": 23,
    "TH Yên Thọ 1|1A1": 26,
-   "TH Yên Thọ 1|1A2": 18,
+   "TH Yên Thọ 1|1A2": 21,
    "TH Yên Thọ 1|1A3": 27,
    "TH Yên Thọ 1|1A4": 35,
    "TH Yên Thọ 1|1A5": 36,
@@ -113,15 +113,17 @@
    "THCS Yên Thọ 1|6A": 23,
    "THCS Yên Thọ 1|6B": 27,
    "THCS Yên Thọ 1|6C": 35,
-   "THCS Yên Thọ 1|6D": 15,
+   "THCS Yên Thọ 1|6D": 28,
    "THCS Yên Thọ 1|6E": 39,
    "THCS Yên Thọ 1|7A": 40,
    "THCS Yên Thọ 1|7B": 29,
    "THCS Yên Thọ 1|7C": 22,
+   "THCS Yên Thọ 1|7D": 15,
    "THCS Yên Thọ 1|8A": 20,
-   "THCS Yên Thọ 1|8B": 16,
+   "THCS Yên Thọ 1|8B": 21,
    "THCS Yên Thọ 1|8C": 22,
-   "THCS Yên Thọ 1|8E": 15,
+   "THCS Yên Thọ 1|8E": 24,
+   "THCS Yên Thọ 1|9A": 38,
    "THCS Yên Thọ 1|9B": 14,
    "THCS Yên Thọ 1|9C": 34,
    "THCS Yên Thọ 1|9D": 24,
@@ -131,7 +133,7 @@
    "THCS Yên Thọ 2|6C": 20,
    "THCS Yên Thọ 2|6D": 20,
    "THCS Yên Thọ 2|6E": 23,
-   "THCS Yên Thọ 2|6G": 18,
+   "THCS Yên Thọ 2|6G": 20,
    "THCS Yên Thọ 2|6H": 23,
    "THCS Yên Thọ 2|7A": 26,
    "THCS Yên Thọ 2|7B": 19,
@@ -141,7 +143,7 @@
    "THCS Yên Thọ 2|7G": 23,
    "THCS Yên Thọ 2|8A": 31,
    "THCS Yên Thọ 2|8B": 27,
-   "THCS Yên Thọ 2|8C": 22,
+   "THCS Yên Thọ 2|8C": 26,
    "THCS Yên Thọ 2|8D": 21,
    "THCS Yên Thọ 2|8E": 26,
    "THCS Yên Thọ 2|8G": 25,
@@ -479,10 +481,10 @@
    "s": "MN Yên Thọ 2",
    "c": "C2",
    "t": "Lê Thị Ngọc",
-   "x": 60,
+   "x": 61,
    "y": 31,
-   "at": "20:15 13/12",
-   "n": "Cả bố và mẹ cùng cài; tổng 60/31 (13/12)"
+   "at": "12:09 14/12",
+   "n": "Cả bố và mẹ cùng cài; 14/12 báo thêm 1 PH, tổng 61/31"
   },
   {
    "s": "MN Yên Thọ 2",
@@ -532,10 +534,10 @@
    "s": "MN Yên Thọ 2",
    "c": "D2",
    "t": "Đào Thị Thanh",
-   "x": 39,
+   "x": 41,
    "y": 23,
-   "at": "22:21 13/12",
-   "n": "Cả bố và mẹ cùng cài; 13/12 báo thêm, tổng 39/23"
+   "at": "12:06 14/12",
+   "n": "Cả bố và mẹ cùng cài; 14/12 báo thêm 2 PH, tổng 41/23"
   },
   {
    "s": "MN Yên Thọ 2",
@@ -885,9 +887,9 @@
    "s": "TH Yên Thọ 2",
    "c": "2B",
    "t": "Lê Thị Thu Hiền",
-   "x": 19,
+   "x": 33,
    "y": 33,
-   "at": "12:01 11/12"
+   "at": "11:24 14/12"
   },
   {
    "s": "TH Yên Thọ 2",
@@ -1019,17 +1021,17 @@
    "s": "TH Yên Thọ 2",
    "c": "5B",
    "t": "Lê Thị Mạnh",
-   "x": 26,
+   "x": 29,
    "y": 30,
-   "at": "08:22 11/12"
+   "at": "11:43 14/12"
   },
   {
    "s": "TH Yên Thọ 2",
    "c": "5C",
    "t": "Nguyễn Thị Hương",
-   "x": 22,
+   "x": 26,
    "y": 31,
-   "at": "11:35 12/12"
+   "at": "11:32 14/12"
   },
   {
    "s": "TH Yên Thọ 2",
