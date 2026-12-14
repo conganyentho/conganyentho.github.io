@@ -1,5 +1,5 @@
 {
- "updated": "11h09 ngày 14/12/2026",
+ "updated": "11h12 ngày 14/12/2026",
  "prev": {
   "x": 3946,
   "updated": "09h10 ngày 14/12/2026",
@@ -179,7 +179,7 @@
    "x": 64,
    "y": 27,
    "at": "10:57 14/12",
-   "n": "Cả bố và mẹ cùng cài; 14/12 báo thêm 7, tổng 64/27"
+   "n": "Cả bố và mẹ cùng cài; 14/12 báo thêm 7 PH, tổng 64/27"
   },
   {
    "s": "MN Yên Thọ 1",
@@ -1083,9 +1083,9 @@
    "s": "THCS Yên Thọ 1",
    "c": "6D",
    "t": "Trương Công Giáo",
-   "x": 15,
+   "x": 28,
    "y": 41,
-   "at": "09:37 13/12"
+   "at": "08:44 14/12"
   },
   {
    "s": "THCS Yên Thọ 1",
@@ -1123,6 +1123,14 @@
   },
   {
    "s": "THCS Yên Thọ 1",
+   "c": "7D",
+   "t": "Lê Đình Tài",
+   "x": 15,
+   "y": 44,
+   "at": "08:34 14/12"
+  },
+  {
+   "s": "THCS Yên Thọ 1",
    "c": "8A",
    "t": "Trương Thị Hậu",
    "x": 20,
@@ -1135,8 +1143,7 @@
    "t": "Phạm Thị Song",
    "x": 21,
    "y": 33,
-   "at": "10:06 14/12",
-   "e": 1
+   "at": "10:06 14/12"
   },
   {
    "s": "THCS Yên Thọ 1",
@@ -1150,10 +1157,18 @@
    "s": "THCS Yên Thọ 1",
    "c": "8E",
    "t": "Lê Thị Ngọc",
-   "x": 15,
+   "x": 24,
    "y": 42,
-   "at": "18:00 09/12",
-   "e": 1
+   "at": "08:32 14/12"
+  },
+  {
+   "s": "THCS Yên Thọ 1",
+   "c": "9A",
+   "t": "Hà Xuân Phấn",
+   "x": 38,
+   "y": 42,
+   "at": "08:41 14/12",
+   "n": "Tin ghi ngắn \"14/12 lớp 9a 38/42 – Trường THCS Yên Thọ 1\", chưa theo mẫu"
   },
   {
    "s": "THCS Yên Thọ 1",
@@ -1237,8 +1252,7 @@
    "t": "Hoàng Ngọc Cảnh",
    "x": 20,
    "y": 33,
-   "at": "10:00 14/12",
-   "n": "Tin 12/12 ghi thêm \"App Thanh Hóa thêm 1, tổng 36/33\" là ứng dụng khác, không tính vào TKAS"
+   "at": "10:00 14/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1256,9 +1270,7 @@
    "t": "Lê Ngọc Hùng",
    "x": 26,
    "y": 35,
-   "at": "09:11 14/12",
-   "n": "Tin ghi \"THCS Xuân Phúc\"; khớp GVCN Lê Ngọc Hùng và sĩ số lớp 7A THCS Yên Thọ 2",
-   "e": 1
+   "at": "09:11 14/12"
   },
   {
    "s": "THCS Yên Thọ 2",
