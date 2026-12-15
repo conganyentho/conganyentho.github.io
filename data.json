@@ -1,8 +1,8 @@
 {
- "updated": "09h12 ngày 15/12/2026",
+ "updated": "11h09 ngày 15/12/2026",
  "prev": {
-  "x": 4181,
-  "updated": "22h58 ngày 14/12/2026",
+  "x": 4208,
+  "updated": "09h12 ngày 15/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 64,
@@ -128,13 +128,13 @@
    "THCS Yên Thọ 1|9C": 34,
    "THCS Yên Thọ 1|9D": 24,
    "THCS Yên Thọ 1|9E": 46,
-   "THCS Yên Thọ 2|6A": 19,
+   "THCS Yên Thọ 2|6A": 31,
    "THCS Yên Thọ 2|6B": 33,
-   "THCS Yên Thọ 2|6C": 20,
+   "THCS Yên Thọ 2|6C": 22,
    "THCS Yên Thọ 2|6D": 20,
    "THCS Yên Thọ 2|6E": 23,
-   "THCS Yên Thọ 2|6G": 20,
-   "THCS Yên Thọ 2|6H": 23,
+   "THCS Yên Thọ 2|6G": 22,
+   "THCS Yên Thọ 2|6H": 24,
    "THCS Yên Thọ 2|7A": 30,
    "THCS Yên Thọ 2|7B": 20,
    "THCS Yên Thọ 2|7C": 25,
@@ -145,14 +145,14 @@
    "THCS Yên Thọ 2|8B": 27,
    "THCS Yên Thọ 2|8C": 26,
    "THCS Yên Thọ 2|8D": 31,
-   "THCS Yên Thọ 2|8E": 26,
-   "THCS Yên Thọ 2|8G": 25,
+   "THCS Yên Thọ 2|8E": 28,
+   "THCS Yên Thọ 2|8G": 26,
    "THCS Yên Thọ 2|9A": 34,
    "THCS Yên Thọ 2|9B": 30,
    "THCS Yên Thọ 2|9C": 22,
-   "THCS Yên Thọ 2|9D": 24,
-   "THCS Yên Thọ 2|9E": 17,
-   "THCS Yên Thọ 2|9G": 14,
+   "THCS Yên Thọ 2|9D": 25,
+   "THCS Yên Thọ 2|9E": 19,
+   "THCS Yên Thọ 2|9G": 18,
    "THCS Yên Thọ 1|8D": 23,
    "TH Yên Thọ 2|4B": 28,
    "TH Yên Thọ 2|3A": 25
@@ -1330,9 +1330,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "8B",
    "t": "Phẩm Thị Hồng",
-   "x": 27,
+   "x": 28,
    "y": 36,
-   "at": "16:22 14/12"
+   "at": "09:32 15/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1407,7 +1407,7 @@
    "t": "Bùi Ngọc Dũng",
    "x": 19,
    "y": 38,
-   "at": "08:50 15/12"
+   "at": "10:37 15/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1461,12 +1461,6 @@
    "msg": "Lớp 6E: \"đã có thêm 5/34 HS có phụ huynh kích hoạt TKAS XH\" (GVCN Quách Thị Hương)",
    "why": "Không rõ 5 là số tăng thêm hay tổng số đã cài; giữ số cũ, chờ GVCN báo lại tổng theo mẫu",
    "at": "21:02 14/12"
-  },
-  {
-   "s": "THCS Yên Thọ 2",
-   "msg": "Lớp 9E: \"Ngày 11/12, Lớp 9E ... có 19/38 hs có PH đã cài TKAS\" (GVCN Bùi Ngọc Dũng), gửi lúc 08:50 15/12",
-   "why": "Tin ghi ngày 11/12 nhưng gửi ngày 15/12; đã cập nhật 19/38 (cao hơn số cũ 17/38), đề nghị GVCN xác nhận lại",
-   "at": "08:50 15/12"
   }
  ],
  "roster": {
