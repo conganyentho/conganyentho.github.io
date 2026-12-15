@@ -1,8 +1,8 @@
 {
- "updated": "19h49 ngày 15/12/2026",
+ "updated": "21h10 ngày 15/12/2026",
  "prev": {
-  "x": 4216,
-  "updated": "14h46 ngày 15/12/2026",
+  "x": 4235,
+  "updated": "19h49 ngày 15/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 64,
@@ -46,7 +46,7 @@
    "MN Yên Thọ 2|C4": 36,
    "MN Yên Thọ 2|C5": 18,
    "MN Yên Thọ 2|C6": 36,
-   "MN Yên Thọ 2|D1": 36,
+   "MN Yên Thọ 2|D1": 41,
    "MN Yên Thọ 2|D2": 43,
    "MN Yên Thọ 2|D3": 20,
    "MN Yên Thọ 2|D4": 14,
@@ -56,7 +56,7 @@
    "TH Yên Thọ 1|1A3": 27,
    "TH Yên Thọ 1|1A4": 35,
    "TH Yên Thọ 1|1A5": 36,
-   "TH Yên Thọ 1|1A6": 22,
+   "TH Yên Thọ 1|1A6": 23,
    "TH Yên Thọ 1|1A7": 19,
    "TH Yên Thọ 1|2A1": 22,
    "TH Yên Thọ 1|2A2": 27,
@@ -101,7 +101,7 @@
    "TH Yên Thọ 2|3G": 30,
    "TH Yên Thọ 2|4A": 18,
    "TH Yên Thọ 2|4C": 14,
-   "TH Yên Thọ 2|4D": 28,
+   "TH Yên Thọ 2|4D": 33,
    "TH Yên Thọ 2|4E": 18,
    "TH Yên Thọ 2|4G": 31,
    "TH Yên Thọ 2|5A": 28,
@@ -144,13 +144,13 @@
    "THCS Yên Thọ 2|8A": 31,
    "THCS Yên Thọ 2|8B": 28,
    "THCS Yên Thọ 2|8C": 26,
-   "THCS Yên Thọ 2|8D": 31,
+   "THCS Yên Thọ 2|8D": 34,
    "THCS Yên Thọ 2|8E": 28,
    "THCS Yên Thọ 2|8G": 26,
-   "THCS Yên Thọ 2|9A": 34,
-   "THCS Yên Thọ 2|9B": 30,
-   "THCS Yên Thọ 2|9C": 22,
-   "THCS Yên Thọ 2|9D": 25,
+   "THCS Yên Thọ 2|9A": 36,
+   "THCS Yên Thọ 2|9B": 31,
+   "THCS Yên Thọ 2|9C": 23,
+   "THCS Yên Thọ 2|9D": 26,
    "THCS Yên Thọ 2|9E": 19,
    "THCS Yên Thọ 2|9G": 18,
    "THCS Yên Thọ 1|8D": 23,
@@ -179,9 +179,9 @@
    "s": "MN Yên Thọ 1",
    "c": "A2",
    "t": "Phùng Thị Thảo",
-   "x": 64,
+   "x": 67,
    "y": 27,
-   "at": "10:57 14/12",
+   "at": "20:31 15/12",
    "n": "Cả bố và mẹ cùng cài; 14/12 báo thêm 7 PH, tổng 64/27"
   },
   {
@@ -353,9 +353,9 @@
    "s": "MN Yên Thọ 2",
    "c": "A1",
    "t": "Hoàng Thị Hiên",
-   "x": 37,
+   "x": 40,
    "y": 25,
-   "at": "22:41 13/12",
+   "at": "20:40 15/12",
    "n": "Cả bố và mẹ cùng cài; tổng 37/25 (13/12)"
   },
   {
@@ -482,9 +482,9 @@
    "s": "MN Yên Thọ 2",
    "c": "C2",
    "t": "Lê Thị Ngọc",
-   "x": 61,
+   "x": 63,
    "y": 31,
-   "at": "12:09 14/12",
+   "at": "20:27 15/12",
    "n": "Cả bố và mẹ cùng cài; 14/12 báo thêm 1 PH, tổng 61/31"
   },
   {
@@ -662,10 +662,10 @@
    "s": "TH Yên Thọ 1",
    "c": "2A5",
    "t": "",
-   "x": 17,
+   "x": 23,
    "y": 27,
-   "at": "21:00 09/12",
-   "e": 1
+   "at": "20:30 15/12",
+   "n": "Tin 15/12 chỉ ghi \"23 phụ huynh\", không ghi sĩ số; giữ sĩ số 27 theo số cũ"
   },
   {
    "s": "TH Yên Thọ 1",
@@ -747,9 +747,9 @@
    "s": "TH Yên Thọ 1",
    "c": "4A2",
    "t": "Nguyễn Thị Nguyệt",
-   "x": 21,
+   "x": 28,
    "y": 32,
-   "at": "16:58 13/12",
+   "at": "20:04 15/12",
    "n": "GVCN báo sĩ số 32 ngày 13/12 (trước đây ghi 34)"
   },
   {
@@ -1112,9 +1112,9 @@
    "s": "THCS Yên Thọ 1",
    "c": "7B",
    "t": "Lường Nam Dương",
-   "x": 49,
+   "x": 53,
    "y": 45,
-   "at": "19:58 14/12",
+   "at": "20:40 15/12",
    "n": "Cả bố và mẹ cùng cài; tổng 49 PH/45 HS"
   },
   {
@@ -1238,9 +1238,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "6D",
    "t": "Lê Hà Thu",
-   "x": 20,
+   "x": 24,
    "y": 34,
-   "at": "18:41 11/12"
+   "at": "20:46 15/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1262,11 +1262,10 @@
    "s": "THCS Yên Thọ 2",
    "c": "6H",
    "t": "Lê Ngọc Trí",
-   "x": 24,
+   "x": 26,
    "y": 33,
-   "at": "08:07 15/12",
-   "n": "Cộng dồn: 15 (10/12) + 3 (báo 11/12)",
-   "e": 1
+   "at": "20:58 15/12",
+   "n": "Cộng dồn: 15 (10/12) + 3 (báo 11/12)"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1288,9 +1287,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "7C",
    "t": "Đỗ Thị Phượng",
-   "x": 25,
+   "x": 27,
    "y": 32,
-   "at": "17:36 14/12"
+   "at": "20:28 15/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1305,9 +1304,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "7E",
    "t": "Lê Thị Hà",
-   "x": 18,
+   "x": 20,
    "y": 35,
-   "at": "19:20 14/12"
+   "at": "20:33 15/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1461,6 +1460,12 @@
    "msg": "Lớp 6E: \"đã có thêm 5/34 HS có phụ huynh kích hoạt TKAS XH\" (GVCN Quách Thị Hương)",
    "why": "Không rõ 5 là số tăng thêm hay tổng số đã cài; giữ số cũ, chờ GVCN báo lại tổng theo mẫu",
    "at": "21:02 14/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "msg": "Lớp 6E: \"có 2 phụ huynh đã cài đặt thêm TKAS\" (GVCN Quách Thị Hương)",
+   "why": "Chỉ báo số tăng thêm, không có tổng; tin ngày 14/12 của lớp cũng chưa rõ tổng nên giữ số cũ 23/34, chờ GVCN báo lại tổng theo mẫu",
+   "at": "21:02 15/12"
   }
  ],
  "roster": {
