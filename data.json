@@ -1,8 +1,8 @@
 {
- "updated": "09h09 ngày 16/12/2026",
+ "updated": "15h10 ngày 16/12/2026",
  "prev": {
-  "x": 4316,
-  "updated": "08h47 ngày 16/12/2026",
+  "x": 4321,
+  "updated": "09h09 ngày 16/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 67,
@@ -104,7 +104,7 @@
    "TH Yên Thọ 2|4D": 33,
    "TH Yên Thọ 2|4E": 18,
    "TH Yên Thọ 2|4G": 31,
-   "TH Yên Thọ 2|5A": 28,
+   "TH Yên Thọ 2|5A": 32,
    "TH Yên Thọ 2|5B": 29,
    "TH Yên Thọ 2|5C": 29,
    "TH Yên Thọ 2|5D": 29,
@@ -151,7 +151,7 @@
    "THCS Yên Thọ 2|9B": 31,
    "THCS Yên Thọ 2|9C": 23,
    "THCS Yên Thọ 2|9D": 26,
-   "THCS Yên Thọ 2|9E": 19,
+   "THCS Yên Thọ 2|9E": 20,
    "THCS Yên Thọ 2|9G": 18,
    "THCS Yên Thọ 1|8D": 23,
    "TH Yên Thọ 2|4B": 28,
@@ -535,9 +535,9 @@
    "s": "MN Yên Thọ 2",
    "c": "D2",
    "t": "Đào Thị Thanh",
-   "x": 50,
+   "x": 51,
    "y": 23,
-   "at": "08:11 16/12",
+   "at": "14:47 16/12",
    "n": "Cả bố và mẹ cùng cài; 14/12 báo thêm 2 PH, tổng 41/23"
   },
   {
@@ -1215,9 +1215,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "6A",
    "t": "Bùi Văn Hải",
-   "x": 35,
+   "x": 36,
    "y": 36,
-   "at": "07:09 16/12"
+   "at": "14:51 16/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1397,7 +1397,7 @@
    "t": "Bùi Ngọc Tám",
    "x": 26,
    "y": 37,
-   "at": "08:13 16/12"
+   "at": "14:59 16/12"
   },
   {
    "s": "THCS Yên Thọ 2",
