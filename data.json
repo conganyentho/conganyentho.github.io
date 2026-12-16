@@ -1,11 +1,11 @@
 {
- "updated": "21h11 ngày 15/12/2026",
+ "updated": "08h15 ngày 16/12/2026",
  "prev": {
-  "x": 4235,
-  "updated": "19h49 ngày 15/12/2026",
+  "x": 4272,
+  "updated": "21h11 ngày 15/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
-   "MN Yên Thọ 1|A2": 64,
+   "MN Yên Thọ 1|A2": 67,
    "MN Yên Thọ 1|A3": 28,
    "MN Yên Thọ 1|A4": 30,
    "MN Yên Thọ 1|A5": 35,
@@ -26,12 +26,12 @@
    "MN Yên Thọ 1|D4": 19,
    "MN Yên Thọ 1|D5": 14,
    "MN Yên Thọ 1|D6": 14,
-   "MN Yên Thọ 2|A1": 37,
+   "MN Yên Thọ 2|A1": 40,
    "MN Yên Thọ 2|A2": 26,
    "MN Yên Thọ 2|A3": 26,
    "MN Yên Thọ 2|A4": 33,
    "MN Yên Thọ 2|A5": 19,
-   "MN Yên Thọ 2|A6": 27,
+   "MN Yên Thọ 2|A6": 29,
    "MN Yên Thọ 2|A7": 40,
    "MN Yên Thọ 2|B1": 23,
    "MN Yên Thọ 2|B2": 19,
@@ -41,7 +41,7 @@
    "MN Yên Thọ 2|B6": 26,
    "MN Yên Thọ 2|B7": 37,
    "MN Yên Thọ 2|C1": 35,
-   "MN Yên Thọ 2|C2": 61,
+   "MN Yên Thọ 2|C2": 63,
    "MN Yên Thọ 2|C3": 50,
    "MN Yên Thọ 2|C4": 36,
    "MN Yên Thọ 2|C5": 18,
@@ -62,7 +62,7 @@
    "TH Yên Thọ 1|2A2": 27,
    "TH Yên Thọ 1|2A3": 28,
    "TH Yên Thọ 1|2A4": 25,
-   "TH Yên Thọ 1|2A5": 17,
+   "TH Yên Thọ 1|2A5": 23,
    "TH Yên Thọ 1|2A6": 25,
    "TH Yên Thọ 1|2A7": 22,
    "TH Yên Thọ 1|2A8": 25,
@@ -72,7 +72,7 @@
    "TH Yên Thọ 1|3A4": 28,
    "TH Yên Thọ 1|3A5": 30,
    "TH Yên Thọ 1|4A1": 46,
-   "TH Yên Thọ 1|4A2": 21,
+   "TH Yên Thọ 1|4A2": 28,
    "TH Yên Thọ 1|4A3": 33,
    "TH Yên Thọ 1|4A5": 30,
    "TH Yên Thọ 1|4A6": 23,
@@ -116,7 +116,7 @@
    "THCS Yên Thọ 1|6D": 30,
    "THCS Yên Thọ 1|6E": 39,
    "THCS Yên Thọ 1|7A": 44,
-   "THCS Yên Thọ 1|7B": 49,
+   "THCS Yên Thọ 1|7B": 53,
    "THCS Yên Thọ 1|7C": 22,
    "THCS Yên Thọ 1|7D": 15,
    "THCS Yên Thọ 1|8A": 20,
@@ -131,15 +131,15 @@
    "THCS Yên Thọ 2|6A": 31,
    "THCS Yên Thọ 2|6B": 33,
    "THCS Yên Thọ 2|6C": 22,
-   "THCS Yên Thọ 2|6D": 20,
+   "THCS Yên Thọ 2|6D": 24,
    "THCS Yên Thọ 2|6E": 23,
    "THCS Yên Thọ 2|6G": 22,
-   "THCS Yên Thọ 2|6H": 24,
+   "THCS Yên Thọ 2|6H": 26,
    "THCS Yên Thọ 2|7A": 30,
    "THCS Yên Thọ 2|7B": 20,
-   "THCS Yên Thọ 2|7C": 25,
+   "THCS Yên Thọ 2|7C": 27,
    "THCS Yên Thọ 2|7D": 25,
-   "THCS Yên Thọ 2|7E": 18,
+   "THCS Yên Thọ 2|7E": 20,
    "THCS Yên Thọ 2|7G": 26,
    "THCS Yên Thọ 2|8A": 31,
    "THCS Yên Thọ 2|8B": 28,
@@ -526,10 +526,10 @@
    "s": "MN Yên Thọ 2",
    "c": "D1",
    "t": "Lê Thị Thu",
-   "x": 41,
+   "x": 44,
    "y": 20,
-   "at": "18:05 15/12",
-   "n": "Tin 12/12 báo thêm 3 PH, \"tổng có 20 HS/36 PH\" (cả bố và mẹ cùng cài)"
+   "at": "21:47 15/12",
+   "n": "Tin 15/12 báo thêm 3 PH, tổng 44/20 (cả bố và mẹ cùng cài)"
   },
   {
    "s": "MN Yên Thọ 2",
@@ -1162,9 +1162,9 @@
    "s": "THCS Yên Thọ 1",
    "c": "8E",
    "t": "Lê Thị Ngọc",
-   "x": 29,
+   "x": 32,
    "y": 42,
-   "at": "21:46 14/12"
+   "at": "07:36 16/12"
   },
   {
    "s": "THCS Yên Thọ 1",
@@ -1214,9 +1214,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "6A",
    "t": "Bùi Văn Hải",
-   "x": 31,
+   "x": 35,
    "y": 36,
-   "at": "07:52 15/12"
+   "at": "07:09 16/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1238,9 +1238,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "6D",
    "t": "Lê Hà Thu",
-   "x": 24,
+   "x": 30,
    "y": 34,
-   "at": "20:46 15/12"
+   "at": "08:03 16/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1262,10 +1262,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "6H",
    "t": "Lê Ngọc Trí",
-   "x": 26,
+   "x": 27,
    "y": 33,
-   "at": "20:58 15/12",
-   "n": "Cộng dồn: 15 (10/12) + 3 (báo 11/12)"
+   "at": "07:38 16/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1353,11 +1352,10 @@
    "s": "THCS Yên Thọ 2",
    "c": "8E",
    "t": "Lê Trọng Văn",
-   "x": 28,
+   "x": 29,
    "y": 34,
-   "at": "08:49 15/12",
-   "e": 1,
-   "n": "Báo thêm 2 PH ngày 14/12, tổng 26/34"
+   "at": "08:00 16/12",
+   "n": "Báo thêm 1 PH ngày 16/12, tổng 29/34"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1373,7 +1371,7 @@
    "t": "Bùi Thị Hương",
    "x": 36,
    "y": 38,
-   "at": "17:19 15/12",
+   "at": "08:04 16/12",
    "n": "Tin 19:37 ngày 13/12 ghi nhầm ngày '23/12'"
   },
   {
