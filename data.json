@@ -1,8 +1,8 @@
 {
- "updated": "15h10 ngày 16/12/2026",
+ "updated": "17h09 ngày 16/12/2026",
  "prev": {
-  "x": 4321,
-  "updated": "09h09 ngày 16/12/2026",
+  "x": 4323,
+  "updated": "15h10 ngày 16/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 67,
@@ -47,7 +47,7 @@
    "MN Yên Thọ 2|C5": 18,
    "MN Yên Thọ 2|C6": 36,
    "MN Yên Thọ 2|D1": 44,
-   "MN Yên Thọ 2|D2": 50,
+   "MN Yên Thọ 2|D2": 51,
    "MN Yên Thọ 2|D3": 20,
    "MN Yên Thọ 2|D4": 14,
    "MN Yên Thọ 2|D5": 24,
@@ -128,7 +128,7 @@
    "THCS Yên Thọ 1|9C": 39,
    "THCS Yên Thọ 1|9D": 24,
    "THCS Yên Thọ 1|9E": 46,
-   "THCS Yên Thọ 2|6A": 35,
+   "THCS Yên Thọ 2|6A": 36,
    "THCS Yên Thọ 2|6B": 35,
    "THCS Yên Thọ 2|6C": 22,
    "THCS Yên Thọ 2|6D": 30,
@@ -1247,9 +1247,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "6E",
    "t": "Quách Thị Hương",
-   "x": 23,
+   "x": 32,
    "y": 34,
-   "at": "20:36 11/12"
+   "at": "16:27 16/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1337,9 +1337,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "8C",
    "t": "Lê Thị Huệ",
-   "x": 26,
+   "x": 28,
    "y": 34,
-   "at": "10:34 14/12"
+   "at": "16:57 16/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1362,9 +1362,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "8G",
    "t": "Lê Thị Thắm",
-   "x": 26,
+   "x": 28,
    "y": 31,
-   "at": "08:36 15/12"
+   "at": "17:06 16/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1381,7 +1381,7 @@
    "t": "Lê Thị Chính",
    "x": 31,
    "y": 33,
-   "at": "17:31 15/12"
+   "at": "16:24 16/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1453,18 +1453,6 @@
    "msg": "Tin cũ (8–9/12) chưa có tổng số: TH Yên Thọ 1 lớp 4A4",
    "why": "Tin không ghi rõ tổng số/sĩ số; các lớp này để 0 đến khi GVCN báo lại theo mẫu",
    "at": "09/12"
-  },
-  {
-   "s": "THCS Yên Thọ 2",
-   "msg": "Lớp 6E: \"đã có thêm 5/34 HS có phụ huynh kích hoạt TKAS XH\" (GVCN Quách Thị Hương)",
-   "why": "Không rõ 5 là số tăng thêm hay tổng số đã cài; giữ số cũ, chờ GVCN báo lại tổng theo mẫu",
-   "at": "21:02 14/12"
-  },
-  {
-   "s": "THCS Yên Thọ 2",
-   "msg": "Lớp 6E: \"có 2 phụ huynh đã cài đặt thêm TKAS\" (GVCN Quách Thị Hương)",
-   "why": "Chỉ báo số tăng thêm, không có tổng; tin ngày 14/12 của lớp cũng chưa rõ tổng nên giữ số cũ 23/34, chờ GVCN báo lại tổng theo mẫu",
-   "at": "21:02 15/12"
   }
  ],
  "roster": {
