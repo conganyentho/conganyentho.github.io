@@ -1,8 +1,8 @@
 {
- "updated": "08h47 ngày 16/12/2026",
+ "updated": "09h09 ngày 16/12/2026",
  "prev": {
-  "x": 4290,
-  "updated": "08h15 ngày 16/12/2026",
+  "x": 4316,
+  "updated": "08h47 ngày 16/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 67,
@@ -47,7 +47,7 @@
    "MN Yên Thọ 2|C5": 18,
    "MN Yên Thọ 2|C6": 36,
    "MN Yên Thọ 2|D1": 44,
-   "MN Yên Thọ 2|D2": 43,
+   "MN Yên Thọ 2|D2": 50,
    "MN Yên Thọ 2|D3": 20,
    "MN Yên Thọ 2|D4": 14,
    "MN Yên Thọ 2|D5": 24,
@@ -125,11 +125,11 @@
    "THCS Yên Thọ 1|8E": 32,
    "THCS Yên Thọ 1|9A": 38,
    "THCS Yên Thọ 1|9B": 17,
-   "THCS Yên Thọ 1|9C": 34,
+   "THCS Yên Thọ 1|9C": 39,
    "THCS Yên Thọ 1|9D": 24,
    "THCS Yên Thọ 1|9E": 46,
    "THCS Yên Thọ 2|6A": 35,
-   "THCS Yên Thọ 2|6B": 33,
+   "THCS Yên Thọ 2|6B": 35,
    "THCS Yên Thọ 2|6C": 22,
    "THCS Yên Thọ 2|6D": 30,
    "THCS Yên Thọ 2|6E": 23,
@@ -138,10 +138,10 @@
    "THCS Yên Thọ 2|7A": 30,
    "THCS Yên Thọ 2|7B": 20,
    "THCS Yên Thọ 2|7C": 27,
-   "THCS Yên Thọ 2|7D": 25,
+   "THCS Yên Thọ 2|7D": 31,
    "THCS Yên Thọ 2|7E": 20,
    "THCS Yên Thọ 2|7G": 26,
-   "THCS Yên Thọ 2|8A": 31,
+   "THCS Yên Thọ 2|8A": 37,
    "THCS Yên Thọ 2|8B": 28,
    "THCS Yên Thọ 2|8C": 26,
    "THCS Yên Thọ 2|8D": 34,
@@ -1015,9 +1015,10 @@
    "s": "TH Yên Thọ 2",
    "c": "5A",
    "t": "Nguyễn Thị Dung",
-   "x": 28,
+   "x": 32,
    "y": 30,
-   "at": "08:43 11/12"
+   "at": "08:51 16/12",
+   "n": "Tin 16/12 báo thêm 4 PH, tổng 32/30"
   },
   {
    "s": "TH Yên Thọ 2",
@@ -1402,9 +1403,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "9E",
    "t": "Bùi Ngọc Dũng",
-   "x": 19,
+   "x": 20,
    "y": 38,
-   "at": "10:37 15/12"
+   "at": "08:48 16/12"
   },
   {
    "s": "THCS Yên Thọ 2",
