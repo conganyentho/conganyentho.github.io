@@ -1,8 +1,8 @@
 {
- "updated": "21h10 ngày 16/12/2026",
+ "updated": "22h50 ngày 16/12/2026",
  "prev": {
-  "x": 4336,
-  "updated": "17h09 ngày 16/12/2026",
+  "x": 4369,
+  "updated": "21h10 ngày 16/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 67,
@@ -26,12 +26,12 @@
    "MN Yên Thọ 1|D4": 19,
    "MN Yên Thọ 1|D5": 14,
    "MN Yên Thọ 1|D6": 14,
-   "MN Yên Thọ 2|A1": 40,
+   "MN Yên Thọ 2|A1": 41,
    "MN Yên Thọ 2|A2": 26,
    "MN Yên Thọ 2|A3": 26,
    "MN Yên Thọ 2|A4": 33,
    "MN Yên Thọ 2|A5": 19,
-   "MN Yên Thọ 2|A6": 29,
+   "MN Yên Thọ 2|A6": 33,
    "MN Yên Thọ 2|A7": 40,
    "MN Yên Thọ 2|B1": 23,
    "MN Yên Thọ 2|B2": 19,
@@ -41,13 +41,13 @@
    "MN Yên Thọ 2|B6": 26,
    "MN Yên Thọ 2|B7": 37,
    "MN Yên Thọ 2|C1": 35,
-   "MN Yên Thọ 2|C2": 63,
+   "MN Yên Thọ 2|C2": 66,
    "MN Yên Thọ 2|C3": 50,
    "MN Yên Thọ 2|C4": 36,
    "MN Yên Thọ 2|C5": 18,
    "MN Yên Thọ 2|C6": 36,
    "MN Yên Thọ 2|D1": 44,
-   "MN Yên Thọ 2|D2": 51,
+   "MN Yên Thọ 2|D2": 53,
    "MN Yên Thọ 2|D3": 20,
    "MN Yên Thọ 2|D4": 14,
    "MN Yên Thọ 2|D5": 24,
@@ -102,7 +102,7 @@
    "TH Yên Thọ 2|4A": 18,
    "TH Yên Thọ 2|4C": 14,
    "TH Yên Thọ 2|4D": 33,
-   "TH Yên Thọ 2|4E": 18,
+   "TH Yên Thọ 2|4E": 25,
    "TH Yên Thọ 2|4G": 31,
    "TH Yên Thọ 2|5A": 32,
    "TH Yên Thọ 2|5B": 29,
@@ -130,14 +130,14 @@
    "THCS Yên Thọ 1|9E": 46,
    "THCS Yên Thọ 2|6A": 36,
    "THCS Yên Thọ 2|6B": 35,
-   "THCS Yên Thọ 2|6C": 22,
+   "THCS Yên Thọ 2|6C": 24,
    "THCS Yên Thọ 2|6D": 30,
    "THCS Yên Thọ 2|6E": 32,
    "THCS Yên Thọ 2|6G": 22,
-   "THCS Yên Thọ 2|6H": 27,
-   "THCS Yên Thọ 2|7A": 30,
-   "THCS Yên Thọ 2|7B": 20,
-   "THCS Yên Thọ 2|7C": 27,
+   "THCS Yên Thọ 2|6H": 30,
+   "THCS Yên Thọ 2|7A": 34,
+   "THCS Yên Thọ 2|7B": 21,
+   "THCS Yên Thọ 2|7C": 28,
    "THCS Yên Thọ 2|7D": 31,
    "THCS Yên Thọ 2|7E": 20,
    "THCS Yên Thọ 2|7G": 26,
@@ -152,10 +152,10 @@
    "THCS Yên Thọ 2|9C": 23,
    "THCS Yên Thọ 2|9D": 26,
    "THCS Yên Thọ 2|9E": 20,
-   "THCS Yên Thọ 2|9G": 18,
+   "THCS Yên Thọ 2|9G": 22,
    "THCS Yên Thọ 1|8D": 23,
    "TH Yên Thọ 2|4B": 28,
-   "TH Yên Thọ 2|3A": 25
+   "TH Yên Thọ 2|3A": 26
   }
  },
  "schools": [
@@ -538,7 +538,7 @@
    "x": 53,
    "y": 23,
    "at": "21:08 16/12",
-   "n": "Cả bố và mẹ cùng cài; 14/12 báo thêm 2 PH, tổng 41/23"
+   "n": "Cả bố và mẹ cùng cài; 16/12 báo thêm 2 PH, tổng 53/23"
   },
   {
    "s": "MN Yên Thọ 2",
@@ -722,9 +722,9 @@
    "s": "TH Yên Thọ 1",
    "c": "3A4",
    "t": "Lê Thị Quế",
-   "x": 28,
+   "x": 30,
    "y": 36,
-   "at": "19:38 13/12"
+   "at": "21:26 16/12"
   },
   {
    "s": "TH Yên Thọ 1",
@@ -764,9 +764,9 @@
    "s": "TH Yên Thọ 1",
    "c": "4A5",
    "t": "Lê Thị Nguyệt",
-   "x": 30,
+   "x": 33,
    "y": 38,
-   "at": "18:30 14/12"
+   "at": "21:13 16/12"
   },
   {
    "s": "TH Yên Thọ 1",
@@ -1122,10 +1122,10 @@
    "s": "THCS Yên Thọ 1",
    "c": "7C",
    "t": "Trần Ngọc Thông",
-   "x": 22,
+   "x": 31,
    "y": 41,
-   "at": "12:00 09/12",
-   "e": 1
+   "at": "21:56 16/12",
+   "n": "Theo bảng tổng hợp GVCN gửi dạng ảnh ngày 16/12: 31 lượt PH đã cài/41 HS (28 HS có PH đã cài)"
   },
   {
    "s": "THCS Yên Thọ 1",
@@ -1312,10 +1312,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "7G",
    "t": "Tô Quang Huy",
-   "x": 26,
+   "x": 31,
    "y": 35,
-   "at": "19:46 14/12",
-   "n": "Báo tổng 23/35 lúc 20:10 ngày 13/12"
+   "at": "21:39 16/12"
   },
   {
    "s": "THCS Yên Thọ 2",
