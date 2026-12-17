@@ -1,8 +1,8 @@
 {
- "updated": "22h50 ngày 16/12/2026",
+ "updated": "07h50 ngày 17/12/2026",
  "prev": {
-  "x": 4369,
-  "updated": "21h10 ngày 16/12/2026",
+  "x": 4388,
+  "updated": "22h50 ngày 16/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 67,
@@ -69,12 +69,12 @@
    "TH Yên Thọ 1|3A1": 40,
    "TH Yên Thọ 1|3A2": 35,
    "TH Yên Thọ 1|3A3": 29,
-   "TH Yên Thọ 1|3A4": 28,
+   "TH Yên Thọ 1|3A4": 30,
    "TH Yên Thọ 1|3A5": 30,
    "TH Yên Thọ 1|4A1": 46,
    "TH Yên Thọ 1|4A2": 28,
    "TH Yên Thọ 1|4A3": 33,
-   "TH Yên Thọ 1|4A5": 30,
+   "TH Yên Thọ 1|4A5": 33,
    "TH Yên Thọ 1|4A6": 23,
    "TH Yên Thọ 1|4A7": 24,
    "TH Yên Thọ 1|5A1": 28,
@@ -117,7 +117,7 @@
    "THCS Yên Thọ 1|6E": 39,
    "THCS Yên Thọ 1|7A": 44,
    "THCS Yên Thọ 1|7B": 53,
-   "THCS Yên Thọ 1|7C": 22,
+   "THCS Yên Thọ 1|7C": 31,
    "THCS Yên Thọ 1|7D": 15,
    "THCS Yên Thọ 1|8A": 20,
    "THCS Yên Thọ 1|8B": 21,
@@ -140,7 +140,7 @@
    "THCS Yên Thọ 2|7C": 28,
    "THCS Yên Thọ 2|7D": 31,
    "THCS Yên Thọ 2|7E": 20,
-   "THCS Yên Thọ 2|7G": 26,
+   "THCS Yên Thọ 2|7G": 31,
    "THCS Yên Thọ 2|8A": 37,
    "THCS Yên Thọ 2|8B": 28,
    "THCS Yên Thọ 2|8C": 28,
@@ -627,9 +627,9 @@
    "s": "TH Yên Thọ 1",
    "c": "2A1",
    "t": "",
-   "x": 22,
+   "x": 25,
    "y": 33,
-   "at": "09:24 11/12"
+   "at": "06:26 17/12"
   },
   {
    "s": "TH Yên Thọ 1",
@@ -1295,10 +1295,10 @@
    "s": "THCS Yên Thọ 2",
    "c": "7D",
    "t": "Lương Khắc Việt",
-   "x": 31,
+   "x": 34,
    "y": 36,
-   "at": "08:40 16/12",
-   "n": "Cộng dồn: 19 (9/12) + 2 PH cài TKAS (báo 11/12)"
+   "at": "07:06 17/12",
+   "n": "Cộng dồn: 19 (9/12) + 2 PH cài TKAS (báo 11/12); Tin 17/12 ghi thêm 2 PH, tổng 34/36 (số trước là 31/36)"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1352,10 +1352,10 @@
    "s": "THCS Yên Thọ 2",
    "c": "8E",
    "t": "Lê Trọng Văn",
-   "x": 29,
+   "x": 31,
    "y": 34,
-   "at": "08:00 16/12",
-   "n": "Báo thêm 1 PH ngày 16/12, tổng 29/34"
+   "at": "06:59 17/12",
+   "n": "Báo thêm 1 PH ngày 16/12, tổng 29/34; 17/12 báo thêm 2 PH, tổng 31/34"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1396,15 +1396,15 @@
    "t": "Bùi Ngọc Tám",
    "x": 26,
    "y": 37,
-   "at": "14:59 16/12"
+   "at": "07:06 17/12"
   },
   {
    "s": "THCS Yên Thọ 2",
    "c": "9E",
    "t": "Bùi Ngọc Dũng",
-   "x": 20,
+   "x": 23,
    "y": 38,
-   "at": "08:48 16/12"
+   "at": "06:51 17/12"
   },
   {
    "s": "THCS Yên Thọ 2",
