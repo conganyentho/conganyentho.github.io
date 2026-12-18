@@ -1,8 +1,8 @@
 {
- "updated": "08h20 ngày 18/12/2026",
+ "updated": "11h26 ngày 18/12/2026",
  "prev": {
-  "x": 4415,
-  "updated": "15h10 ngày 17/12/2026",
+  "x": 4427,
+  "updated": "08h20 ngày 18/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 67,
@@ -47,7 +47,7 @@
    "MN Yên Thọ 2|C5": 18,
    "MN Yên Thọ 2|C6": 36,
    "MN Yên Thọ 2|D1": 44,
-   "MN Yên Thọ 2|D2": 54,
+   "MN Yên Thọ 2|D2": 55,
    "MN Yên Thọ 2|D3": 20,
    "MN Yên Thọ 2|D4": 14,
    "MN Yên Thọ 2|D5": 24,
@@ -83,7 +83,7 @@
    "TH Yên Thọ 1|5A5": 30,
    "TH Yên Thọ 1|5A6": 20,
    "TH Yên Thọ 2|1A": 28,
-   "TH Yên Thọ 2|1B": 25,
+   "TH Yên Thọ 2|1B": 28,
    "TH Yên Thọ 2|1C": 33,
    "TH Yên Thọ 2|1D": 20,
    "TH Yên Thọ 2|1E": 29,
@@ -130,17 +130,17 @@
    "THCS Yên Thọ 1|9E": 46,
    "THCS Yên Thọ 2|6A": 36,
    "THCS Yên Thọ 2|6B": 35,
-   "THCS Yên Thọ 2|6C": 24,
+   "THCS Yên Thọ 2|6C": 26,
    "THCS Yên Thọ 2|6D": 30,
    "THCS Yên Thọ 2|6E": 32,
    "THCS Yên Thọ 2|6G": 22,
    "THCS Yên Thọ 2|6H": 30,
-   "THCS Yên Thọ 2|7A": 34,
+   "THCS Yên Thọ 2|7A": 35,
    "THCS Yên Thọ 2|7B": 21,
-   "THCS Yên Thọ 2|7C": 28,
-   "THCS Yên Thọ 2|7D": 34,
-   "THCS Yên Thọ 2|7E": 20,
-   "THCS Yên Thọ 2|7G": 31,
+   "THCS Yên Thọ 2|7C": 29,
+   "THCS Yên Thọ 2|7D": 36,
+   "THCS Yên Thọ 2|7E": 21,
+   "THCS Yên Thọ 2|7G": 32,
    "THCS Yên Thọ 2|8A": 37,
    "THCS Yên Thọ 2|8B": 31,
    "THCS Yên Thọ 2|8C": 31,
@@ -1239,9 +1239,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "6D",
    "t": "Lê Hà Thu",
-   "x": 30,
+   "x": 33,
    "y": 34,
-   "at": "08:03 16/12"
+   "at": "08:21 18/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1265,7 +1265,7 @@
    "t": "Lê Ngọc Trí",
    "x": 30,
    "y": 33,
-   "at": "15:08 17/12"
+   "at": "08:44 18/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1287,9 +1287,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "7C",
    "t": "Đỗ Thị Phượng",
-   "x": 29,
+   "x": 32,
    "y": 32,
-   "at": "21:13 17/12"
+   "at": "09:35 18/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1328,9 +1328,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "8B",
    "t": "Phẩm Thị Hồng",
-   "x": 31,
+   "x": 36,
    "y": 36,
-   "at": "09:38 17/12"
+   "at": "10:27 18/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1396,7 +1396,7 @@
    "t": "Bùi Ngọc Tám",
    "x": 26,
    "y": 37,
-   "at": "14:37 17/12"
+   "at": "07:19 18/12"
   },
   {
    "s": "THCS Yên Thọ 2",
