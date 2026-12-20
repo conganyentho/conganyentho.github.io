@@ -1,8 +1,8 @@
 {
- "updated": "11h39 ngày 20/12/2026",
+ "updated": "15h12 ngày 20/12/2026",
  "prev": {
-  "x": 4504,
-  "updated": "09h10 ngày 20/12/2026",
+  "x": 4509,
+  "updated": "11h39 ngày 20/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 67,
@@ -120,7 +120,7 @@
    "THCS Yên Thọ 1|7C": 31,
    "THCS Yên Thọ 1|7D": 15,
    "THCS Yên Thọ 1|8A": 20,
-   "THCS Yên Thọ 1|8B": 21,
+   "THCS Yên Thọ 1|8B": 26,
    "THCS Yên Thọ 1|8C": 22,
    "THCS Yên Thọ 1|8E": 32,
    "THCS Yên Thọ 1|9A": 38,
@@ -482,10 +482,10 @@
    "s": "MN Yên Thọ 2",
    "c": "C2",
    "t": "Lê Thị Ngọc",
-   "x": 66,
+   "x": 71,
    "y": 31,
-   "at": "17:18 16/12",
-   "n": "Cả bố và mẹ cùng cài; 14/12 báo thêm 1 PH, tổng 61/31"
+   "at": "14:55 20/12",
+   "n": "Cả bố và mẹ cùng cài; 20/12 báo thêm 5 PH, tổng 71/31"
   },
   {
    "s": "MN Yên Thọ 2",
@@ -1313,9 +1313,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "7G",
    "t": "Tô Quang Huy",
-   "x": 32,
+   "x": 35,
    "y": 35,
-   "at": "20:40 17/12"
+   "at": "15:01 20/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1404,9 +1404,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "9E",
    "t": "Bùi Ngọc Dũng",
-   "x": 23,
+   "x": 34,
    "y": 38,
-   "at": "06:51 17/12"
+   "at": "13:19 20/12"
   },
   {
    "s": "THCS Yên Thọ 2",
