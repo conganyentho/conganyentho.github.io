@@ -1,8 +1,8 @@
 {
- "updated": "09h10 ngày 20/12/2026",
+ "updated": "11h39 ngày 20/12/2026",
  "prev": {
-  "x": 4499,
-  "updated": "07h10 ngày 20/12/2026",
+  "x": 4504,
+  "updated": "09h10 ngày 20/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 67,
@@ -124,7 +124,7 @@
    "THCS Yên Thọ 1|8C": 22,
    "THCS Yên Thọ 1|8E": 32,
    "THCS Yên Thọ 1|9A": 38,
-   "THCS Yên Thọ 1|9B": 20,
+   "THCS Yên Thọ 1|9B": 25,
    "THCS Yên Thọ 1|9C": 39,
    "THCS Yên Thọ 1|9D": 24,
    "THCS Yên Thọ 1|9E": 46,
@@ -1147,9 +1147,10 @@
    "s": "THCS Yên Thọ 1",
    "c": "8B",
    "t": "Phạm Thị Song",
-   "x": 21,
+   "x": 26,
    "y": 33,
-   "at": "10:06 14/12"
+   "at": "09:43 20/12",
+   "n": "20/12 báo thêm 4 PH, tổng 26/33 (số trước là 21/33)"
   },
   {
    "s": "THCS Yên Thọ 1",
