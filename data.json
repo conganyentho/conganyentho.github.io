@@ -1,8 +1,8 @@
 {
- "updated": "18h02 ngày 21/12/2026",
+ "updated": "21h10 ngày 21/12/2026",
  "prev": {
-  "x": 4546,
-  "updated": "15h11 ngày 21/12/2026",
+  "x": 4555,
+  "updated": "18h02 ngày 21/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 67,
@@ -61,7 +61,7 @@
    "TH Yên Thọ 1|2A1": 25,
    "TH Yên Thọ 1|2A2": 27,
    "TH Yên Thọ 1|2A3": 28,
-   "TH Yên Thọ 1|2A4": 25,
+   "TH Yên Thọ 1|2A4": 27,
    "TH Yên Thọ 1|2A5": 23,
    "TH Yên Thọ 1|2A6": 25,
    "TH Yên Thọ 1|2A7": 22,
@@ -118,7 +118,7 @@
    "THCS Yên Thọ 1|7A": 44,
    "THCS Yên Thọ 1|7B": 53,
    "THCS Yên Thọ 1|7C": 31,
-   "THCS Yên Thọ 1|7D": 15,
+   "THCS Yên Thọ 1|7D": 20,
    "THCS Yên Thọ 1|8A": 20,
    "THCS Yên Thọ 1|8B": 26,
    "THCS Yên Thọ 1|8C": 22,
@@ -130,7 +130,7 @@
    "THCS Yên Thọ 1|9E": 46,
    "THCS Yên Thọ 2|6A": 38,
    "THCS Yên Thọ 2|6B": 35,
-   "THCS Yên Thọ 2|6C": 28,
+   "THCS Yên Thọ 2|6C": 30,
    "THCS Yên Thọ 2|6D": 34,
    "THCS Yên Thọ 2|6E": 34,
    "THCS Yên Thọ 2|6G": 28,
@@ -747,10 +747,10 @@
    "s": "TH Yên Thọ 1",
    "c": "4A2",
    "t": "Nguyễn Thị Nguyệt",
-   "x": 28,
+   "x": 30,
    "y": 32,
-   "at": "20:04 15/12",
-   "n": "GVCN báo sĩ số 32 ngày 13/12 (trước đây ghi 34)"
+   "at": "19:40 21/12",
+   "n": "Tin 21/12 ghi \"lớp 4A1\" nhưng GVCN Nguyễn Thị Nguyệt, sĩ số 32 là lớp 4A2; GVCN báo sĩ số 32 ngày 13/12 (trước đây ghi 34)"
   },
   {
    "s": "TH Yên Thọ 1",
@@ -1256,9 +1256,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "6G",
    "t": "Hoàng Ngọc Cảnh",
-   "x": 28,
+   "x": 30,
    "y": 33,
-   "at": "20:11 20/12"
+   "at": "20:48 21/12"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1345,10 +1345,10 @@
    "s": "THCS Yên Thọ 2",
    "c": "8D",
    "t": "Nguyễn Thị Hoa",
-   "x": 36,
+   "x": 40,
    "y": 38,
-   "at": "14:17 18/12",
-   "n": "Tin 18/12 ghi \"lớp 8G\" nhưng GVCN Nguyễn Thị Hoa, sĩ số 38 là lớp 8D; 1 PH không có tài khoản ngân hàng, 1 PH ở xa chưa cài"
+   "at": "19:56 21/12",
+   "n": "Cả bố và mẹ cùng cài (40/38 báo 21/12); Tin 18/12 ghi \"lớp 8G\" nhưng GVCN Nguyễn Thị Hoa, sĩ số 38 là lớp 8D; 1 PH không có tài khoản ngân hàng, 1 PH ở xa chưa cài"
   },
   {
    "s": "THCS Yên Thọ 2",
@@ -1412,9 +1412,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "9G",
    "t": "Lê Văn Đại",
-   "x": 22,
+   "x": 32,
    "y": 39,
-   "at": "17:41 16/12"
+   "at": "18:10 21/12"
   },
   {
    "s": "THCS Yên Thọ 1",
