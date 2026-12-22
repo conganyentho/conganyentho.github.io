@@ -1,8 +1,8 @@
 {
-  "updated": "11h10 ngày 22/12/2026",
+  "updated": "21h10 ngày 22/12/2026",
   "prev": {
-    "x": 4609,
-    "updated": "09h10 ngày 22/12/2026",
+    "x": 4612,
+    "updated": "11h10 ngày 22/12/2026",
     "c": {
       "MN Yên Thọ 1|A1": 28,
       "MN Yên Thọ 1|A2": 67,
@@ -143,7 +143,7 @@
       "THCS Yên Thọ 2|7G": 35,
       "THCS Yên Thọ 2|8A": 45,
       "THCS Yên Thọ 2|8B": 36,
-      "THCS Yên Thọ 2|8C": 31,
+      "THCS Yên Thọ 2|8C": 34,
       "THCS Yên Thọ 2|8D": 40,
       "THCS Yên Thọ 2|8E": 36,
       "THCS Yên Thọ 2|8G": 33,
@@ -1280,9 +1280,9 @@
       "s": "THCS Yên Thọ 2",
       "c": "7B",
       "t": "Nguyễn Văn Hùng",
-      "x": 21,
+      "x": 26,
       "y": 31,
-      "at": "17:32 16/12"
+      "at": "20:38 22/12"
     },
     {
       "s": "THCS Yên Thọ 2",
@@ -1345,19 +1345,19 @@
       "s": "THCS Yên Thọ 2",
       "c": "8D",
       "t": "Nguyễn Thị Hoa",
-      "x": 40,
+      "x": 42,
       "y": 38,
-      "at": "19:56 21/12",
-      "n": "Cả bố và mẹ cùng cài (40/38 báo 21/12); Tin 18/12 ghi \"lớp 8G\" nhưng GVCN Nguyễn Thị Hoa, sĩ số 38 là lớp 8D; 1 PH không có tài khoản ngân hàng, 1 PH ở xa chưa cài"
+      "at": "19:40 22/12",
+      "n": "Cả bố và mẹ cùng cài (42/38 báo 22/12); Tin 18/12 ghi \"lớp 8G\" nhưng GVCN Nguyễn Thị Hoa, sĩ số 38 là lớp 8D; 1 PH không có tài khoản ngân hàng, 1 PH ở xa chưa cài"
     },
     {
       "s": "THCS Yên Thọ 2",
       "c": "8E",
       "t": "Lê Trọng Văn",
-      "x": 36,
+      "x": 37,
       "y": 34,
-      "at": "06:39 20/12",
-      "n": "Báo thêm 1 PH ngày 16/12, tổng 29/34; 17/12 báo thêm 2 PH, tổng 31/34; 20/12 báo thêm 5 PH, tổng 36/34"
+      "at": "20:33 22/12",
+      "n": "Báo thêm 1 PH ngày 16/12, tổng 29/34; 17/12 báo thêm 2 PH, tổng 31/34; 20/12 báo thêm 5 PH, tổng 36/34; 22/12 báo tổng 37/34"
     },
     {
       "s": "THCS Yên Thọ 2",
