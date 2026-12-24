@@ -1,8 +1,8 @@
 {
- "updated": "10h55 ngày 24/12/2026",
+ "updated": "11h10 ngày 24/12/2026",
  "prev": {
-  "x": 4620,
-  "updated": "21h10 ngày 22/12/2026",
+  "x": 4623,
+  "updated": "10h55 ngày 24/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 67,
@@ -122,7 +122,7 @@
    "THCS Yên Thọ 1|8A": 20,
    "THCS Yên Thọ 1|8B": 26,
    "THCS Yên Thọ 1|8C": 22,
-   "THCS Yên Thọ 1|8E": 32,
+   "THCS Yên Thọ 1|8E": 35,
    "THCS Yên Thọ 1|9A": 38,
    "THCS Yên Thọ 1|9B": 25,
    "THCS Yên Thọ 1|9C": 39,
@@ -1280,9 +1280,9 @@
    "s": "THCS Yên Thọ 2",
    "c": "7B",
    "t": "Nguyễn Văn Hùng",
-   "x": 26,
+   "x": 31,
    "y": 31,
-   "at": "20:38 22/12"
+   "at": "10:51 24/12"
   },
   {
    "s": "THCS Yên Thọ 2",
