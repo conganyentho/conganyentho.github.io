@@ -1,8 +1,8 @@
 {
- "updated": "09h25 ngày 26/12/2026",
+ "updated": "09h30 ngày 26/12/2026",
  "prev": {
-  "x": 4634,
-  "updated": "18h40 ngày 24/12/2026",
+  "x": 4642,
+  "updated": "09h25 ngày 26/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 67,
@@ -133,7 +133,7 @@
    "THCS Yên Thọ 2|6C": 30,
    "THCS Yên Thọ 2|6D": 34,
    "THCS Yên Thọ 2|6E": 34,
-   "THCS Yên Thọ 2|6G": 30,
+   "THCS Yên Thọ 2|6G": 33,
    "THCS Yên Thọ 2|6H": 35,
    "THCS Yên Thọ 2|7A": 35,
    "THCS Yên Thọ 2|7B": 31,
@@ -152,7 +152,7 @@
    "THCS Yên Thọ 2|9C": 33,
    "THCS Yên Thọ 2|9D": 34,
    "THCS Yên Thọ 2|9E": 38,
-   "THCS Yên Thọ 2|9G": 32,
+   "THCS Yên Thọ 2|9G": 37,
    "THCS Yên Thọ 1|8D": 23,
    "TH Yên Thọ 2|4B": 28,
    "TH Yên Thọ 2|3A": 28
@@ -1122,10 +1122,10 @@
    "s": "THCS Yên Thọ 1",
    "c": "7C",
    "t": "Trần Ngọc Thông",
-   "x": 31,
+   "x": 41,
    "y": 41,
-   "at": "21:56 16/12",
-   "n": "Theo bảng tổng hợp GVCN gửi dạng ảnh ngày 16/12: 31 lượt PH đã cài/41 HS (28 HS có PH đã cài)"
+   "at": "09:48 24/12",
+   "n": "GVCN báo \"Lớp 7C đã xong nhiệm vụ\" ngày 24/12 – tính đủ 41/41"
   },
   {
    "s": "THCS Yên Thọ 1",
@@ -1454,12 +1454,6 @@
    "msg": "Tin cũ (8–9/12) chưa có tổng số: TH Yên Thọ 1 lớp 4A4",
    "why": "Tin không ghi rõ tổng số/sĩ số; các lớp này để 0 đến khi GVCN báo lại theo mẫu",
    "at": "09/12"
-  },
-  {
-   "s": "THCS Yên Thọ 1",
-   "msg": "Lớp 7C THCS Yên Thọ 1 đã xong nhiệm vụ nhé đc.",
-   "why": "GVCN báo \"đã xong nhiệm vụ\" nhưng không ghi số; bảng số liệu gửi dạng ảnh. Trang vẫn giữ 31/41 đến khi có số cụ thể.",
-   "at": "09:48 24/12"
   }
  ],
  "roster": {
