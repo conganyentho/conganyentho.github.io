@@ -1,8 +1,8 @@
 {
-  "updated": "14h23 ngày 27/12/2026",
+  "updated": "13h54 ngày 28/12/2026",
   "prev": {
-    "x": 4654,
-    "updated": "21h21 ngày 26/12/2026",
+    "x": 4659,
+    "updated": "14h23 ngày 27/12/2026",
     "c": {
       "MN Yên Thọ 1|A1": 28,
       "MN Yên Thọ 1|A2": 67,
@@ -47,7 +47,7 @@
       "MN Yên Thọ 2|C5": 18,
       "MN Yên Thọ 2|C6": 36,
       "MN Yên Thọ 2|D1": 44,
-      "MN Yên Thọ 2|D2": 65,
+      "MN Yên Thọ 2|D2": 66,
       "MN Yên Thọ 2|D3": 20,
       "MN Yên Thọ 2|D4": 14,
       "MN Yên Thọ 2|D5": 24,
@@ -77,7 +77,7 @@
       "TH Yên Thọ 1|4A5": 33,
       "TH Yên Thọ 1|4A6": 23,
       "TH Yên Thọ 1|4A7": 24,
-      "TH Yên Thọ 1|5A1": 28,
+      "TH Yên Thọ 1|5A1": 29,
       "TH Yên Thọ 1|5A2": 27,
       "TH Yên Thọ 1|5A3": 30,
       "TH Yên Thọ 1|5A5": 30,
@@ -120,7 +120,7 @@
       "THCS Yên Thọ 1|7C": 41,
       "THCS Yên Thọ 1|7D": 20,
       "THCS Yên Thọ 1|8A": 20,
-      "THCS Yên Thọ 1|8B": 26,
+      "THCS Yên Thọ 1|8B": 29,
       "THCS Yên Thọ 1|8C": 22,
       "THCS Yên Thọ 1|8E": 35,
       "THCS Yên Thọ 1|9A": 38,
@@ -535,10 +535,10 @@
       "s": "MN Yên Thọ 2",
       "c": "D2",
       "t": "Đào Thị Thanh",
-      "x": 66,
+      "x": 77,
       "y": 23,
-      "at": "12:40 27/12",
-      "n": "Cả bố và mẹ cùng cài; 27/12 báo thêm 1 PH, tổng 66/23"
+      "at": "18:56 27/12",
+      "n": "Cả bố và mẹ cùng cài; 27/12 báo thêm 11 PH, tổng 77/23"
     },
     {
       "s": "MN Yên Thọ 2",
