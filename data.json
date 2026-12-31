@@ -1,8 +1,8 @@
 {
- "updated": "14h25 ngày 31/12/2026",
+ "updated": "23h56 ngày 31/12/2026",
  "prev": {
-  "x": 4689,
-  "updated": "13h09 ngày 31/12/2026",
+  "x": 4690,
+  "updated": "14h25 ngày 31/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 67,
@@ -31,7 +31,7 @@
    "MN Yên Thọ 2|A3": 26,
    "MN Yên Thọ 2|A4": 33,
    "MN Yên Thọ 2|A5": 19,
-   "MN Yên Thọ 2|A6": 42,
+   "MN Yên Thọ 2|A6": 43,
    "MN Yên Thọ 2|A7": 40,
    "MN Yên Thọ 2|B1": 23,
    "MN Yên Thọ 2|B2": 19,
@@ -395,10 +395,10 @@
    "s": "MN Yên Thọ 2",
    "c": "A6",
    "t": "Nguyễn Thị Hạnh",
-   "x": 43,
+   "x": 44,
    "y": 19,
-   "at": "14:11 31/12",
-   "n": "Cả bố và mẹ cùng cài; 31/12 báo thêm 2 PH, tổng 42/19"
+   "at": "19:17 31/12",
+   "n": "Cả bố và mẹ cùng cài; 31/12 báo 3 lần, lần 3 (19:17) thêm 1 PH, tổng 44/19"
   },
   {
    "s": "MN Yên Thọ 2",
