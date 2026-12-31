@@ -1,8 +1,8 @@
 {
- "updated": "20h15 ngày 30/12/2026",
+ "updated": "07h09 ngày 31/12/2026",
  "prev": {
-  "x": 4670,
-  "updated": "13h54 ngày 28/12/2026",
+  "x": 4674,
+  "updated": "20h15 ngày 30/12/2026",
   "c": {
    "MN Yên Thọ 1|A1": 28,
    "MN Yên Thọ 1|A2": 67,
@@ -47,7 +47,7 @@
    "MN Yên Thọ 2|C5": 18,
    "MN Yên Thọ 2|C6": 36,
    "MN Yên Thọ 2|D1": 44,
-   "MN Yên Thọ 2|D2": 77,
+   "MN Yên Thọ 2|D2": 78,
    "MN Yên Thọ 2|D3": 20,
    "MN Yên Thọ 2|D4": 14,
    "MN Yên Thọ 2|D5": 24,
@@ -152,7 +152,7 @@
    "THCS Yên Thọ 2|9C": 33,
    "THCS Yên Thọ 2|9D": 34,
    "THCS Yên Thọ 2|9E": 38,
-   "THCS Yên Thọ 2|9G": 37,
+   "THCS Yên Thọ 2|9G": 40,
    "THCS Yên Thọ 1|8D": 23,
    "TH Yên Thọ 2|4B": 28,
    "TH Yên Thọ 2|3A": 28
@@ -1305,9 +1305,10 @@
    "s": "THCS Yên Thọ 2",
    "c": "7E",
    "t": "Lê Thị Hà",
-   "x": 22,
+   "x": 23,
    "y": 35,
-   "at": "20:33 26/12"
+   "at": "21:51 30/12",
+   "n": "Tin 30/12 báo thêm 2 PH, tổng 23/35 (số trước là 22/35)"
   },
   {
    "s": "THCS Yên Thọ 2",
