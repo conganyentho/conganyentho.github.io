@@ -1,8 +1,8 @@
 {
-  "updated": "11h38 ngày 31/12/2026",
+  "updated": "13h09 ngày 31/12/2026",
   "prev": {
-    "x": 4675,
-    "updated": "07h09 ngày 31/12/2026",
+    "x": 4680,
+    "updated": "11h38 ngày 31/12/2026",
     "c": {
       "MN Yên Thọ 1|A1": 28,
       "MN Yên Thọ 1|A2": 67,
@@ -31,7 +31,7 @@
       "MN Yên Thọ 2|A3": 26,
       "MN Yên Thọ 2|A4": 33,
       "MN Yên Thọ 2|A5": 19,
-      "MN Yên Thọ 2|A6": 40,
+      "MN Yên Thọ 2|A6": 42,
       "MN Yên Thọ 2|A7": 40,
       "MN Yên Thọ 2|B1": 23,
       "MN Yên Thọ 2|B2": 19,
@@ -116,7 +116,7 @@
       "THCS Yên Thọ 1|6D": 30,
       "THCS Yên Thọ 1|6E": 40,
       "THCS Yên Thọ 1|7A": 44,
-      "THCS Yên Thọ 1|7B": 53,
+      "THCS Yên Thọ 1|7B": 55,
       "THCS Yên Thọ 1|7C": 41,
       "THCS Yên Thọ 1|7D": 20,
       "THCS Yên Thọ 1|8A": 20,
@@ -144,7 +144,7 @@
       "THCS Yên Thọ 2|8A": 45,
       "THCS Yên Thọ 2|8B": 36,
       "THCS Yên Thọ 2|8C": 34,
-      "THCS Yên Thọ 2|8D": 42,
+      "THCS Yên Thọ 2|8D": 43,
       "THCS Yên Thọ 2|8E": 37,
       "THCS Yên Thọ 2|8G": 33,
       "THCS Yên Thọ 2|9A": 57,
@@ -1232,9 +1232,10 @@
       "s": "THCS Yên Thọ 2",
       "c": "6C",
       "t": "Lê Văn Tứ",
-      "x": 30,
+      "x": 34,
       "y": 34,
-      "at": "15:13 21/12"
+      "at": "12:38 31/12",
+      "n": "Tin 31/12 báo tổng 34/34 (số trước là 30/34)"
     },
     {
       "s": "THCS Yên Thọ 2",
@@ -1305,10 +1306,10 @@
       "s": "THCS Yên Thọ 2",
       "c": "7E",
       "t": "Lê Thị Hà",
-      "x": 23,
+      "x": 28,
       "y": 35,
-      "at": "21:51 30/12",
-      "n": "Tin 30/12 báo thêm 2 PH, tổng 23/35 (số trước là 22/35)"
+      "at": "12:34 31/12",
+      "n": "Tin 31/12 báo tổng 28/35 (số trước là 23/35)"
     },
     {
       "s": "THCS Yên Thọ 2",
